@@ -5,7 +5,7 @@ seo_title: "How to Get More Gifts on TikTok LIVE | Thundrr"
 description: "How to get more Gifts on TikTok LIVE without begging: LIVE goals, small Gift prompts, real thank-yous, Battles, and the gift baiting TikTok restricts."
 summary: "LIVE goals, small Gift prompts, real thank-yous, and the gift baiting that gets LIVEs restricted."
 date: 2026-11-14
-last_modified_at: 2026-11-16
+last_modified_at: 2026-11-28
 icon: gift
 image: "/assets/img/og/how-to-get-more-gifts-on-tiktok-live.jpg"
 takeaways:
@@ -65,7 +65,7 @@ Keep it short and pair your voice with on-screen text, so late arrivals can foll
 
 ## Thank gifters the right way
 
-TikTok's [Gift thanking guide](https://www.tiktok.com/live/studio/help/article/Monetize-your-creativity/Gift-Thanking-How-to-Acknowledge-Viewer-Gifts-Naturally-in-Your-LIVE) says to thank viewers soon after they send a Gift, and to connect the thanks to the Gift. A line like "Mia, thanks for the Rocket!" feels more personal than a plain thank-you.
+TikTok's [Gift thanking guide](https://www.tiktok.com/live/studio/help/article/Monetize-your-creativity/Gift-Thanking-How-to-Acknowledge-Viewer-Gifts-Naturally-in-Your-LIVE) says to thank viewers soon after they send a Gift, and to connect the thanks to the Gift. A line like "Mia, thanks for the Rocket!" feels more personal than a plain thank-you. To turn more viewers into repeat supporters, see [how to get more gifters on TikTok LIVE](/blog/how-to-get-more-gifters-on-tiktok-live/).
 
 | Moment | Line TikTok suggests |
 |---|---|
