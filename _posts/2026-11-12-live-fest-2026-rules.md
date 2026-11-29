@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Rules and Eligibility | Thundrr"
 description: "Who can enter LIVE Fest 2026, how fans send Votes, which rewards TikTok describes, and what can remove you from the campaign."
 summary: "Eligibility, fan Votes, rewards, and the conduct rules TikTok published."
 date: 2026-11-12
-last_modified_at: 2026-11-14
+last_modified_at: 2026-11-29
 icon: safety
 cover_frame: f06
 image: "/assets/img/og/live-fest-2026-rules.jpg"
@@ -57,7 +57,7 @@ Gifts are the other half of support. [How LIVE Fest 2026 points and rankings wor
 > Tell viewers to send the Vote from the campaign screen. A Gift and a Vote are both support, and only the Vote that is sent becomes a point.
 {: .pull}
 
-A viewer can opt out in the campaign page settings. Their contributions then disappear from supporter lists. Rejoining restores the earlier record. Creators who opt out lose their points and rankings from the boards, and campaign features leave their LIVEs, until they rejoin.
+A viewer can opt out in the campaign page settings. Their contributions then disappear from supporter lists. Rejoining restores the earlier record. Creators who opt out lose their points and rankings from the boards, and campaign features leave their LIVEs, until they rejoin. If you'd rather leave the campaign, see [how to opt out of LIVE Fest and rejoin](/blog/live-fest-opt-out/).
 
 {% include cta.html title="Want help explaining Fest to your viewers?" text="Thundrr is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
 
