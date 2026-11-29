@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#15171E" media="(max-width: 768px)">
-<meta name="theme-color" content="#030303" media="(min-width: 769px)">
+<meta name="theme-color" content="#030303">
 <title>Thundrr | TikTok LIVE Agency &amp; Creator Network</title>
 <meta name="description" content="Thundrr is a TikTok LIVE agency and creator network since 2022, with 1,500+ creators. Free to join: no fee, no cut of Diamonds, no contract.">
 <link rel="canonical" href="https://www.thundrr.co/">
@@ -4477,64 +4476,71 @@ html .div-card.has-floor::after,html .cta.starlit.has-floor::after,html .appwrap
     mask-composite:intersect}
   .pw-stage::after{background:radial-gradient(closest-side,rgba(4,5,10,.6) 0%,rgba(4,5,10,0) 100%)}
 }
-/* phones only: the cycling photos sit behind the headline, so mute them.
-   Desktop (and anything wider than 768px) keeps the values above. */
-@media (max-width:768px){
-  .pw-slide img{opacity:.4;filter:saturate(.35)}
-  .pw-wall::after{display:block;background:rgba(3,3,3,.76)}
-}
 
 /* ============================================================
    LIGHTWELL · build 08072 — live wins ticker (Battle design)
    Sits where the scrolling strip used to, right under the LIVE hero.
    ============================================================ */
-.wins-band{position:relative;padding:14px 0;border:0;border-radius:28px}
+.wins-band{position:relative;padding:14px 0;border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
 .wins-band[hidden]{display:none}
-/* the hairlines fade out at the ends so they don't form a hard box around the grid */
-.wins-band::before{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
-  background:
-    linear-gradient(90deg,transparent 0%,rgba(255,255,255,.06) 16%,rgba(255,255,255,.06) 84%,transparent 100%) top/100% 1px no-repeat,
-    linear-gradient(90deg,transparent 0%,rgba(255,255,255,.06) 16%,rgba(255,255,255,.06) 84%,transparent 100%) bottom/100% 1px no-repeat}
-.wins-in{position:relative;width:100%;max-width:var(--shell);margin:0 auto;padding:0 var(--gut)}
-.wins-cv{position:relative;z-index:1;display:block;width:100%;height:118px}
-/* unlit dot grid only: the ticker stays sharp, the rectangle fades out */
-.wins-grid{position:absolute;z-index:0;left:var(--gut);right:var(--gut);top:0;height:118px;pointer-events:none;
-  -webkit-mask-image:radial-gradient(ellipse at center,#000 32%,transparent 100%);
-  mask-image:radial-gradient(ellipse at center,#000 32%,transparent 100%);
-  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
-  -webkit-mask-size:100% 100%;mask-size:100% 100%}
+.wins-in{width:100%;max-width:var(--shell);margin:0 auto;padding:0 var(--gut)}
+.wins-cv{display:block;width:100%;height:118px}
 .wins-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .wins-band+.shell .seam{margin-top:56px}
 @media (max-width:768px){
   .wins-band{padding:10px 0}
-  .wins-cv,.wins-grid{height:108px}
+  .wins-cv{height:108px}
   .wins-band+.shell .seam{margin-top:34px}
 }
-/* the hero's dot field fades before the canvas edge, including the corners */
-.led-cv{
-  -webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 100%);
-  mask-image:radial-gradient(ellipse at center,#000 55%,transparent 100%);
-  -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
-  -webkit-mask-size:100% 100%;mask-size:100% 100%}
-/* Phones only. The page itself stays #04050A. These rules touch the
-   screen edges: Safari's status bar, the home-indicator / overscroll
-   strip, and a short feather on the hero glow. */
-@media (max-width:768px){
-  html{background-color:#0A1424}
-  body::after{
-    content:"";
-    position:fixed;
-    z-index:30;
-    left:0;right:0;bottom:0;
-    height:env(safe-area-inset-bottom,0px);
-    pointer-events:none;
-    background:linear-gradient(to top,#0A1830 0%,#071018 100%);
-  }
-  .led-stage{
-    -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 88%,transparent 100%);
-    mask-image:linear-gradient(to bottom,#000 0%,#000 88%,transparent 100%);
-  }
+
+/* ============================================================
+   LIGHTWELL · build 08073 — the hero fits the screen
+   Desktop: the hero is exactly one screen tall. On shorter screens
+   the whole hero (copy, photos) scales down in steps by screen
+   height, so the headline, buttons, creators row and checkmarks
+   are all visible without scrolling. The LED sign sizes itself to
+   fit between the top bar and the photos.
+   Phones: a tighter version so the headline, buttons and creators
+   row land on the first screen, and a smaller sign above the photos.
+   ============================================================ */
+@media (min-width:1025px){
+  #live-home{min-height:100svh;padding-top:calc(var(--nav-h) + clamp(16px, 7vh, 64px));padding-bottom:clamp(16px, 6vh, 56px)}
 }
+@media (min-width:1025px) and (max-height:899px){ #live-home>.hero-in{zoom:.9} }
+@media (min-width:1025px) and (max-height:819px){ #live-home>.hero-in{zoom:.82} }
+@media (min-width:1025px) and (max-height:749px){ #live-home>.hero-in{zoom:.75} }
+@media (min-width:1025px) and (max-height:689px){ #live-home>.hero-in{zoom:.67} }
+@media (min-width:1025px) and (max-height:629px){ #live-home>.hero-in{zoom:.6} }
+@media (min-width:1025px) and (max-height:579px){ #live-home>.hero-in{zoom:.54} }
+
+/* tablets (one column): a smaller sign */
+@media (min-width:769px) and (max-width:1024px){
+  #live-home .shots{margin-top:calc(min(46vw,340px) * .92)}
+}
+/* phones */
+@media (max-width:768px){
+  #live-home .h-xl{font-size:clamp(30px, 9.6vw, 40px)}
+  #live-home .hero-meta{gap:10px 16px}
+  #live-home .shots{margin-top:calc(min(68vw,270px) * .92)}
+}
+@media (max-width:768px) and (max-height:760px){
+  #live-home{padding-top:calc(var(--nav-h) + 16px)}
+  #live-home .hero-copy .eyebrow{margin-bottom:16px}
+  #live-home .h-xl{margin-bottom:14px}
+  #live-home .lede{font-size:14.5px;line-height:1.6;margin-bottom:20px}
+  #live-home .hero-btns{margin-bottom:22px}
+}
+@media (max-width:768px) and (max-height:700px){
+  #live-home .hero-copy .eyebrow{margin-bottom:12px}
+  #live-home .h-xl{margin-bottom:12px}
+  #live-home .lede{line-height:1.55;margin-bottom:16px}
+  #live-home .hero-btns{margin-bottom:16px}
+  #live-home .hero-meta{gap:6px 14px}
+}
+/* big monitors: the hero scales up so it doesn't sit small in the middle of the screen */
+@media (min-width:1600px) and (min-height:980px){ #live-home>.hero-in{zoom:1.12} }
+@media (min-width:2000px) and (min-height:1200px){ #live-home>.hero-in{zoom:1.3} }
+@media (min-width:2400px) and (min-height:1350px){ #live-home>.hero-in{zoom:1.42} }
 </style>
 </head>
 <body>
@@ -6503,10 +6509,8 @@ function applyAccent(view){
   document.documentElement.style.setProperty('--acc-1', a[0]);
   document.documentElement.style.setProperty('--acc-2', a[1]);
   document.documentElement.setAttribute('data-div', (VIEWS[view].parent || view));
-  $$('meta[name="theme-color"]').forEach(function(meta){
-    var media = meta.getAttribute('media') || '';
-    meta.setAttribute('content', media.indexOf('max-width') !== -1 ? '#15171E' : '#030303');
-  });
+  var meta = $('meta[name="theme-color"]');
+  if(meta) meta.setAttribute('content', '#030303');
 }
 
 function syncHomeFab(){
@@ -7432,11 +7436,20 @@ if(window.matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce){
     var wide = window.innerWidth > 1024, size, lx, ly;
     if(wide){
       size = Math.min(H * 0.42, W * 0.46); lx = W * 0.76; ly = H * 0.25;
+      /* fit the whole sign between the top bar and the photos (the bolt tips reach ~0.46 × size from the centre) */
+      var crw = cv.getBoundingClientRect(), heroEl = document.getElementById('live-home'), shotEl = $('#live-home .shot-main');
+      var navH = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 74, EXT = 0.46;
+      var topC = (heroEl ? heroEl.getBoundingClientRect().top : crw.top) + navH + 10 - crw.top;
+      if(shotEl){
+        var botC = shotEl.getBoundingClientRect().top - crw.top - 4, room = botC - topC;
+        if(room > 0) size = Math.min(size, Math.max(room / (2 * EXT), H * 0.3));
+        ly = Math.max(topC + EXT * size, Math.min(ly, botC - EXT * size));
+      } else ly = Math.max(ly, topC + EXT * size);
     } else {
       var shot = $('#live-home .shot-main');
       if(!shot) return;
       var sr = shot.getBoundingClientRect(), crr = cv.getBoundingClientRect();
-      size = Math.min(window.innerWidth * (window.innerWidth <= 768 ? 0.8 : 0.6), window.innerWidth <= 768 ? 320 : 380);
+      size = Math.min(window.innerWidth * (window.innerWidth <= 768 ? 0.68 : 0.46), window.innerWidth <= 768 ? 270 : 340);
       lx = sr.left + sr.width / 2 - crr.left;
       ly = sr.top - crr.top - size * 0.54;
     }
@@ -7492,18 +7505,22 @@ if(window.matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce){
 
     var logo = [], maxD = wide ? Math.hypot(W, H) * 0.62 : size * 1.5;
     var NI = Math.ceil(W / P), NJ = Math.ceil(H / P);
-    for(var j = 0; j < NJ; j++){
-      for(var i = 0; i < NI; i++){
+    /* the grid runs well past the wall's edges, so once it's tilted it still fills the whole
+       canvas and only ever fades out (no slanted edge or corner where the wall used to stop) */
+    for(var j = -Math.ceil(NJ * 0.5); j < Math.ceil(NJ * 1.5); j++){
+      for(var i = -Math.ceil(NI * 0.8); i < Math.ceil(NI * 1.1); i++){
         var gx = P / 2 + i * P, gy = P / 2 + j * P, q = proj(gx, gy);
         if(q[0] < -20 || q[1] < -20 || q[0] > DW + 20 || q[1] > DH + 20) continue;
-        var cr2 = cover(ring, gx, gy), cb = cover(bm, gx, gy), c2 = Math.max(cr2, cb);
+        var inWall = gx >= 0 && gy >= 0 && gx < W && gy < H;
+        var cr2 = inWall ? cover(ring, gx, gy) : 0, cb = inWall ? cover(bm, gx, gy) : 0, c2 = Math.max(cr2, cb);
         if(c2 >= 0.34){
           var col = colAt(i); if(cb >= cr2) col = mix(col, HOT, 0.62);
           logo.push({ i:i, j:j, col:col, d:Math.hypot(gx - lx, gy - ly) / size });
         }
         /* every cell gets its unlit "+", so no ghost of the logo shows when the sign shows something else */
-        var dd = Math.hypot(gx - lx, gy - ly) / maxD, al = 0.05 + 0.4 * Math.pow(Math.max(0, 1 - dd), 1.6);
-        if(al > 0.06) plus(bc, q[0], q[1], 1 * q[2], Math.max(1, 0.6 * q[2] / 1.25), DIM, al);
+        /* dots fade all the way to nothing with distance from the logo */
+        var dd = Math.hypot(gx - lx, gy - ly) / maxD, al = 0.45 * Math.pow(Math.max(0, 1 - dd), 1.6);
+        if(al > 0.012) plus(bc, q[0], q[1], 1 * q[2], Math.max(1, 0.6 * q[2] / 1.25), DIM, al);
       }
     }
     S.base = base;
@@ -7577,8 +7594,28 @@ if(window.matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce){
     }
     S.chart = chartCells; S.glowChart = glowFor(chartCells);
 
-    /* the rectangular edge fade moved to the .led-cv CSS mask, so this no longer cuts a box */
-    S.vignette = function(){};
+    /* the edges melt into the room (on one column, only around the logo) */
+    S.vignette = function(c){
+      c.save(); c.globalCompositeOperation = 'destination-in';
+      if(wide){
+        var hz = c.createLinearGradient(0, 0, DW, 0);
+        hz.addColorStop(0, 'rgba(0,0,0,0)'); hz.addColorStop(.3, 'rgba(0,0,0,1)'); hz.addColorStop(.92, 'rgba(0,0,0,1)'); hz.addColorStop(1, 'rgba(0,0,0,.35)');
+        c.fillStyle = hz; c.fillRect(0, 0, DW, DH);
+        var vt = c.createLinearGradient(0, 0, 0, DH);
+        vt.addColorStop(0, 'rgba(0,0,0,0)'); vt.addColorStop(.12, 'rgba(0,0,0,1)'); vt.addColorStop(.86, 'rgba(0,0,0,1)'); vt.addColorStop(1, 'rgba(0,0,0,0)');
+        c.fillStyle = vt; c.fillRect(0, 0, DW, DH);
+      } else {
+        var top = Math.max(0, (ly - size * 0.95) * dpr), full = Math.max(top + 1, (ly - size * 0.5) * dpr);
+        var fs = Math.min(0.99, (full - top) / Math.max(1, DH - top));
+        var vm = c.createLinearGradient(0, top, 0, DH);
+        vm.addColorStop(0, 'rgba(0,0,0,0)'); vm.addColorStop(fs, 'rgba(0,0,0,1)'); vm.addColorStop(.94, 'rgba(0,0,0,1)'); vm.addColorStop(1, 'rgba(0,0,0,0)');
+        c.clearRect(0, 0, DW, top); c.fillStyle = vm; c.fillRect(0, top, DW, DH - top);
+        var hm = c.createLinearGradient(0, 0, DW, 0);
+        hm.addColorStop(0, 'rgba(0,0,0,.15)'); hm.addColorStop(.18, 'rgba(0,0,0,1)'); hm.addColorStop(.82, 'rgba(0,0,0,1)'); hm.addColorStop(1, 'rgba(0,0,0,.15)');
+        c.fillStyle = hm; c.fillRect(0, 0, DW, DH);
+      }
+      c.restore();
+    };
     stage.classList.add('is-drawn');
 
     if(wallShown || reduce){
@@ -7997,19 +8034,9 @@ if(window.matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce){
     TXT_Y = rows - 8; BAR_Y = Math.max(3, Math.floor((TXT_Y - 3) / 2));
     barL = 12; barR = cols - 13;
 
-    /* the unlit grid, on its own layer so the CSS mask can fade its edges */
-    var grid = band.querySelector('.wins-grid');
-    if(!grid){
-      grid = document.createElement('canvas');
-      grid.className = 'wins-grid';
-      grid.setAttribute('aria-hidden', 'true');
-      cv.parentNode.insertBefore(grid, cv);
-    }
-    grid.width = cv.width; grid.height = cv.height;
-    base = grid;
-    var bc = grid.getContext('2d'), p = pitch * dpr, s = Math.max(1, Math.round(p * 0.16));
-    bc.setTransform(1, 0, 0, 1, 0, 0);
-    bc.clearRect(0, 0, grid.width, grid.height);
+    /* the unlit grid */
+    base = document.createElement('canvas'); base.width = cv.width; base.height = cv.height;
+    var bc = base.getContext('2d'), p = pitch * dpr, s = Math.max(1, Math.round(p * 0.16));
     bc.fillStyle = 'rgba(70,92,170,.16)';
     for(var j = 0; j < rows; j++) for(var i = 0; i < cols; i++){
       var x = Math.round(ox * dpr + (i + .5) * p), y = Math.round(oy * dpr + (j + .5) * p);
@@ -8050,7 +8077,7 @@ if(window.matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce){
     var split = Math.round(barL + (barR - barL) * fill);
     var fade = local > CYCLE - 0.45 ? c01(1 - (local - (CYCLE - 0.45)) / 0.45) : 1;
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
-    ctx.clearRect(0, 0, cv.width, cv.height);
+    ctx.clearRect(0, 0, cv.width, cv.height); ctx.drawImage(base, 0, 0);
     /* end icons fly in, the winner's glove glows */
     ends.forEach(function(c){
       var k = first ? eOut((local - c.fd) / 0.5) : 1;
