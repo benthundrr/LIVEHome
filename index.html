@@ -7,21 +7,21 @@
 <title>Thundrr | TikTok LIVE Agency &amp; Creator Network</title>
 <meta name="description" content="Thundrr is a TikTok LIVE agency and creator network since 2022, with 1,500+ creators. Free to join: no fee, no cut of Diamonds, no contract.">
 <link rel="canonical" href="https://www.thundrr.co/">
-<link rel="icon" href="/assets/brand/favicon-halo.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-halo-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/favicon-halo-16.png">
-<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-halo.png">
+<link rel="icon" href="/assets/brand/favicon-halo-v2.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-halo-v2-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/brand/favicon-halo-v2-16.png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-halo-v2.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta property="og:title" content="Thundrr | TikTok LIVE Agency &amp; Creator Network">
 <meta property="og:description" content="Thundrr is a TikTok LIVE agency and creator network since 2022, with 1,500+ creators. Free to join: no fee, no cut of Diamonds, no contract.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.thundrr.co/">
-<meta property="og:image" content="https://www.thundrr.co/assets/brand/og-halo.png">
+<meta property="og:image" content="https://www.thundrr.co/assets/brand/og-halo-v2.png">
 <meta property="og:image:alt" content="Thundrr, a TikTok LIVE agency and creator network">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Thundrr | TikTok LIVE Agency &amp; Creator Network">
 <meta name="twitter:description" content="Thundrr is a TikTok LIVE agency and creator network since 2022, with 1,500+ creators. Free to join: no fee, no cut of Diamonds, no contract.">
-<meta name="twitter:image" content="https://www.thundrr.co/assets/brand/og-halo.png">
+<meta name="twitter:image" content="https://www.thundrr.co/assets/brand/og-halo-v2.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
   "name": "Thundrr",
   "url": "https://www.thundrr.co/",
   "description": "Thundrr is a TikTok LIVE agency and creator network, founded by Andrew Andrawes. It has been a TikTok LIVE creator network since 2022, with 1,500+ creators.",
-  "logo": "https://www.thundrr.co/assets/brand/logo-halo-512.png",
+  "logo": "https://www.thundrr.co/assets/brand/logo-halo-v2-512.png",
   "founder": {
     "@type": "Person",
     "name": "Andrew Andrawes",
@@ -4547,15 +4547,25 @@ html .div-card.has-floor::after,html .cta.starlit.has-floor::after,html .appwrap
 @media (min-width:2000px) and (min-height:1200px){ #live-home>.hero-in{zoom:1.3} }
 @media (min-width:2400px) and (min-height:1350px){ #live-home>.hero-in{zoom:1.42} }
 
-/* Split Halo lockup. Header bar height stays; the artwork keeps the h-flat-blue ratio. */
-.brand{width:174px;height:48px;min-height:0;flex:none;justify-content:flex-start;gap:0;padding:0;
+/* Lockup: owner's gradient halo plus Montserrat ExtraBold "thundrr." (hero .tword). */
+.brand{width:126px;height:32px;min-height:0;flex:none;justify-content:flex-start;align-items:center;gap:0;padding:0;
   border-radius:0;background:none;box-shadow:none;overflow:visible;
   -webkit-backdrop-filter:none;backdrop-filter:none}
-.brand .lockup{display:block;width:174px;height:34px;aspect-ratio:1707/334;flex:none}
-.foot-brand .lockup{display:block;width:204px;height:40px;aspect-ratio:1707/334;margin:0 0 20px}
+.brand .lockup,.foot-brand .lockup{display:flex;align-items:center;flex:none}
+.brand .lockup{width:126px;height:22px;gap:8px}
+.lockup-mark{display:block;flex:none}
+.lockup-word{font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:-.02em;color:#0062F0;
+  white-space:nowrap;font-synthesis:none}
+.brand .lockup-mark{width:22px;height:22px}
+.brand .lockup-word{font-size:22px;line-height:22px;width:96px;height:22px}
+.foot-brand .lockup{width:140px;height:24px;gap:8px;margin:0 0 20px}
+.foot-brand .lockup-mark{width:24px;height:24px}
+.foot-brand .lockup-word{font-size:24px;line-height:24px;width:108px;height:24px}
 @media (max-width:768px){
-  .brand{width:152px;height:44px}
-  .brand .lockup{width:152px;height:30px}
+  .brand{width:104px;height:28px}
+  .brand .lockup{width:104px;height:18px;gap:6px}
+  .brand .lockup-mark{width:18px;height:18px}
+  .brand .lockup-word{font-size:18px;line-height:18px;width:80px;height:18px}
 }
 </style>
 </head>
@@ -4578,29 +4588,29 @@ html .div-card.has-floor::after,html .cta.starlit.has-floor::after,html .appwrap
 <header class="nav" id="nav">
   <div class="nav-inner">
     <a class="brand" href="#top" data-home aria-label="Thundrr home">
-      <svg class="lockup" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1707 334" width="174" height="34" style="aspect-ratio:1707/334" aria-hidden="true" focusable="false">
-<defs>
-    <linearGradient id="halo-nav" x1="167" y1="0" x2="167" y2="334" gradientUnits="userSpaceOnUse">
-      <stop offset="0.02" stop-color="#56C2FE"/>
-      <stop offset="0.18" stop-color="#66CCFE"/>
-      <stop offset="0.36" stop-color="#5BC5FE"/>
-      <stop offset="0.52" stop-color="#4ABAFD"/>
-      <stop offset="0.68" stop-color="#34ACFC"/>
-      <stop offset="0.84" stop-color="#1998F9"/>
-      <stop offset="0.98" stop-color="#096BE9"/>
-    </linearGradient>
-  </defs>
-  <g fill="url(#halo-nav)" transform="scale(0.58820179)">
-    <g transform="translate(-4.150550,571.845704) scale(0.100000,-0.100000)">
-      <path d="M2645 5709 c-550 -43 -1091 -258 -1537 -611 -132 -104 -342 -314 -446 -446 -424 -535 -641 -1188 -619 -1857 7 -202 27 -362 68 -540 95 -418 282 -809 549 -1145 105 -133 314 -341 450 -449 101 -80 243 -178 341 -235 l47 -26 36 76 c20 42 36 82 36 88 0 7 -42 38 -92 70 -331 205 -631 504 -843 841 -71 112 -192 359 -239 486 -69 187 -120 399 -148 609 -16 129 -16 489 1 620 64 498 257 959 567 1350 157 198 433 444 658 584 481 301 1080 446 1636 395 199 -18 427 -64 584 -119 33 -11 65 -20 71 -20 11 0 85 140 85 160 0 12 -196 75 -320 104 -298 69 -573 89 -885 65z M4226 5284 c-20 -42 -36 -82 -36 -88 0 -7 39 -37 86 -66 319 -194 642 -516 849 -845 71 -113 192 -359 240 -489 230 -623 215 -1323 -41 -1934 -94 -223 -229 -452 -380 -642 -163 -205 -441 -450 -670 -592 -297 -184 -656 -314 -1016 -369 -114 -18 -188 -22 -363 -22 -121 0 -265 5 -320 11 -142 18 -330 58 -471 101 l-120 37 -37 -80 c-21 -45 -37 -84 -37 -88 0 -13 255 -88 401 -118 353 -73 687 -79 1039 -19 1370 233 2370 1415 2370 2804 0 549 -168 1104 -472 1560 -118 178 -199 277 -358 436 -181 182 -382 339 -581 453 l-47 26 -36 -76z M3514 4448 c-730 -742 -1519 -1552 -1522 -1562 -1 -6 163 -69 398 -151 220 -76 400 -140 400 -141 0 0 -109 -223 -241 -495 -133 -272 -290 -595 -350 -719 l-110 -225 139 140 c399 402 1542 1575 1542 1582 0 4 -180 71 -400 148 -220 77 -400 140 -400 141 0 2 678 1391 689 1413 7 11 10 21 8 21 -1 0 -70 -69 -153 -152z"/>
-    </g>
-  </g>
-  <g fill="#FFFFFF" transform="translate(462 44) scale(0.78997462 0.79027347)">
-    <g transform="translate(-4.000000,299.000000) scale(0.100000,-0.100000)">
-      <path d="M1890 1540 l0 -1450 345 0 345 0 0 583 c0 337 5 611 10 652 19 130 83 232 191 304 86 57 169 81 285 81 161 0 269 -51 331 -157 51 -88 53 -106 53 -810 l0 -653 350 0 350 0 0 693 c0 404 -4 729 -10 782 -15 133 -36 210 -86 312 -79 160 -203 263 -392 323 -103 33 -280 53 -390 45 -267 -22 -465 -104 -634 -263 -20 -19 -41 -31 -47 -28 -8 5 -11 161 -11 522 l0 514 -345 0 -345 0 0 -1450z M11507 2983 c-4 -3 -7 -233 -7 -510 0 -404 -3 -503 -13 -503 -7 0 -35 23 -62 51 -97 98 -247 172 -420 206 -110 22 -335 21 -439 -1 -193 -42 -319 -109 -451 -241 -105 -105 -169 -210 -215 -352 -43 -134 -61 -247 -67 -419 -12 -328 49 -595 179 -790 26 -39 85 -106 129 -148 62 -58 104 -88 173 -121 269 -130 584 -147 866 -47 114 40 261 150 335 251 17 22 37 41 46 41 17 0 23 -23 60 -242 l11 -68 284 0 284 0 0 1450 0 1450 -343 0 c-189 0 -347 -3 -350 -7z m-388 -1274 c36 -6 99 -27 139 -46 117 -57 189 -152 229 -303 13 -48 17 -105 17 -215 1 -169 -10 -225 -60 -331 -62 -131 -181 -212 -342 -234 -113 -15 -246 3 -337 46 -62 30 -134 102 -169 169 -47 93 -60 164 -60 350 0 181 12 254 56 341 33 67 101 138 165 171 63 34 170 61 247 62 27 1 79 -4 115 -10z M545 2808 c-5 -15 -135 -594 -135 -602 0 -3 -83 -6 -185 -6 l-185 0 0 -245 0 -245 169 0 170 0 3 -602 c4 -591 5 -604 27 -678 12 -41 34 -95 48 -120 65 -110 174 -188 321 -229 107 -29 261 -45 382 -38 107 6 319 39 378 58 l32 11 0 209 0 209 -142 0 c-181 0 -244 16 -293 73 -21 24 -38 58 -44 89 -7 31 -11 230 -11 533 l0 485 245 0 245 0 0 245 0 245 -245 0 -245 0 0 310 0 310 -265 0 c-204 0 -267 -3 -270 -12z M8545 2239 c-241 -31 -470 -148 -605 -308 -24 -28 -51 -51 -61 -51 -20 0 -21 4 -44 165 -8 61 -18 120 -20 133 l-5 22 -285 0 -285 0 0 -1055 0 -1055 350 0 350 0 0 613 c0 656 1 671 51 770 31 59 134 158 199 189 81 38 153 51 266 46 79 -3 110 -9 155 -30 103 -47 169 -139 189 -265 6 -32 10 -337 10 -690 l0 -633 345 0 346 0 -4 773 c-4 872 0 831 -84 1007 -38 78 -59 108 -122 170 -54 54 -97 86 -151 112 -97 48 -201 76 -326 88 -116 11 -173 11 -269 -1z M13704 2232 c-85 -22 -164 -59 -227 -107 -52 -40 -140 -148 -177 -218 -44 -83 -53 -68 -79 123 l-24 170 -283 0 -284 0 0 -1055 0 -1055 344 0 345 0 4 558 c4 615 5 624 69 745 43 79 103 139 179 178 86 43 184 58 377 59 l162 0 -2 288 -3 287 -55 18 c-35 12 -95 20 -165 23 -84 3 -127 0 -181 -14z M15400 2235 c-84 -19 -193 -74 -258 -131 -55 -48 -128 -144 -158 -206 -10 -22 -25 -38 -35 -38 -14 0 -19 16 -29 88 -7 48 -18 123 -24 167 l-11 80 -283 3 -282 2 0 -1055 0 -1055 344 0 345 0 3 563 c4 496 6 569 21 621 51 174 146 279 300 328 51 17 98 21 265 26 l202 5 0 283 c0 193 -3 285 -11 290 -58 35 -285 53 -389 29z M4560 1473 c0 -591 3 -745 15 -818 29 -179 84 -295 195 -406 59 -60 93 -85 160 -117 329 -159 812 -102 1091 128 41 33 90 80 109 105 23 29 42 44 55 42 18 -2 22 -18 42 -157 12 -85 22 -156 22 -157 1 -2 129 -3 286 -3 l285 0 0 1055 0 1055 -350 0 -350 0 0 -613 c0 -652 -1 -671 -49 -766 -30 -58 -116 -147 -174 -180 -87 -49 -154 -64 -281 -59 -93 3 -120 8 -166 29 -30 14 -69 38 -87 53 -45 38 -91 137 -103 221 -5 40 -10 336 -10 693 l0 622 -345 0 -345 0 0 -727z"/>
-    </g>
-  </g>
-</svg>
+      <span class="lockup">
+      <svg class="lockup-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 2048" width="22" height="22" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="halo-nav" gradientUnits="userSpaceOnUse" x1="619.79" y1="1905.28" x2="1427.21" y2="141.72">
+        <stop offset="0.000" stop-color="#1F6BFF"/>
+        <stop offset="0.125" stop-color="#1E77FF"/>
+        <stop offset="0.250" stop-color="#1F83FF"/>
+        <stop offset="0.375" stop-color="#228EFF"/>
+        <stop offset="0.500" stop-color="#2599FF"/>
+        <stop offset="0.625" stop-color="#2AA3FF"/>
+        <stop offset="0.750" stop-color="#2FAEFF"/>
+        <stop offset="0.875" stop-color="#35B8FF"/>
+        <stop offset="1.000" stop-color="#3CC2FF"/>
+        </linearGradient>
+      </defs>
+      <g fill="url(#halo-nav)">
+      <path d="M1357.43 113.00 A969.8 969.8 0 0 0 552.46 1871.22 L579.98 1811.11 A903.9 903.9 0 0 1 1329.91 173.12 Z"/>
+      <path d="M1494.54 175.78 A969.8 969.8 0 0 1 689.57 1934.00 L717.09 1873.88 A903.9 903.9 0 0 0 1467.02 235.89 Z"/>
+      <path d="M1294.00 433.00 L717.00 1022.50 L992.00 1121.00 L753.00 1614.00 L1330.00 1024.50 L1055.00 926.00 Z"/>
+      </g>
+    </svg>
+      <span class="lockup-word" aria-hidden="true">thundrr.</span>
+    </span>
     </a>
 
     <button class="home-btn" data-home aria-label="Back to home"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg><span>Home</span></button>
@@ -6016,29 +6026,29 @@ html .div-card.has-floor::after,html .cta.starlit.has-floor::after,html .appwrap
   <div class="shell">
     <div class="foot-grid">
       <div class="foot-brand">
-        <svg class="lockup" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1707 334" width="204" height="40" style="aspect-ratio:1707/334" role="img" aria-label="Thundrr">
-<defs>
-    <linearGradient id="halo-foot" x1="167" y1="0" x2="167" y2="334" gradientUnits="userSpaceOnUse">
-      <stop offset="0.02" stop-color="#56C2FE"/>
-      <stop offset="0.18" stop-color="#66CCFE"/>
-      <stop offset="0.36" stop-color="#5BC5FE"/>
-      <stop offset="0.52" stop-color="#4ABAFD"/>
-      <stop offset="0.68" stop-color="#34ACFC"/>
-      <stop offset="0.84" stop-color="#1998F9"/>
-      <stop offset="0.98" stop-color="#096BE9"/>
-    </linearGradient>
-  </defs>
-  <g fill="url(#halo-foot)" transform="scale(0.58820179)">
-    <g transform="translate(-4.150550,571.845704) scale(0.100000,-0.100000)">
-      <path d="M2645 5709 c-550 -43 -1091 -258 -1537 -611 -132 -104 -342 -314 -446 -446 -424 -535 -641 -1188 -619 -1857 7 -202 27 -362 68 -540 95 -418 282 -809 549 -1145 105 -133 314 -341 450 -449 101 -80 243 -178 341 -235 l47 -26 36 76 c20 42 36 82 36 88 0 7 -42 38 -92 70 -331 205 -631 504 -843 841 -71 112 -192 359 -239 486 -69 187 -120 399 -148 609 -16 129 -16 489 1 620 64 498 257 959 567 1350 157 198 433 444 658 584 481 301 1080 446 1636 395 199 -18 427 -64 584 -119 33 -11 65 -20 71 -20 11 0 85 140 85 160 0 12 -196 75 -320 104 -298 69 -573 89 -885 65z M4226 5284 c-20 -42 -36 -82 -36 -88 0 -7 39 -37 86 -66 319 -194 642 -516 849 -845 71 -113 192 -359 240 -489 230 -623 215 -1323 -41 -1934 -94 -223 -229 -452 -380 -642 -163 -205 -441 -450 -670 -592 -297 -184 -656 -314 -1016 -369 -114 -18 -188 -22 -363 -22 -121 0 -265 5 -320 11 -142 18 -330 58 -471 101 l-120 37 -37 -80 c-21 -45 -37 -84 -37 -88 0 -13 255 -88 401 -118 353 -73 687 -79 1039 -19 1370 233 2370 1415 2370 2804 0 549 -168 1104 -472 1560 -118 178 -199 277 -358 436 -181 182 -382 339 -581 453 l-47 26 -36 -76z M3514 4448 c-730 -742 -1519 -1552 -1522 -1562 -1 -6 163 -69 398 -151 220 -76 400 -140 400 -141 0 0 -109 -223 -241 -495 -133 -272 -290 -595 -350 -719 l-110 -225 139 140 c399 402 1542 1575 1542 1582 0 4 -180 71 -400 148 -220 77 -400 140 -400 141 0 2 678 1391 689 1413 7 11 10 21 8 21 -1 0 -70 -69 -153 -152z"/>
-    </g>
-  </g>
-  <g fill="#FFFFFF" transform="translate(462 44) scale(0.78997462 0.79027347)">
-    <g transform="translate(-4.000000,299.000000) scale(0.100000,-0.100000)">
-      <path d="M1890 1540 l0 -1450 345 0 345 0 0 583 c0 337 5 611 10 652 19 130 83 232 191 304 86 57 169 81 285 81 161 0 269 -51 331 -157 51 -88 53 -106 53 -810 l0 -653 350 0 350 0 0 693 c0 404 -4 729 -10 782 -15 133 -36 210 -86 312 -79 160 -203 263 -392 323 -103 33 -280 53 -390 45 -267 -22 -465 -104 -634 -263 -20 -19 -41 -31 -47 -28 -8 5 -11 161 -11 522 l0 514 -345 0 -345 0 0 -1450z M11507 2983 c-4 -3 -7 -233 -7 -510 0 -404 -3 -503 -13 -503 -7 0 -35 23 -62 51 -97 98 -247 172 -420 206 -110 22 -335 21 -439 -1 -193 -42 -319 -109 -451 -241 -105 -105 -169 -210 -215 -352 -43 -134 -61 -247 -67 -419 -12 -328 49 -595 179 -790 26 -39 85 -106 129 -148 62 -58 104 -88 173 -121 269 -130 584 -147 866 -47 114 40 261 150 335 251 17 22 37 41 46 41 17 0 23 -23 60 -242 l11 -68 284 0 284 0 0 1450 0 1450 -343 0 c-189 0 -347 -3 -350 -7z m-388 -1274 c36 -6 99 -27 139 -46 117 -57 189 -152 229 -303 13 -48 17 -105 17 -215 1 -169 -10 -225 -60 -331 -62 -131 -181 -212 -342 -234 -113 -15 -246 3 -337 46 -62 30 -134 102 -169 169 -47 93 -60 164 -60 350 0 181 12 254 56 341 33 67 101 138 165 171 63 34 170 61 247 62 27 1 79 -4 115 -10z M545 2808 c-5 -15 -135 -594 -135 -602 0 -3 -83 -6 -185 -6 l-185 0 0 -245 0 -245 169 0 170 0 3 -602 c4 -591 5 -604 27 -678 12 -41 34 -95 48 -120 65 -110 174 -188 321 -229 107 -29 261 -45 382 -38 107 6 319 39 378 58 l32 11 0 209 0 209 -142 0 c-181 0 -244 16 -293 73 -21 24 -38 58 -44 89 -7 31 -11 230 -11 533 l0 485 245 0 245 0 0 245 0 245 -245 0 -245 0 0 310 0 310 -265 0 c-204 0 -267 -3 -270 -12z M8545 2239 c-241 -31 -470 -148 -605 -308 -24 -28 -51 -51 -61 -51 -20 0 -21 4 -44 165 -8 61 -18 120 -20 133 l-5 22 -285 0 -285 0 0 -1055 0 -1055 350 0 350 0 0 613 c0 656 1 671 51 770 31 59 134 158 199 189 81 38 153 51 266 46 79 -3 110 -9 155 -30 103 -47 169 -139 189 -265 6 -32 10 -337 10 -690 l0 -633 345 0 346 0 -4 773 c-4 872 0 831 -84 1007 -38 78 -59 108 -122 170 -54 54 -97 86 -151 112 -97 48 -201 76 -326 88 -116 11 -173 11 -269 -1z M13704 2232 c-85 -22 -164 -59 -227 -107 -52 -40 -140 -148 -177 -218 -44 -83 -53 -68 -79 123 l-24 170 -283 0 -284 0 0 -1055 0 -1055 344 0 345 0 4 558 c4 615 5 624 69 745 43 79 103 139 179 178 86 43 184 58 377 59 l162 0 -2 288 -3 287 -55 18 c-35 12 -95 20 -165 23 -84 3 -127 0 -181 -14z M15400 2235 c-84 -19 -193 -74 -258 -131 -55 -48 -128 -144 -158 -206 -10 -22 -25 -38 -35 -38 -14 0 -19 16 -29 88 -7 48 -18 123 -24 167 l-11 80 -283 3 -282 2 0 -1055 0 -1055 344 0 345 0 3 563 c4 496 6 569 21 621 51 174 146 279 300 328 51 17 98 21 265 26 l202 5 0 283 c0 193 -3 285 -11 290 -58 35 -285 53 -389 29z M4560 1473 c0 -591 3 -745 15 -818 29 -179 84 -295 195 -406 59 -60 93 -85 160 -117 329 -159 812 -102 1091 128 41 33 90 80 109 105 23 29 42 44 55 42 18 -2 22 -18 42 -157 12 -85 22 -156 22 -157 1 -2 129 -3 286 -3 l285 0 0 1055 0 1055 -350 0 -350 0 0 -613 c0 -652 -1 -671 -49 -766 -30 -58 -116 -147 -174 -180 -87 -49 -154 -64 -281 -59 -93 3 -120 8 -166 29 -30 14 -69 38 -87 53 -45 38 -91 137 -103 221 -5 40 -10 336 -10 693 l0 622 -345 0 -345 0 0 -727z"/>
-    </g>
-  </g>
-</svg>
+        <span class="lockup" role="img" aria-label="Thundrr">
+        <svg class="lockup-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 2048" width="24" height="24" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="halo-foot" gradientUnits="userSpaceOnUse" x1="619.79" y1="1905.28" x2="1427.21" y2="141.72">
+        <stop offset="0.000" stop-color="#1F6BFF"/>
+        <stop offset="0.125" stop-color="#1E77FF"/>
+        <stop offset="0.250" stop-color="#1F83FF"/>
+        <stop offset="0.375" stop-color="#228EFF"/>
+        <stop offset="0.500" stop-color="#2599FF"/>
+        <stop offset="0.625" stop-color="#2AA3FF"/>
+        <stop offset="0.750" stop-color="#2FAEFF"/>
+        <stop offset="0.875" stop-color="#35B8FF"/>
+        <stop offset="1.000" stop-color="#3CC2FF"/>
+        </linearGradient>
+      </defs>
+      <g fill="url(#halo-foot)">
+      <path d="M1357.43 113.00 A969.8 969.8 0 0 0 552.46 1871.22 L579.98 1811.11 A903.9 903.9 0 0 1 1329.91 173.12 Z"/>
+      <path d="M1494.54 175.78 A969.8 969.8 0 0 1 689.57 1934.00 L717.09 1873.88 A903.9 903.9 0 0 0 1467.02 235.89 Z"/>
+      <path d="M1294.00 433.00 L717.00 1022.50 L992.00 1121.00 L753.00 1614.00 L1330.00 1024.50 L1055.00 926.00 Z"/>
+      </g>
+    </svg>
+        <span class="lockup-word">thundrr.</span>
+      </span>
         <p>A TikTok LIVE agency and creator network. We manage LIVE creators, run Shop affiliate programs, and pair travel creators with hotels — with a named human on every account.</p>
         <div class="socials">
           <a class="social" href="https://www.linkedin.com/company/thundrrco" target="_blank" rel="noopener" aria-label="LinkedIn">
