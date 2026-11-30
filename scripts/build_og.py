@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a 1200x630 social image for each guide.
 
-Same C2 variant 1 cover as the cards: a video frame graded to THUNDRR blue,
+Same C2 variant 1 cover as the cards: a video frame graded to thundrr blue,
 the topic word, and the title (accent phrase in light blue). Frame choice
 matches _includes/guides/cover.html: cover_frame wins, otherwise a hash of
 the slug into the topic pool in _data/guide_topics.yml.

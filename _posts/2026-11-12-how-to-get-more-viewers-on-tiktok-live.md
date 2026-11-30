@@ -1,7 +1,7 @@
 ---
 title: "How to get more viewers on TikTok LIVE"
 accent: "on TikTok LIVE"
-seo_title: "How to Get More Viewers and Views on TikTok LIVE (2026) | Thundrr"
+seo_title: "How to Get More Viewers and Views on TikTok LIVE (2026) | thundrr"
 description: "Low TikTok LIVE views? Why it happens and what helps: stay eligible for recommendations, go LIVE on a schedule, promote beforehand and hold the first minutes."
 summary: "How to get more viewers on TikTok LIVE with eligibility, a schedule, pre-LIVE promotion, and a stronger opening."
 date: 2026-11-12
@@ -70,9 +70,9 @@ Do not stream movies, TV, pay-per-view sports, or another creator's videos, incl
 > **Tip** Pause the LIVE if you leave the chair. An empty frame is one of the things TikTok tells creators to avoid.
 {: .callout .tip}
 
-On the roster, the [THUNDRR LIVE app](/app/) shows diamonds, LIVE hours and active days as you stream, and THUNDRR AI coaches from your own stats.
+On the roster, the [thundrr LIVE app](/app/) shows diamonds, LIVE hours and active days as you stream, and thundrr AI coaches from your own stats.
 
-{% include cta.html title="Want help reading your LIVEs?" text="Thundrr is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
+{% include cta.html title="Want help reading your LIVEs?" text="thundrr is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
 
 ## Go LIVE on a schedule, and stay for the session
 
@@ -133,7 +133,7 @@ Sort past LIVEs by most viewed and see which topic held a room. Compare a LIVE p
 > People stay when they know who you are, what this LIVE is about, and that you can hear them.
 {: .pull}
 
-A manager can help you read a week of those numbers and keep the next schedule honest. At Thundrr, a [TikTok LIVE agency](https://www.thundrr.co/) and creator network, every creator gets a dedicated creator manager. No agency can guarantee viewers.
+A manager can help you read a week of those numbers and keep the next schedule honest. At thundrr, a [TikTok LIVE agency](https://www.thundrr.co/) and creator network, every creator gets a dedicated creator manager. No agency can guarantee viewers.
 
 TikTok decides which LIVEs are recommended. A promise of a viewer count or a payout is a reason to walk away.
 
@@ -142,4 +142,4 @@ TikTok decides which LIVEs are recommended. A promise of a viewer count or a pay
 > **Heads up** No agency can place your LIVE on the For You feed. Recommendation stays with TikTok.
 {: .callout .warn}
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

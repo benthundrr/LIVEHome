@@ -1,7 +1,7 @@
 ---
 title: "How LIVE Fest 2026 points and rankings work"
 accent: "rankings work"
-seo_title: "LIVE Fest 2026 Points and Rankings | Thundrr"
+seo_title: "LIVE Fest 2026 Points and Rankings | thundrr"
 description: "How TikTok scores LIVE Fest 2026: Gifts, Votes, Power League tracks, Double Blast, and what to confirm on your campaign page."
 summary: "How Gifts, Votes, tracks, and bonuses become LIVE Fest 2026 points."
 date: 2026-11-12
@@ -70,7 +70,7 @@ Talent League uses Music, Dancing, and Gaming tracks and two rounds. The Talent 
 
 The Talent video scores Music and Dancing FEST Gifts, including interactive Gifts, at 1 Coin = 2 points, with 1 Vote = 1 point, 1 gifter = 100 points, and 100 viewers = 40 points. Gaming on that video uses regular Gifts at 1 Coin = 1 point, FEST Gifts at 1 Coin = 2 points, 1 Vote = 1 point, 1 gifter = 100 points, and 1 Super Fan = 500 points. Take the Stage is a Music and Dancing bonus. The rules say the highest-scoring Take the Stage of the day counts as 5x points, attempts are unlimited, and a session that crosses midnight counts on the day it ends.
 
-{% include cta.html title="Want help reading your track?" text="Thundrr is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
+{% include cta.html title="Want help reading your track?" text="thundrr is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
 
 ## Crossover League
 
@@ -90,7 +90,7 @@ The points for each day a creator goes LIVE are the line to double-check. The Cr
 
 ## How tracks and rounds work
 
-Power League does the track split before the league starts. Creators in the same region are placed using the highest number of Diamonds collected in any single month during the six-month period, as of the date in the rules. The number of tracks changes by region. This is the 2026 use of Diamonds. The campaign strings do not name a Diamond Track. That name is how TikTok labeled a 2024 result, including "LIVE FEST 2024: 2nd place, US Diamond Track" for Thundrr.
+Power League does the track split before the league starts. Creators in the same region are placed using the highest number of Diamonds collected in any single month during the six-month period, as of the date in the rules. The number of tracks changes by region. This is the 2026 use of Diamonds. The campaign strings do not name a Diamond Track. That name is how TikTok labeled a 2024 result, including "LIVE FEST 2024: 2nd place, US Diamond Track" for thundrr.
 
 The Power League one-pager then describes the path. In round 1, how many creators advance depends on the track. TikTok has not published one universal cutoff. Advancing creators merge into three tracks for the later rounds: Legend, Crown, and Rising. Round 3 keeps those three tracks, and top creators from them advance to the global finals. The public page dates the whole Power League from November 20 to December 6, 2026, and the global finals from December 17 to 21. The day-by-day round calendar is inside the app.
 
@@ -111,11 +111,11 @@ Preparation is the part you can do before the board opens. Update the app, sign 
 4. **Stay on the track you confirmed** Talent League can remove a creator who stops showing that talent.
 {: .steps}
 
-A manager can help you turn that page into a week you can actually host. At Thundrr, a TikTok LIVE agency and creator network, every creator gets a dedicated creator manager. Thundrr is free to join, with no fee, no cut of your Diamonds, and no contract. Nothing in that support promises a rank. TikTok confirms the official points after each module. Creators can also follow TikTok LIVE Fest progress in the [THUNDRR LIVE app](/app/).
+A manager can help you turn that page into a week you can actually host. At thundrr, a TikTok LIVE agency and creator network, every creator gets a dedicated creator manager. thundrr is free to join, with no fee, no cut of your Diamonds, and no contract. Nothing in that support promises a rank. TikTok confirms the official points after each module. Creators can also follow TikTok LIVE Fest progress in the [thundrr LIVE app](/app/).
 
 [How to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/) is the everyday version of the same work: a schedule people can plan around, and a LIVE that gives them a reason to stay.
 
 > **Heads up** Screenshot the rate on your campaign page before a round starts. Videos and rules agree on the rates above, and a later in-app update is the one that counts.
 {: .callout .warn}
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

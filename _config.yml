@@ -2,7 +2,7 @@
 # index.html, join/, 404.html and CNAME have no front matter, so GitHub Pages
 # copies them exactly as they are.
 
-title: Thundrr
+title: thundrr
 url: https://www.thundrr.co
 baseurl: ""
 timezone: America/Los_Angeles
@@ -30,11 +30,11 @@ defaults:
       permalink: /blog/:title/
 
 guides:
-  author: THUNDRR
+  author: thundrr
   logo: https://www.thundrr.co/assets/brand/logo-halo-v2-512.png
   logo_footer: https://www.thundrr.co/assets/brand/lockup-halo-v2-white.png
   default_image: https://www.thundrr.co/assets/brand/og-halo-v2.png
-  default_image_alt: Thundrr, a TikTok LIVE agency and creator network
+  default_image_alt: thundrr, a TikTok LIVE agency and creator network
   join_url: https://www.thundrr.co/join/
   ga_id: G-0YGVG14X39
 

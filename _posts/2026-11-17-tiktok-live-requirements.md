@@ -1,7 +1,7 @@
 ---
 title: "TikTok LIVE requirements 2026: age, followers and access"
 accent: "followers and access"
-seo_title: "How Many Followers Do You Need to Go LIVE on TikTok? (2026) | Thundrr"
+seo_title: "How Many Followers Do You Need to Go LIVE on TikTok? (2026) | thundrr"
 description: "The follower and age rules to go LIVE on TikTok in 2026, why they differ by region, how to unlock LIVE Gifts, and what to do if the LIVE button is missing."
 summary: "What TikTok requires to go LIVE, what LIVE Gifts add, and why the LIVE button might be missing."
 date: 2026-11-17
@@ -13,7 +13,7 @@ takeaways:
   - "TikTok's Help Center lists 1,000 followers to go LIVE, and says that number may vary across regions."
   - "LIVE Gifts add more rules: 18 or older (19 in South Korea), a supported location and an account in good standing."
   - "A missing LIVE button usually comes down to age, followers, location or account standing."
-  - "No agency can grant LIVE access or skip TikTok's requirements, Thundrr included."
+  - "No agency can grant LIVE access or skip TikTok's requirements, thundrr included."
 faq:
   - q: "What are the requirements to go LIVE on TikTok?"
     a: "TikTok's Help Center says you must be at least 18 and have 1,000 followers, a number that may vary across regions. LIVE also has to be available where you are, and TikTok asks you to follow its Community Guidelines and Terms of Service."
@@ -25,8 +25,8 @@ faq:
     a: "TikTok says you must be 18 or older to go LIVE. To send or receive LIVE Gifts, you must be at least 18, or 19 in South Korea."
   - q: "Why can't I go LIVE on TikTok?"
     a: "The common reasons are being under 18 or not having your age confirmed, not meeting the follower requirement for your region, living where LIVE isn't available, or a restriction on your account after a rule violation."
-  - q: "Can Thundrr get me LIVE access?"
-    a: "No. Only TikTok grants LIVE access, and no agency can bypass its requirements. A Thundrr creator manager can help you understand the requirements."
+  - q: "Can thundrr get me LIVE access?"
+    a: "No. Only TikTok grants LIVE access, and no agency can bypass its requirements. A thundrr creator manager can help you understand the requirements."
 ---
 
 **Quick answer:** TikTok's Help Center lists 1,000 followers and a minimum age of 18 to go LIVE, and notes that the follower number may vary across regions. LIVE also has to be available where you live, and your account needs to follow TikTok's Community Guidelines.
@@ -79,7 +79,7 @@ TikTok's guide to [LIVE monetization requirements](https://www.tiktok.com/live/c
 
 Want to know what happens to Gifts after that? Read [TikTok Diamonds to USD](/blog/tiktok-diamonds-to-usd/).
 
-{% include cta.html title="Already going LIVE?" text="Thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Already going LIVE?" text="thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Why you can't go LIVE
 
@@ -113,7 +113,7 @@ If you're not active on TikTok LIVE or you're coming from another platform, TikT
 
 ## Can an agency help you go LIVE?
 
-An agency can't grant LIVE access or bypass TikTok's requirements. That includes Thundrr. An agency can only help you once you can go LIVE and collect Diamonds, which is why our [guide to joining a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/) starts with checking your eligibility.
+An agency can't grant LIVE access or bypass TikTok's requirements. That includes thundrr. An agency can only help you once you can go LIVE and collect Diamonds, which is why our [guide to joining a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/) starts with checking your eligibility.
 
 What an agency can do is help you understand the rules. TikTok's monetization requirements guide says that while eligibility is determined by platform rules and regional requirements, Creator Networks can help creators stay aligned with those standards through operational guidance and ongoing support.
 
@@ -122,22 +122,22 @@ What an agency can do is help you understand the rules. TikTok's monetization re
 
 If someone claims they can get you around TikTok's requirements, read [Are TikTok LIVE agencies legit?](/blog/are-tiktok-live-agencies-legit/) before you share anything.
 
-## Where Thundrr fits in
+## Where thundrr fits in
 
-Thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. Thundrr takes no cut of your Diamonds.
+Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds.
 
-Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app. Your manager can help you understand TikTok's LIVE and LIVE Gifts requirements.
+Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app. Your manager can help you understand TikTok's LIVE and LIVE Gifts requirements.
 
-{% include graphic.html name="manager" caption="Your creator manager is one message away in the THUNDRR app." %}
+{% include graphic.html name="manager" caption="Your creator manager is one message away in the thundrr app." %}
 
-The THUNDRR LIVE app also shows your Diamonds, LIVE hours and active days on your dashboard, and you can compete in battles and tournaments hosted by Thundrr.
+The thundrr LIVE app also shows your Diamonds, LIVE hours and active days on your dashboard, and you can compete in battles and tournaments hosted by thundrr.
 
 Once you're LIVE, read [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/) and [how to get more gifts on TikTok LIVE](/blog/how-to-get-more-gifts-on-tiktok-live/). New to agencies? Start with [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/).
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

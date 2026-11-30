@@ -1,7 +1,7 @@
 ---
 title: "Do TikTok LIVE agencies take your Diamonds?"
 accent: "take your Diamonds?"
-seo_title: "Do TikTok LIVE Agencies Take Your Diamonds? | Thundrr"
+seo_title: "Do TikTok LIVE Agencies Take Your Diamonds? | thundrr"
 description: "How TikTok LIVE agencies get paid: how Coins, Gifts and Diamonds flow, where TikTok's agency bonuses fit, and the questions to ask before you join."
 summary: "How Coins, Gifts and Diamonds flow, how agencies get paid, and what to ask before you join."
 date: 2026-11-15
@@ -13,18 +13,18 @@ takeaways:
   - "TikTok's Virtual Items Policy bars transferring Diamonds to a third party unless TikTok allows it in writing."
   - "TikTok says Creator Networks can earn monthly bonuses through its own incentive programs."
   - "Any fee or share an agency charges comes from its own agreement, so get the terms in writing."
-  - "Thundrr is free to join, with no fee, no cut of your Diamonds and no contract."
+  - "thundrr is free to join, with no fee, no cut of your Diamonds and no contract."
 faq:
   - q: "Do TikTok LIVE agencies take a cut of your Diamonds?"
-    a: "TikTok's Virtual Items Policy says Diamonds can't be transferred to a third party unless TikTok permits it in writing, and TikTok describes agency income as monthly bonuses from its own incentive programs. Any fee or share an agency charges would come from its own agreement, so ask before you sign. Thundrr takes no cut."
+    a: "TikTok's Virtual Items Policy says Diamonds can't be transferred to a third party unless TikTok permits it in writing, and TikTok describes agency income as monthly bonuses from its own incentive programs. Any fee or share an agency charges would come from its own agreement, so ask before you sign. thundrr takes no cut."
   - q: "How do TikTok LIVE agencies make money?"
     a: "TikTok says registered Creator Networks can take part in exclusive incentive programs for monthly bonuses, and can review those bonuses and payouts in LIVE Backstage, TikTok's operations platform for networks."
   - q: "What percentage do TikTok LIVE agencies take?"
-    a: "TikTok's Creator Network pages don't describe agencies taking any percentage of creator earnings. If an agency asks for one, that's a term in its own contract. Thundrr takes no cut of your Diamonds."
+    a: "TikTok's Creator Network pages don't describe agencies taking any percentage of creator earnings. If an agency asks for one, that's a term in its own contract. thundrr takes no cut of your Diamonds."
   - q: "How do Diamonds turn into money?"
     a: "TikTok's Virtual Items Policy says you can choose to withdraw Diamonds for monetary compensation in US dollars. TikTok calculates the amount based on various factors, including the number of Diamonds you've collected."
-  - q: "Does it cost anything to join Thundrr?"
-    a: "No. Thundrr is free to join, with no fee, no cut of your Diamonds and no contract."
+  - q: "Does it cost anything to join thundrr?"
+    a: "No. thundrr is free to join, with no fee, no cut of your Diamonds and no contract."
 ---
 
 ## How the money flows on TikTok LIVE
@@ -62,11 +62,11 @@ So the agency money TikTok describes comes from TikTok's own programs. None of t
 
 An agency's own agreement is a separate matter. Any fee or share an agency charges you is set by its contract, so read the terms before you sign.
 
-{% include cta.html title="Looking for a free agency?" text="Thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
+{% include cta.html title="Looking for a free agency?" text="thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
 
-## Thundrr's model, stated plainly
+## thundrr's model, stated plainly
 
-Thundrr is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
@@ -74,21 +74,21 @@ Thundrr is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network f
 
 Joining is free, with no fee, no cut of your Diamonds and no contract.
 
-| What you get | On your own | With Thundrr |
+| What you get | On your own | With thundrr |
 |---|---|---|
 | Fee to join | None | None |
 | Cut of your Diamonds | None | None |
 | Contract | None | None |
 | A dedicated creator manager | No | Yes |
-| THUNDRR AI, an in-app LIVE coach | No | Yes |
-| Battles and tournaments hosted by Thundrr | No | Yes |
+| thundrr AI, an in-app LIVE coach | No | Yes |
+| Battles and tournaments hosted by thundrr | No | Yes |
 {: .compare}
 
-Every Thundrr creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app. The app is also the community channel, where Thundrr creators chat with each other.
+Every thundrr creator gets a dedicated creator manager, one tap away in app messages in the thundrr app. The app is also the community channel, where thundrr creators chat with each other.
 
-{% include graphic.html name="manager" caption="Your creator manager is one message away in the THUNDRR app." %}
+{% include graphic.html name="manager" caption="Your creator manager is one message away in the thundrr app." %}
 
-The THUNDRR LIVE app also shows your Diamonds, LIVE hours and active days on your dashboard, with LIVE recaps after you stream. THUNDRR AI, the in-app LIVE coach, answers questions any time.
+The thundrr LIVE app also shows your Diamonds, LIVE hours and active days on your dashboard, with LIVE recaps after you stream. thundrr AI, the in-app LIVE coach, answers questions any time.
 
 ## Questions to ask any agency
 
@@ -109,4 +109,4 @@ If you're new to agencies, start with [what a TikTok LIVE agency is](/blog/what-
 
 More reading: [How to join a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/) and [How to get more gifts on TikTok LIVE](/blog/how-to-get-more-gifts-on-tiktok-live/). For how Diamonds turn into US dollars, read [TikTok Diamonds to USD: how LIVE Gifts turn into money](/blog/tiktok-diamonds-to-usd/).
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

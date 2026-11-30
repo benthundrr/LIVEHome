@@ -1,7 +1,7 @@
 ---
 title: "What TikTok LIVE Fest 2026 is and how to join"
 accent: "how to join"
-seo_title: "TikTok LIVE Fest 2026: How It Works and Every League | Thundrr"
+seo_title: "TikTok LIVE Fest 2026: How It Works and Every League | thundrr"
 description: "How TikTok LIVE Fest 2026 works: the dates TikTok has published, how to sign up, what each league scores and how the Global Finals fit in."
 summary: "When LIVE Fest 2026 is, how to join, and what each league covers."
 date: 2026-11-12
@@ -86,7 +86,7 @@ The sign-up video names three milestones for those early points: 500 points for 
 
 Talent League has a separate audition, and the rules say that audition starts on November 6, 2026. Music, dancing, and gaming each have their own entry line on the Talent League video.
 
-{% include cta.html title="Want a manager for LIVE Fest?" text="Thundrr is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
+{% include cta.html title="Want a manager for LIVE Fest?" text="thundrr is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
 
 ## The leagues that open after sign-up
 
@@ -117,16 +117,16 @@ Leaderboards can move. The rules say the points on a board may contain errors, a
 
 Creators enter on their own campaign page. TikTok's published rules do not describe a separate agency leaderboard for 2026. A creator network can help you read that page, keep a schedule, and tell viewers how support works. It cannot place you on a board.
 
-Thundrr is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network of 1,500+ creators, and a creator network since 2022. Founded by Andrew Andrawes, it is free to join, with no fee, no cut of your Diamonds, and no contract. Every creator gets a dedicated creator manager.
+thundrr is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network of 1,500+ creators, and a creator network since 2022. Founded by Andrew Andrawes, it is free to join, with no fee, no cut of your Diamonds, and no contract. Every creator gets a dedicated creator manager.
 
 - **1,500+** creators
 - **2022** creator network since
 - **0** fee to join
 {: .stats}
 
-Results for the network include "Ranked top three in LIVE Fest: US 2023" and "LIVE FEST 2024: 2nd place, US Diamond Track." A past result does not predict a 2026 rank. Creators can follow TikTok LIVE Fest progress in the [THUNDRR LIVE app](/app/).
+Results for the network include "Ranked top three in LIVE Fest: US 2023" and "LIVE FEST 2024: 2nd place, US Diamond Track." A past result does not predict a 2026 rank. Creators can follow TikTok LIVE Fest progress in the [thundrr LIVE app](/app/).
 
-| What you get | On your own | With Thundrr |
+| What you get | On your own | With thundrr |
 |---|---|---|
 | The campaign page and Event Rules | Yes | Yes |
 | A dedicated creator manager | No | Yes |
@@ -142,4 +142,4 @@ Results for the network include "Ranked top three in LIVE Fest: US 2023" and "LI
 > **Heads up** Anyone who promises a LIVE Fest rank or a viewer count is guessing. TikTok scores the campaign.
 {: .callout .warn}
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

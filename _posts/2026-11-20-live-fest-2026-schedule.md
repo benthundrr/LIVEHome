@@ -1,7 +1,7 @@
 ---
 title: "TikTok LIVE Fest 2026 schedule and key dates"
 accent: "and key dates"
-seo_title: "TikTok LIVE Fest 2026 Schedule and Dates | Thundrr"
+seo_title: "TikTok LIVE Fest 2026 Schedule and Dates | thundrr"
 description: "Every TikTok LIVE Fest 2026 date TikTok has published, from sign-up to Power League, Fandom League and global finals, plus the dates still unannounced."
 summary: "Every LIVE Fest 2026 date TikTok has published so far, and the ones it hasn't announced yet."
 date: 2026-11-20
@@ -72,7 +72,7 @@ The in-app sign-up video lines up with November 6. It says the sign-up round ran
 
 Sign-up mattered for early points. TikTok's Event Rules say signing up with I'm in awarded early points that carry into the overall Power League leaderboard one-to-one. Creators who missed sign-up can still take part, without those early points. Confirm on your campaign page. [What TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/) walks through sign-up.
 
-{% include cta.html title="Want a manager for LIVE Fest?" text="Thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want a manager for LIVE Fest?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Dates TikTok hasn't announced
 
@@ -115,19 +115,19 @@ The dates above only help if you plan your LIVEs around them. These steps use wh
 
 Who can take part, and what can remove you, is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/). You also have to meet TikTok's [LIVE requirements](/blog/tiktok-live-requirements/) to go LIVE at all. For tactics inside each round, read [how to get more points in TikTok LIVE Fest 2026](/blog/how-to-get-more-points-live-fest/).
 
-## Where Thundrr fits
+## Where thundrr fits
 
-Thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
-Thundrr is a [TikTok LIVE agency and creator network](/) that has worked with 1,500+ creators since 2022.
+thundrr is a [TikTok LIVE agency and creator network](/) that has worked with 1,500+ creators since 2022.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. Thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, and creators can follow their TikTok LIVE Fest progress in the app.
+Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, and creators can follow their TikTok LIVE Fest progress in the app.
 
-Thundrr's results in past TikTok events include:
+thundrr's results in past TikTok events include:
 
 - 'Ranked top three in LIVE Fest: US 2023'
 - LIVE FEST 2024: 2nd Place, US Diamond Track
@@ -138,4 +138,4 @@ Thundrr's results in past TikTok events include:
 
 A past result doesn't predict a 2026 rank. TikTok runs the LIVE Fest leaderboards, and no agency can promise a place on them.
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

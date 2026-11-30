@@ -1,7 +1,7 @@
 ---
 title: "LIVE Fest Fandom League 2026: how it works"
 accent: "how it works"
-seo_title: "LIVE Fest Fandom League 2026: How It Works | Thundrr"
+seo_title: "LIVE Fest Fandom League 2026: How It Works | thundrr"
 description: "How TikTok LIVE Fest 2026 Fandom League works, December 9 to 15: six tracks, scoring, how fans help and a prep checklist before it starts."
 summary: "Dates, tracks, scoring and a prep checklist for Fandom League, December 9 to 15."
 date: 2026-11-21
@@ -74,7 +74,7 @@ Two bonuses sit on top of that base. Confirm both on your campaign page.
 
 How Double Blast and Bonus Hour work, including the rule that they can't overlap, is in [Double Blast and Bonus Hour in LIVE Fest 2026](/blog/live-fest-2026-double-blast-bonus-hour/). The full scoring comparison across leagues is in [how LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/).
 
-{% include cta.html title="Want help getting ready for Fandom League?" text="Thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help getting ready for Fandom League?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## How fans help
 
@@ -109,18 +109,18 @@ You also have to meet TikTok's [LIVE requirements](/blog/tiktok-live-requirement
 > **Heads up** A post that names the six Fandom tracks, or gives an advance cutoff, is guessing unless it came from your campaign page. TikTok hasn't published those details publicly.
 {: .callout .warn}
 
-## Where Thundrr fits
+## Where thundrr fits
 
-Thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. Thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your Fandom track and plan your LIVEs. Creators also take part in battles and tournaments hosted by Thundrr, and can follow their TikTok LIVE Fest progress in the app.
+Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your Fandom track and plan your LIVEs. Creators also take part in battles and tournaments hosted by thundrr, and can follow their TikTok LIVE Fest progress in the app.
 
-Thundrr's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', LIVE FEST 2024: 2nd Place, US Diamond Track, and Community FEST 2024: 3rd Place, US Diamond Track. A past result doesn't predict a 2026 rank, and no agency can promise one. TikTok runs the LIVE Fest leaderboards.
+thundrr's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', LIVE FEST 2024: 2nd Place, US Diamond Track, and Community FEST 2024: 3rd Place, US Diamond Track. A past result doesn't predict a 2026 rank, and no agency can promise one. TikTok runs the LIVE Fest leaderboards.
 
 {% include graphic.html name="manager" caption="A creator manager can help you read your Fandom League track and keep the days you said you would go LIVE." %}
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

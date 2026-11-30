@@ -1,7 +1,7 @@
 ---
 title: "TikTok LIVE Fest 2026 in the US: a guide for US creators"
 accent: "for US creators"
-seo_title: "LIVE Fest 2026 USA: Who Can Join and the US Event | Thundrr"
+seo_title: "LIVE Fest 2026 USA: Who Can Join and the US Event | thundrr"
 description: "Can US creators join TikTok LIVE Fest 2026? Who is eligible, including Puerto Rico, plus the Creator Academy and what TikTok said about the US event."
 summary: "Eligibility in the US, the LIVE Fest Creator Academy, and what we know about the 2027 US regional event."
 date: 2026-11-24
@@ -83,7 +83,7 @@ TikTok's [November 11 announcement](https://newsroom.tiktok.com/tiktok-live-fest
 
 The US spans several time zones, so read every time on your campaign page as it shows on your phone. That goes double for Bonus Hour: confirm in the app what local time it runs for you. The full calendar is in the [LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/).
 
-{% include cta.html title="Competing in LIVE Fest from the US?" text="Thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Competing in LIVE Fest from the US?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## The LIVE Fest Creator Academy in the US
 
@@ -132,22 +132,22 @@ Treat anything on this list as unannounced until TikTok publishes it. We'll upda
 > **Heads up** Any page that gives a US regional date right now is guessing. Check TikTok's newsroom and your campaign page.
 {: .callout .warn}
 
-## How Thundrr helps US creators in LIVE Fest
+## How thundrr helps US creators in LIVE Fest
 
 LIVE Fest points come from your LIVEs and your viewers, and the rates sit on your campaign page. For tactics, read [how to get more points in TikTok LIVE Fest 2026](/blog/how-to-get-more-points-live-fest/), [Double Blast and Bonus Hour](/blog/live-fest-2026-double-blast-bonus-hour/) and [how LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/). Every rate there comes from TikTok's in-app materials, so confirm on your campaign page.
 
-Thundrr is a TikTok LIVE agency founded by Andrew Andrawes, based in Los Angeles. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a TikTok LIVE agency founded by Andrew Andrawes, based in Los Angeles. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. Thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page and plan your LIVEs around the US time zones your viewers are in.
+Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page and plan your LIVEs around the US time zones your viewers are in.
 
-Creators can follow their TikTok LIVE Fest progress in the [THUNDRR LIVE app](/app/) and take part in battles and tournaments hosted by Thundrr.
+Creators can follow their TikTok LIVE Fest progress in the [thundrr LIVE app](/app/) and take part in battles and tournaments hosted by thundrr.
 
-Thundrr's results in TikTok events include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024 2nd Place US Diamond Track" and "Community FEST 2024 3rd Place US Diamond Track". A past result doesn't predict a 2026 rank. No agency can promise a LIVE Fest rank, a prize or an invitation.
+thundrr's results in TikTok events include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024 2nd Place US Diamond Track" and "Community FEST 2024 3rd Place US Diamond Track". A past result doesn't predict a 2026 rank. No agency can promise a LIVE Fest rank, a prize or an invitation.
 
 {% include graphic.html name="manager" caption="A creator manager can help you plan your LIVE Fest schedule around your viewers' time zones." %}
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

@@ -1,7 +1,7 @@
 ---
 title: "TikTok Shop LIVE giveaway rules (Nov 2026): what creators need to know"
 accent: "what creators need to know"
-seo_title: "How to Do a Giveaway on TikTok LIVE (2026 Rules) | Thundrr"
+seo_title: "How to Do a Giveaway on TikTok LIVE (2026 Rules) | thundrr"
 description: "How to run a giveaway on TikTok LIVE in 2026: use TikTok's LIVE Giveaway feature, follow the published US creator rules, and avoid wheels or lucky draws."
 summary: "TikTok's new US creator guide on giveaways, free gifts and gambling-style mechanics on LIVE, and what to change before your next stream."
 date: 2026-11-20
@@ -74,7 +74,7 @@ TikTok also says creators should check with the seller that the listing and prom
 > **Heads up** Words matter. TikTok's guide says language that hypes up financial return or implies gambling can trigger a violation even when the activity itself is permitted. "Free gift with every qualifying order" is fine. "Buy now and you could win" isn't.
 {: .callout .warn}
 
-{% include cta.html title="Want someone to ask about LIVE?" text="Thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want someone to ask about LIVE?" text="thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## What LIVE creators should do now
 
@@ -88,12 +88,12 @@ TikTok also says creators should check with the seller that the listing and prom
 
 If a LIVE does get restricted, our guide to [TikTok LIVE bans and restrictions](/blog/tiktok-live-ban-restriction/) explains how notices and appeals work. For ways to grow your LIVE inside the rules, see [how to get more gifts on TikTok LIVE](/blog/how-to-get-more-gifts-on-tiktok-live/) and [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/).
 
-## Where Thundrr fits in
+## Where thundrr fits in
 
-Thundrr is a TikTok LIVE agency and creator network. It has worked with creators since 2022 and has 1,500+ creators in the network.
+thundrr is a TikTok LIVE agency and creator network. It has worked with creators since 2022 and has 1,500+ creators in the network.
 
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager to ask when TikTok changes a rule like this one.
 
 To learn more, read [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/) or check the [TikTok LIVE requirements](/blog/tiktok-live-requirements/).
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

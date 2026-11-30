@@ -1,7 +1,7 @@
 ---
 title: "TikTok LIVE bans and restrictions: how to get access back"
 accent: "get access back"
-seo_title: "How to Get Unbanned on TikTok LIVE | Thundrr"
+seo_title: "How to Get Unbanned on TikTok LIVE | thundrr"
 description: "How to get unbanned on TikTok LIVE: read your restriction notice, appeal in the app, see how long restrictions last and avoid getting banned again."
 summary: "How to get unbanned on TikTok LIVE, the types of restriction, how appeals work and how to prevent it."
 date: 2026-11-20
@@ -100,7 +100,7 @@ For certain first violations, TikTok says you may be offered optional in-app pol
 
 TikTok also says that if your appeal is approved, your content and account status are reinstated. Deleting violative content doesn't remove the violation, so don't count on that as a fix.
 
-{% include cta.html title="Want someone to ask about LIVE?" text="Thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want someone to ask about LIVE?" text="thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## What an agency can and can't do
 
@@ -143,20 +143,20 @@ TikTok's LIVE feature guidelines list behaviors that may affect your access to L
 
 TikTok's [LIVE requirements](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/what-is-tiktok-live) still apply too, including being at least 18 to go LIVE. To grow while staying inside the rules, see our guide on [getting more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/).
 
-## Where Thundrr fits in
+## Where thundrr fits in
 
-Thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. Thundrr takes no cut of your Diamonds.
+Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds.
 
-Thundrr can't lift a TikTok restriction or ban, and no agency can. What you do get is a dedicated creator manager, one tap away in app messages in the THUNDRR app, so you can message your creator manager with questions.
+thundrr can't lift a TikTok restriction or ban, and no agency can. What you do get is a dedicated creator manager, one tap away in app messages in the thundrr app, so you can message your creator manager with questions.
 
-{% include graphic.html name="manager" caption="Your creator manager is one message away in the THUNDRR app." %}
+{% include graphic.html name="manager" caption="Your creator manager is one message away in the thundrr app." %}
 
 To learn more about agencies, read [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/), compare a [TikTok LIVE agency vs going solo](/blog/tiktok-live-agency-vs-going-solo/), or see [how to join a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/).
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

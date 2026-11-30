@@ -1,7 +1,7 @@
 ---
 title: "How to get more gifters and supporters on TikTok LIVE"
 accent: "supporters on TikTok LIVE"
-seo_title: "How to Get More Gifters on TikTok LIVE | Thundrr"
+seo_title: "How to Get More Gifters on TikTok LIVE | thundrr"
 description: "How to get more gifters on TikTok LIVE: turn viewers into first-time gifters, recognize top supporters, grow your Fan Club and keep regulars coming back."
 summary: "Turn viewers into first-time gifters, recognize regulars, grow your Fan Club and keep supporters coming back."
 date: 2026-11-28
@@ -79,7 +79,7 @@ Use those fan cards between LIVEs. TikTok's [Fan Club page](https://www.tiktok.c
 > **Heads up** Some supporters would rather stay out of the spotlight. TikTok's Help Center explains how viewers can opt out of the viewer ranking in a creator's Gift Gallery, so respect it when someone does.
 {: .callout .warn}
 
-{% include cta.html title="Want help building a loyal LIVE community?" text="Thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help building a loyal LIVE community?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Fan Club, Team badges and Super Fan
 
@@ -146,22 +146,22 @@ TikTok can send an in-app warning or restrict access to LIVE Gifts, LIVE Match a
 
 During TikTok LIVE Fest, your supporters can also help with Votes. Share [how fans vote and support creators in LIVE Fest](/blog/live-fest-vote-how-fans-support-creators/) with them.
 
-## Where Thundrr fits
+## Where thundrr fits
 
-Thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-No agency controls who gifts, Thundrr included. What the THUNDRR LIVE app gives you is a top gifters view, so you can see who supports you most and thank them by name.
+No agency controls who gifts, thundrr included. What the thundrr LIVE app gives you is a top gifters view, so you can see who supports you most and thank them by name.
 
-Your gifters can join your supporter space in the THUNDRR LIVE app with your link. There they can see their place among your top supporters, chat, and check a calendar of your upcoming LIVEs and events.
+Your gifters can join your supporter space in the thundrr LIVE app with your link. There they can see their place among your top supporters, chat, and check a calendar of your upcoming LIVEs and events.
 
-Joining is free, with no fee and no contract. Thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, and can take part in battles and tournaments hosted by Thundrr.
+Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, and can take part in battles and tournaments hosted by thundrr.
 
-{% include graphic.html name="manager" caption="Your creator manager is one message away in the THUNDRR app." %}
+{% include graphic.html name="manager" caption="Your creator manager is one message away in the thundrr app." %}
 
 How Gifts turn into Diamonds and money is in [TikTok Diamonds to USD](/blog/tiktok-diamonds-to-usd/), and what you need to go LIVE is in [TikTok LIVE requirements](/blog/tiktok-live-requirements/).
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

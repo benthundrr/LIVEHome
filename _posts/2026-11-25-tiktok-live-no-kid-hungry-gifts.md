@@ -1,7 +1,7 @@
 ---
 title: "TikTok LIVE No Kid Hungry gifts (Nov 2026): what creators need to know"
 accent: "what creators need to know"
-seo_title: "TikTok LIVE No Kid Hungry Gifts (Nov 2026) | Thundrr"
+seo_title: "TikTok LIVE No Kid Hungry Gifts (Nov 2026) | thundrr"
 description: "TikTok's special LIVE gifts for No Kid Hungry can be sent in any LIVE room through December 25. Here's what LIVE creators should know and do this season."
 summary: "What TikTok's No Kid Hungry gifts are, how long they run and how to bring them into your holiday LIVEs."
 date: 2026-11-25
@@ -56,7 +56,7 @@ TikTok and Food Network are also rebroadcasting the livestream on Wednesday, Nov
 > **What TikTok hasn't said** The announcement doesn't name the gifts, list their coin prices or say how Diamonds work for them. Open the gift panel in the app to see which gifts are marked and what they cost.
 {: .callout .warn}
 
-{% include cta.html title="Planning your holiday LIVEs?" text="Thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Planning your holiday LIVEs?" text="thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## What LIVE creators should do now
 
@@ -79,10 +79,10 @@ Want more context on gifting? Read [how to get more gifts on TikTok LIVE](/blog/
 
 For more on building a room, read [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/). If you're also taking part in TikTok's season events, see the [TikTok LIVE Fest 2026 guide](/blog/tiktok-live-fest-2026/).
 
-## Where Thundrr fits in
+## Where thundrr fits in
 
-Thundrr is a TikTok LIVE agency and creator network. It has worked with creators since 2022 and has 1,500+ creators in the network.
+thundrr is a TikTok LIVE agency and creator network. It has worked with creators since 2022 and has 1,500+ creators in the network.
 
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager to help plan LIVEs around seasonal moments like this one.
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
