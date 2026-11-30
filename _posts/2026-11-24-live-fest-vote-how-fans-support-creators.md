@@ -139,6 +139,8 @@ More ways to plan your own LIVEs are in [how to get more points in TikTok LIVE F
 
 Thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
+Thundrr is a [TikTok LIVE agency and creator network](/) that has worked with 1,500+ creators since 2022.
+
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}

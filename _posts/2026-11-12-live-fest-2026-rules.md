@@ -96,7 +96,7 @@ The Event Rules address the creator and the viewer. They tell the creator to sig
 
 A network can still be useful. It can help you read the track, plan the days, and explain Votes to the people already in the room. It cannot change the eligibility rules or the board.
 
-Thundrr is a TikTok LIVE agency and creator network of 1,500+ creators, founded by Andrew Andrawes, and a creator network since 2022. It is free to join, with no fee, no cut of your Diamonds, and no contract. Every creator gets a dedicated creator manager. Results for the network are "Ranked top three in LIVE Fest: US 2023" and "LIVE FEST 2024: 2nd place, US Diamond Track." Creators can follow TikTok LIVE Fest progress in the [THUNDRR LIVE app](/app/).
+Thundrr is a [TikTok LIVE agency and creator network](/) of 1,500+ creators, founded by Andrew Andrawes, and a creator network since 2022. It is free to join, with no fee, no cut of your Diamonds, and no contract. Every creator gets a dedicated creator manager. Results for the network are "Ranked top three in LIVE Fest: US 2023" and "LIVE FEST 2024: 2nd place, US Diamond Track." Creators can follow TikTok LIVE Fest progress in the [THUNDRR LIVE app](/app/).
 
 {% include graphic.html name="manager" caption="Every Thundrr creator gets a dedicated creator manager." %}
 
