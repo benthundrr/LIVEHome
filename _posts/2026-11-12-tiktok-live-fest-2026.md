@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026: How It Works and Every League | Thundrr"
 description: "How TikTok LIVE Fest 2026 works: the dates TikTok has published, how to sign up, what each league scores and how the Global Finals fit in."
 summary: "When LIVE Fest 2026 is, how to join, and what each league covers."
 date: 2026-11-12
-last_modified_at: 2026-11-28
+last_modified_at: 2026-11-30
 icon: schedule
 cover_frame: f07
 image: "/assets/img/og/tiktok-live-fest-2026.jpg"
@@ -72,6 +72,7 @@ The dates hard-coded on the public [LIVE Fest page](https://www.tiktok.com/livef
 ## How to sign up
 
 TikTok's Event Rules say eligible creators sign up by tapping **I'm in** on the campaign page. Signing up awards early points. Those points carry into the overall Power League leaderboard on a 1:1 basis. Creators who skip sign-up can still take part later, and they do not receive those early points.
+Missed the sign-up round? See [how to register for LIVE Fest 2026 late](/blog/live-fest-2026-registration/).
 
 Update the app first. The rules say an older version may block Event features, effects, or points. The sign-up video then lists the missions: sign up, invite other creators, learn the schedule, set a reminder, post a short video, and go LIVE for 25 minutes.
 
