@@ -35,12 +35,12 @@ html,body{margin:0;background:#04050A}
 .cv{position:relative;display:block;width:1200px;height:630px;overflow:hidden;
   container-type:inline-size;isolation:isolate;font-family:Montserrat,system-ui,sans-serif;
   color:#EEF1F8;text-align:left;
-  background:radial-gradient(70% 100% at 0% 110%,rgba(47,107,255,.30),transparent 60%),#04050A}
+  background:radial-gradient(70% 100% at 0% 110%,rgba(0,98,240,.30),transparent 60%),#04050A}
 .cv > *{position:absolute;z-index:2}
 .cv-ph{top:0;right:0;bottom:0;left:auto;z-index:0;width:62%;height:100%;object-fit:cover;
   object-position:var(--pos,50% 40%);filter:grayscale(1) contrast(1.18) brightness(.95)}
 .cv::before{content:'';position:absolute;top:0;right:0;bottom:0;width:62%;z-index:1;
-  mix-blend-mode:color;background:#2F6BFF;opacity:.82}
+  mix-blend-mode:color;background:#0062F0;opacity:.82}
 .cv-shade{inset:0;z-index:1;background:
   linear-gradient(90deg,#04050A 0%,#04050A 38%,rgba(4,5,10,.6) 54%,rgba(4,5,10,0) 80%),
   linear-gradient(0deg,rgba(4,5,10,.6) 0%,transparent 40%)}
@@ -125,7 +125,7 @@ def page(slug, fm, topics, labels):
     label = labels.get(topic) or labels[None]
     frame = pick_frame(fm, slug, topics)
     src = (COVERS / topics["frames"]["file"][frame]).resolve().as_uri()
-    mark = (COVERS / "wordmark.png").resolve().as_uri()
+    mark = (ROOT / "assets" / "brand" / "lockup-halo-white.png").resolve().as_uri()
     pos = topics["frames"]["pos"].get(frame, "50% 40%")
     # Titles past 46 characters overflow three lines at the OG size.
     long = " xlong" if len(title) > 46 else ""

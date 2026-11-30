@@ -31,10 +31,10 @@ defaults:
 
 guides:
   author: THUNDRR
-  logo: https://cdn.prod.website-files.com/683f98497507d77677d89804/6862c30f972806b245bdc610_var2.png
-  logo_footer: https://cdn.prod.website-files.com/683f98497507d77677d89804/6862c30e5de5b0fb91a05188_var1.png
-  default_image: https://cdn.prod.website-files.com/654e6334636e875f348b0297/6a6f6c370b6b45baecbda1e0_DSC06616.jpg
-  default_image_alt: A Thundrr creator receiving a tournament prize cheque
+  logo: https://www.thundrr.co/assets/brand/logo-halo-512.png
+  logo_footer: https://www.thundrr.co/assets/brand/lockup-halo-white.png
+  default_image: https://www.thundrr.co/assets/brand/og-halo.png
+  default_image_alt: Thundrr, a TikTok LIVE agency and creator network
   join_url: https://www.thundrr.co/join/
   ga_id: G-0YGVG14X39
 
@@ -42,3 +42,4 @@ exclude:
   - GUIDES-BOT.md
   - README.md
   - scripts
+  - previews

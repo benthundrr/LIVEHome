@@ -16,8 +16,11 @@
 <title>{{ g_title | escape }}</title>
 <meta name="description" content="{{ g_desc | escape }}">
 <link rel="canonical" href="{{ g_canon }}">
-<link rel="icon" href="https://cdn.prod.website-files.com/654e6334636e875f348b0297/6570cc49bc3474b752ad9e77_thun.png" type="image/png">
-<link rel="apple-touch-icon" href="https://cdn.prod.website-files.com/654e6334636e875f348b0297/6570cc72832c3e82dfd68d4e_256.png">
+<link rel="icon" href="{{ '/assets/brand/favicon-halo.ico' | relative_url }}" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/brand/favicon-halo-32.png' | relative_url }}">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/brand/favicon-halo-16.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/brand/apple-touch-icon-halo.png' | relative_url }}">
+<link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
 <meta property="og:site_name" content="Thundrr">
 <meta property="og:title" content="{{ g_title | escape }}">
 <meta property="og:description" content="{{ g_desc | escape }}">
