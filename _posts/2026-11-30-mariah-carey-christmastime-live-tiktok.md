@@ -1,7 +1,7 @@
 ---
 title: "Mariah Carey's Christmastime LIVE on TikTok (Nov 30, 2026): time, how to watch and what creators can learn"
 accent: "what creators can learn"
-seo_title: "Mariah Carey TikTok LIVE (Nov 30, 2026): Time & How to Watch | Thundrr"
+seo_title: "Mariah Carey TikTok LIVE (Nov 30, 2026): Time & How to Watch | thundrr"
 description: "Mariah Carey's Christmastime LIVE streams on TikTok LIVE from London's O2 Arena on Nov 30, 2026 at 3:30 PM ET. Here's how to watch and what LIVE creators can take from it."
 summary: "When and where to watch Mariah Carey's Christmastime LIVE on TikTok, what TikTok is adding in the app, and what it means for LIVE creators this holiday season."
 date: 2026-11-30
@@ -67,7 +67,7 @@ TikTok also says "All I Want for Christmas Is You" has inspired 108 million vide
 
 This isn't the only big artist moment on TikTok LIVE this month. CORTIS's anniversary LIVE on November 25 drew more than 8 million cumulative viewers, which TikTok called a record for a single-artist livestream, [according to ChosunBiz](https://biz.chosun.com/en/en-entertainment/2026/11/30/ZPQQXBKR35AJBK7GO7VDRV243M/).
 
-{% include cta.html title="Planning your holiday LIVEs?" text="Thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Planning your holiday LIVEs?" text="thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## What LIVE creators should do now
 
@@ -83,12 +83,12 @@ This isn't the only big artist moment on TikTok LIVE this month. CORTIS's annive
 
 For more December ideas, see [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/) and the [No Kid Hungry gifts on TikTok LIVE](/blog/tiktok-live-no-kid-hungry-gifts/) for the Giving Season campaign.
 
-## Where Thundrr fits in
+## Where thundrr fits in
 
-Thundrr is a TikTok LIVE agency and creator network. It has worked with creators since 2022 and has 1,500+ creators in the network.
+thundrr is a TikTok LIVE agency and creator network. It has worked with creators since 2022 and has 1,500+ creators in the network.
 
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager to help plan LIVEs around big moments like this one.
 
 To learn more, read [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/).
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
