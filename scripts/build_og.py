@@ -125,7 +125,7 @@ def page(slug, fm, topics, labels):
     label = labels.get(topic) or labels[None]
     frame = pick_frame(fm, slug, topics)
     src = (COVERS / topics["frames"]["file"][frame]).resolve().as_uri()
-    mark = (ROOT / "assets" / "brand" / "lockup-halo-white.png").resolve().as_uri()
+    mark = (ROOT / "assets" / "brand" / "lockup-halo-v2-white.png").resolve().as_uri()
     pos = topics["frames"]["pos"].get(frame, "50% 40%")
     # Titles past 46 characters overflow three lines at the OG size.
     long = " xlong" if len(title) > 46 else ""
