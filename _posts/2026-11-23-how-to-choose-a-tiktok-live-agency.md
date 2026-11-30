@@ -5,7 +5,7 @@ seo_title: "How to Choose a TikTok LIVE Agency in 2026 | thundrr"
 description: "How to evaluate the best TikTok LIVE agencies in 2026: fees and Diamonds, contracts, creator support, how to verify an invite, and red flags."
 summary: "A checklist for comparing TikTok LIVE creator networks on fees, contracts, support and verification."
 date: 2026-11-23
-last_modified_at: 2026-11-23
+last_modified_at: 2026-11-30
 icon: agency
 image: "/assets/img/og/how-to-choose-a-tiktok-live-agency.jpg"
 takeaways:
@@ -63,7 +63,7 @@ TikTok allows Creator Networks to manage agreements through [LIVE Backstage](htt
 
 ## How to verify an agency in TikTok
 
-TikTok registers approved networks on [LIVE Backstage](https://www.tiktok.com/live/creator-networks/en), which is a private operations portal for agencies rather than a public search directory for creators. Because there is no public TikTok directory of every LIVE Creator Network, verification happens inside the TikTok app itself.
+TikTok registers approved networks on [LIVE Backstage](https://www.tiktok.com/live/creator-networks/en), which is a private operations portal for agencies rather than a public search directory for creators. Because there is no public TikTok directory of every LIVE Creator Network, verification happens inside the TikTok app itself. [How to find your agency on TikTok](/blog/how-to-find-your-agency-on-tiktok/) shows where that screen is.
 
 1. **Open Agency Center** Go to Settings and privacy, Creator tools, LIVE Center, Agency Center, or open TikTok's [agency invite page](https://www.tiktok.com/tcn/agency_invite).
 2. **Share your invitation code** A legitimate agency uses that code to send an invitation through TikTok's system.

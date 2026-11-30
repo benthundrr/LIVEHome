@@ -5,7 +5,7 @@ seo_title: "How to Leave a TikTok LIVE Agency in 2026 | thundrr"
 description: "What TikTok's own pages say about leaving a TikTok LIVE agency in 2026, switching to a new creator network, cooling-down periods and second accounts."
 summary: "What to check before you request to leave, how switching works, and the mistakes that can cost you."
 date: 2026-11-18
-last_modified_at: 2026-11-27
+last_modified_at: 2026-11-30
 icon: agency
 cover_frame: f09
 image: "/assets/img/og/how-to-leave-a-tiktok-live-agency.jpg"
@@ -53,7 +53,7 @@ TikTok's Creator Networks site says networks can [manage contracts](https://www.
 ### What to check first
 
 - **Your agreement** Read any terms you accepted with your network, including notice or exit terms.
-- **Agency Center** Open it in the TikTok app and see what it shows for your account right now.
+- **Agency Center** Open it in the TikTok app and see what it shows for your account right now. [How to find your agency on TikTok](/blog/how-to-find-your-agency-on-tiktok/) walks through that screen.
 - **Your agency** Tell your manager you're thinking of leaving and ask what the process looks like for you.
 {: .cards}
 
