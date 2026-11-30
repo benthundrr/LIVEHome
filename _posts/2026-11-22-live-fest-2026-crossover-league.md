@@ -1,7 +1,7 @@
 ---
 title: "LIVE Fest Crossover League 2026: how short videos score"
 accent: "how short videos score"
-seo_title: "LIVE Fest 2026 Crossover League and Crossover Icon | Thundrr"
+seo_title: "LIVE Fest 2026 Crossover League and Crossover Icon | thundrr"
 description: "How the LIVE Fest 2026 Crossover League works for short-video creators: what earns points, the levels, the Crossover Icon board and what's unconfirmed."
 summary: "What earns Crossover points, how the levels work, and what it takes to chase a Crossover Icon spot."
 date: 2026-11-22
@@ -72,7 +72,7 @@ Crossover League is built around levels. TikTok's Crossover post says you collec
 
 The levels come with level rewards, according to TikTok's Crossover video. TikTok shows what each level unlocks, and the threshold for each one, on the campaign page. Confirm on your campaign page.
 
-{% include cta.html title="Want help planning your Crossover path?" text="Thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help planning your Crossover path?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## A weekly plan for short-video creators
 
@@ -105,20 +105,20 @@ Every other date is in the [TikTok LIVE Fest 2026 schedule](/blog/live-fest-2026
 
 The other leagues are in the [Power League](/blog/live-fest-2026-power-league/), [Fandom League](/blog/live-fest-2026-fandom-league/) and [Talent League](/blog/live-fest-2026-talent-league/) guides. Sign-up basics are in [what TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/).
 
-## Where Thundrr fits
+## Where thundrr fits
 
-Thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. Thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your Crossover page and plan your posts and LIVEs.
+Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your Crossover page and plan your posts and LIVEs.
 
-Creators can follow their TikTok LIVE Fest progress in the app and take part in battles and tournaments hosted by Thundrr.
+Creators can follow their TikTok LIVE Fest progress in the app and take part in battles and tournaments hosted by thundrr.
 
-Thundrr's results in TikTok events include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024 2nd Place US Diamond Track" and "Community FEST 2024 3rd Place US Diamond Track". A past result doesn't predict a 2026 rank. TikTok runs the LIVE Fest leaderboards, and no agency can promise a LIVE Fest rank.
+thundrr's results in TikTok events include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024 2nd Place US Diamond Track" and "Community FEST 2024 3rd Place US Diamond Track". A past result doesn't predict a 2026 rank. TikTok runs the LIVE Fest leaderboards, and no agency can promise a LIVE Fest rank.
 
 {% include graphic.html name="manager" caption="A creator manager can help you check your Crossover level and keep your posting and LIVE days on track." %}
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

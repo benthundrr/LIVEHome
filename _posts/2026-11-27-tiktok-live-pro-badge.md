@@ -1,7 +1,7 @@
 ---
 title: "How to get the TikTok LIVE Pro badge"
 accent: "LIVE Pro badge"
-seo_title: "TikTok LIVE Pro Badge: Requirements and Status | Thundrr"
+seo_title: "TikTok LIVE Pro Badge: Requirements and Status | thundrr"
 description: "What TikTok LIVE Pro is, what TikTok has published about its requirements, whether you can apply, and how to tell if you have the LIVE Pro badge."
 summary: "What LIVE Pro is, what TikTok says about its requirements, and how to check whether you have it."
 date: 2026-11-27
@@ -14,7 +14,7 @@ takeaways:
   - "TikTok hasn't published a full list of LIVE Pro requirements on its public pages. Exact Diamond or follower numbers you see online are unverified."
   - "LIVE Pro is a LIVE badge, and TikTok says you must be 18 or older to go LIVE and to use monetization features."
   - "We found no public LIVE Pro application form. TikTok's own announcements describe TikTok choosing and reviewing LIVE Pro creators."
-  - "No agency can get you LIVE Pro, Thundrr included. TikTok decides who gets the badge."
+  - "No agency can get you LIVE Pro, thundrr included. TikTok decides who gets the badge."
 faq:
   - q: "What are the TikTok LIVE Pro requirements?"
     a: "TikTok hasn't published a full requirements list on its public pages. Its LIVE Pro launch announcement in Japan describes the program as recognizing creators who consistently stream creative LIVE content. If your app shows a LIVE Pro page, treat that as the current word."
@@ -89,7 +89,7 @@ That means the useful steps are the ones in your control. Most tie back to what 
 > **Tip** Write down your LIVE hours and your best LIVEs each month. If TikTok ever asks for details, or a LIVE Pro page appears in your app, you'll have them ready.
 {: .callout .tip}
 
-{% include cta.html title="Want help planning your LIVEs?" text="Thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help planning your LIVEs?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## How to check your LIVE Pro status
 
@@ -117,18 +117,18 @@ TikTok hasn't published exactly how long the badge lasts or what makes a creator
 
 What you can control is the same as before: keep streaming, keep your account in good standing and keep your viewers coming back. Read [how to get more gifts on TikTok LIVE](/blog/how-to-get-more-gifts-on-tiktok-live/) for your viewers, and [how to set up a TikTok LIVE stream key](/blog/tiktok-live-stream-key/) if you stream from a computer.
 
-## Where Thundrr fits
+## Where thundrr fits
 
-Thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. Thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you plan a consistent LIVE schedule.
+Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you plan a consistent LIVE schedule.
 
-The THUNDRR LIVE app shows your Diamonds, LIVE hours and active days on your dashboard, and you can take part in battles and tournaments hosted by Thundrr. No agency can get you LIVE Pro or promise it. TikTok decides who gets the badge.
+The thundrr LIVE app shows your Diamonds, LIVE hours and active days on your dashboard, and you can take part in battles and tournaments hosted by thundrr. No agency can get you LIVE Pro or promise it. TikTok decides who gets the badge.
 
-{% include graphic.html name="manager" caption="Your creator manager is one message away in the THUNDRR app." %}
+{% include graphic.html name="manager" caption="Your creator manager is one message away in the thundrr app." %}
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

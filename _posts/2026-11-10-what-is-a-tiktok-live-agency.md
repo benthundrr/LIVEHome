@@ -1,7 +1,7 @@
 ---
 title: "What is a TikTok LIVE agency?"
 accent: "TikTok LIVE agency?"
-seo_title: "What Is a TikTok LIVE Agency? | Thundrr"
+seo_title: "What Is a TikTok LIVE Agency? | thundrr"
 description: "A TikTok LIVE agency (also called a TikTok agency or Creator Network) coaches LIVE creators. What they do, how they're paid, and who should join."
 summary: "What LIVE agencies do, how they get paid, and how to tell if joining one is right for you."
 date: 2026-11-10
@@ -12,16 +12,16 @@ takeaways:
   - "A TikTok LIVE agency, which TikTok calls a Creator Network, is an independent company that helps LIVE creators grow."
   - "TikTok says Creator Networks are independent third parties, and it doesn't endorse or sponsor them."
   - "You join inside the TikTok app by accepting an agency invitation."
-  - "A legitimate network shouldn't charge you to join. Thundrr is free to join, with no fee, no cut of your Diamonds, and no contract."
+  - "A legitimate network shouldn't charge you to join. thundrr is free to join, with no fee, no cut of your Diamonds, and no contract."
 faq:
   - q: "Is a Creator Network the same as a TikTok LIVE agency?"
     a: "Yes. Creator Network is TikTok's official term, and TikTok notes that networks are sometimes referred to as TikTok LIVE agencies."
   - q: "Does it cost money to join a TikTok LIVE agency?"
-    a: "It shouldn't. A legitimate network doesn't charge a joining fee. Thundrr is free to join, with no fee, no cut of your Diamonds, and no contract."
+    a: "It shouldn't. A legitimate network doesn't charge a joining fee. thundrr is free to join, with no fee, no cut of your Diamonds, and no contract."
   - q: "Are TikTok LIVE agencies affiliated with TikTok?"
     a: "No. Networks register through TikTok's LIVE Backstage platform and TikTok reviews them, but TikTok says they are independent third-party businesses that it doesn't endorse or sponsor."
   - q: "How do I join a TikTok LIVE agency?"
-    a: "You join in the TikTok app. Get your invitation code in Agency Center, share it with the network, then read and accept its invitation. To join Thundrr, start at thundrr.co/join."
+    a: "You join in the TikTok app. Get your invitation code in Agency Center, share it with the network, then read and accept its invitation. To join thundrr, start at thundrr.co/join."
   - q: "Do I need an agency to make money on TikTok LIVE?"
     a: "No. Any eligible creator can turn on LIVE Gifts and collect Diamonds on their own. A network adds coaching and support, which helps most if you plan to stream consistently."
 ---
@@ -41,21 +41,21 @@ In its [guide to Creator Networks](https://www.tiktok.com/live/creator-networks/
 
 TikTok lists the kinds of support a network may offer: onboarding, help planning and scheduling LIVEs, moderation guidance, performance insights, community support, and policy guidance. Its [comparison of networks and solo creators](https://www.tiktok.com/live/creator-networks/en/blog/tiktok-live-creator-network-vs-individual-creator) also mentions creative training and account safety support.
 
-At Thundrr, every creator gets a dedicated creator manager.
+At thundrr, every creator gets a dedicated creator manager.
 
-The THUNDRR LIVE app puts your LIVE in one place:
+The thundrr LIVE app puts your LIVE in one place:
 
 - **Your dashboard** Diamonds, LIVE hours and active days, plus LIVE recaps and your performance history.
-- **Coaching any time** THUNDRR AI, the in-app LIVE coach, and the LIVE Guides.
-- **Competition** Leaderboards and daily rankings, battles and tournaments hosted by Thundrr with prizes, and progress tracking for TikTok events like LIVE Fest.
-- **Rewards and community** Tasks, achievements and badges, a rewards store, milestone merch, and community chat with other Thundrr creators.
+- **Coaching any time** thundrr AI, the in-app LIVE coach, and the LIVE Guides.
+- **Competition** Leaderboards and daily rankings, battles and tournaments hosted by thundrr with prizes, and progress tracking for TikTok events like LIVE Fest.
+- **Rewards and community** Tasks, achievements and badges, a rewards store, milestone merch, and community chat with other thundrr creators.
 {: .cards}
 
 TikTok's [Creator Academy](https://www.tiktok.com/creator-academy/article/Going-LIVE) tells creators that "the key is to go LIVE more often to build a loyal audience." Helping you build a schedule you can keep is a big part of what a manager does.
 
-In 2022, Rest of World profiled the violinist Omari Dillard, then a Thundrr creator. It reported that Thundrr advised him on "how to promote upcoming live sessions, engage with fans, and create little challenges." Thundrr founder Andrew Andrawes told the publication: "I think it is the future, and we're hoping to create some of the biggest live creators."
+In 2022, Rest of World profiled the violinist Omari Dillard, then a thundrr creator. It reported that thundrr advised him on "how to promote upcoming live sessions, engage with fans, and create little challenges." thundrr founder Andrew Andrawes told the publication: "I think it is the future, and we're hoping to create some of the biggest live creators."
 
-{% include graphic.html name="manager" caption="Every Thundrr creator gets a dedicated creator manager." %}
+{% include graphic.html name="manager" caption="Every thundrr creator gets a dedicated creator manager." %}
 
 ## How agencies get paid
 
@@ -63,21 +63,21 @@ On TikTok LIVE, viewers use Coins to send virtual Gifts, and Gifts generate Diam
 
 Business Insider reported in 2023 that a TikTok spokesperson said the program was free for creators to join.
 
-Thundrr is free to join, with no fee, no cut of your Diamonds, and no contract.
+thundrr is free to join, with no fee, no cut of your Diamonds, and no contract.
 
 > **Heads up** If someone asks for a joining fee, a deposit or a verification payment, walk away.
 {: .callout .warn}
 
-{% include cta.html title="Thinking about joining an agency?" text="Thundrr is a TikTok creator network. Free to join, no fee, no cut of your Diamonds, no contract." %}
+{% include cta.html title="Thinking about joining an agency?" text="thundrr is a TikTok creator network. Free to join, no fee, no cut of your Diamonds, no contract." %}
 
 ## Who should join and who should wait
 
 TikTok says networks work alongside creators while creators keep their own creative direction. A network adds guidance, data and policy support that you'd otherwise piece together alone.
 
-| What you get | On your own | With Thundrr |
+| What you get | On your own | With thundrr |
 |---|---|---|
 | A dedicated creator manager | No | Yes |
-| A creator community in the THUNDRR app | No | Yes |
+| A creator community in the thundrr app | No | Yes |
 | Your LIVE stats and recaps in one app | No | Yes |
 | Coaching on schedule and LIVE Battles | No | Yes |
 | Fee to join | None | None |
@@ -105,16 +105,16 @@ Scam invitations exist, so check before you accept anything. Our full checklist 
 4. **Get the terms in writing** Ask about any fees, any minimum hours, and how to leave before you accept.
 {: .steps}
 
-## Thundrr's verified results
+## thundrr's verified results
 
-Thundrr is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network founded by Andrew Andrawes and based in Los Angeles. Since 2022, it has supported 1,500+ LIVE creators across the US. Creators also get the [THUNDRR LIVE app](/app/), with LIVE stats, THUNDRR AI coaching, tournaments and rewards in one place.
+thundrr is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network founded by Andrew Andrawes and based in Los Angeles. Since 2022, it has supported 1,500+ LIVE creators across the US. Creators also get the [thundrr LIVE app](/app/), with LIVE stats, thundrr AI coaching, tournaments and rewards in one place.
 
 - **1,500+** LIVE creators across the US
 - **200M** Diamonds in 30 days, the first US Creator Network to reach it (Feb 23, 2024)
 - **0** fees to join
 {: .stats}
 
-Thundrr's results (also listed on [Thundrr's awards and recognition page](/awards/)):
+thundrr's results (also listed on [thundrr's awards and recognition page](/awards/)):
 
 - Ranked top three in LIVE Fest: US 2023.
 - LIVE FEST 2024: 2nd place, US Diamond Track.
@@ -128,4 +128,4 @@ Thundrr's results (also listed on [Thundrr's awards and recognition page](/award
 
 Ready to compare options or start? Read [how to choose a TikTok LIVE agency in 2026](/blog/how-to-choose-a-tiktok-live-agency/) or follow [how to join a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/) step by step. Already streaming? Read [How to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/), [How to get more gifts on TikTok LIVE without begging](/blog/how-to-get-more-gifts-on-tiktok-live/) and [How to win TikTok LIVE Battles](/blog/how-to-win-tiktok-live-battles/). For how Diamonds and agency pay work, read [Do TikTok LIVE agencies take your Diamonds?](/blog/do-tiktok-live-agencies-take-your-diamonds/).
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

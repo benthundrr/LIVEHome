@@ -1,7 +1,7 @@
 ---
 title: "LIVE Fest 2026 global finals and Tokyo gala: what we know"
 accent: "what we know"
-seo_title: "LIVE Fest 2026 Global Finals and the Tokyo Gala | Thundrr"
+seo_title: "LIVE Fest 2026 Global Finals and the Tokyo Gala | thundrr"
 description: "What TikTok has said about the LIVE Fest 2026 global finals, the 2027 Tokyo gala and regional events, plus past hosts and what's still unconfirmed."
 summary: "The December finals window, the 2027 Tokyo gala, regional events and what TikTok hasn't announced yet."
 date: 2026-11-22
@@ -59,7 +59,7 @@ It's also a first for the region. TikTok Japan says earlier global ceremonies we
 
 TikTok Japan says details of the global ceremony will be announced later. Until then, there's no public date, venue, host or lineup.
 
-{% include cta.html title="Want help planning your LIVE Fest finish?" text="Thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help planning your LIVE Fest finish?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Regional events from January 2027
 
@@ -113,20 +113,20 @@ TikTok has given the shape of the finish, but not the details. Treat any specifi
 
 To build points before the finals, start with [how LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/), [how to get more points in TikTok LIVE Fest 2026](/blog/how-to-get-more-points-live-fest/) and [Double Blast and Bonus Hour in LIVE Fest 2026](/blog/live-fest-2026-double-blast-bonus-hour/). Confirm the Bonus Hour local time in the app. Sign-up basics are in [what TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/).
 
-## Where Thundrr fits
+## Where thundrr fits
 
-Thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. Thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page and plan your LIVEs for the finals window.
+Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page and plan your LIVEs for the finals window.
 
-Creators can follow their TikTok LIVE Fest progress in the app and take part in battles and tournaments hosted by Thundrr.
+Creators can follow their TikTok LIVE Fest progress in the app and take part in battles and tournaments hosted by thundrr.
 
-Thundrr's results in TikTok events include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024: 2nd place, US Diamond Track" and "Community FEST 2024: 3rd place, US Diamond Track". A past result doesn't predict a 2026 rank. TikTok runs the LIVE Fest leaderboards, and no agency can promise a LIVE Fest rank or a place at the gala.
+thundrr's results in TikTok events include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024: 2nd place, US Diamond Track" and "Community FEST 2024: 3rd place, US Diamond Track". A past result doesn't predict a 2026 rank. TikTok runs the LIVE Fest leaderboards, and no agency can promise a LIVE Fest rank or a place at the gala.
 
 {% include graphic.html name="manager" caption="A creator manager can help you check your campaign page and keep your LIVE days on track through the finals." %}
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

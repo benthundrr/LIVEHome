@@ -1,7 +1,7 @@
 ---
 title: "Double Blast and Bonus Hour in LIVE Fest 2026"
 accent: "LIVE Fest 2026"
-seo_title: "Double Blast and Bonus Hour in LIVE Fest 2026 | Thundrr"
+seo_title: "Double Blast and Bonus Hour in LIVE Fest 2026 | thundrr"
 description: "What Double Blast and Bonus Hour are in TikTok LIVE Fest 2026, how to time them and the rules TikTok has published. Confirm the hour in the app."
 summary: "How Double Blast, Bonus Hour and the match bonus work, and how to time them."
 date: 2026-11-21
@@ -65,7 +65,7 @@ TikTok's Power League one-pager says Double Blast gives 2x points for 30 minutes
 
 Fandom League has the same 2x for 30 minutes, with one extra rule. TikTok's Fandom materials say a Double Blast unlocked by advancing can be saved for the regional and global Fandom stages. Confirm on your campaign page. Fandom League runs December 9 to 15. How that league works is in the [LIVE Fest 2026 Fandom League](/blog/live-fest-2026-fandom-league/) guide.
 
-{% include cta.html title="Want help timing your LIVE Fest bonuses?" text="Thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help timing your LIVE Fest bonuses?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## How to time them
 
@@ -105,16 +105,16 @@ Some of the details people search for are only on your campaign page, or aren't 
 
 You also have to meet TikTok's [LIVE requirements](/blog/tiktok-live-requirements/) to go LIVE at all. For everyday growth between bonuses, see [how to get more gifts on TikTok LIVE](/blog/how-to-get-more-gifts-on-tiktok-live/).
 
-## Where Thundrr fits
+## Where thundrr fits
 
-Thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. Thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page and plan your LIVEs around Bonus Hour. Creators also take part in battles and tournaments hosted by Thundrr, and can follow their TikTok LIVE Fest progress in the app.
+Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page and plan your LIVEs around Bonus Hour. Creators also take part in battles and tournaments hosted by thundrr, and can follow their TikTok LIVE Fest progress in the app.
 
-Thundrr's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', LIVE FEST 2024: 2nd Place, US Diamond Track, and Community FEST 2024: 3rd Place, US Diamond Track. A past result doesn't predict a 2026 rank, and no agency can promise one. TikTok runs the LIVE Fest leaderboards.
+thundrr's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', LIVE FEST 2024: 2nd Place, US Diamond Track, and Community FEST 2024: 3rd Place, US Diamond Track. A past result doesn't predict a 2026 rank, and no agency can promise one. TikTok runs the LIVE Fest leaderboards.
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

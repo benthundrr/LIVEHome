@@ -1,7 +1,7 @@
 ---
 title: "LIVE Fest 2026 registration: how to join late"
 accent: "how to join late"
-seo_title: "TikTok LIVE Fest 2026 Registration: Join Late | Thundrr"
+seo_title: "TikTok LIVE Fest 2026 Registration: Join Late | thundrr"
 description: "How to register for TikTok LIVE Fest 2026 after the sign-up round, what a late sign-up still lets you enter in December, and what TikTok hasn't confirmed."
 summary: "Where to sign up now, what you can still enter in December, and what a late sign-up gives up."
 date: 2026-11-30
@@ -73,7 +73,7 @@ During that round, sign-up missions awarded early points. TikTok's Event Rules s
 
 TikTok's sign-up video also tied three milestones to those early points. Those milestones belonged to the sign-up round, so don't plan around them now.
 
-{% include cta.html title="Joining LIVE Fest late?" text="Thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. A creator manager can help you read your campaign page." %}
+{% include cta.html title="Joining LIVE Fest late?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. A creator manager can help you read your campaign page." %}
 
 ## What you can still enter in December
 
@@ -125,16 +125,16 @@ Votes only count when a viewer sends them by hand, at 1 Vote = 1 point. Confirm 
 
 If you change your mind after registering, [how to opt out of LIVE Fest 2026](/blog/live-fest-opt-out/) covers the Opt Out link and rejoining. Once you're in, [how to check your LIVE Fest rank](/blog/how-to-check-live-fest-rank/) shows where to find your place on the boards.
 
-## Where Thundrr fits
+## Where thundrr fits
 
-Thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining Thundrr is free, with no fee and no contract. Thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page and plan your December LIVEs. Creators can follow their TikTok LIVE Fest progress in the THUNDRR app and take part in battles and tournaments hosted by Thundrr.
+Joining thundrr is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page and plan your December LIVEs. Creators can follow their TikTok LIVE Fest progress in the thundrr app and take part in battles and tournaments hosted by thundrr.
 
-Thundrr's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', 'LIVE FEST 2024 2nd Place US Diamond Track' and 'Community FEST 2024 3rd Place US Diamond Track'. A past result doesn't predict a 2026 rank, and no agency can promise one. TikTok runs the LIVE Fest leaderboards and settles the totals.
+thundrr's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', 'LIVE FEST 2024 2nd Place US Diamond Track' and 'Community FEST 2024 3rd Place US Diamond Track'. A past result doesn't predict a 2026 rank, and no agency can promise one. TikTok runs the LIVE Fest leaderboards and settles the totals.
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

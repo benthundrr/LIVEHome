@@ -1,7 +1,7 @@
 ---
 title: "How to choose a TikTok LIVE agency in 2026"
 accent: "LIVE agency in 2026"
-seo_title: "How to Choose a TikTok LIVE Agency in 2026 | Thundrr"
+seo_title: "How to Choose a TikTok LIVE Agency in 2026 | thundrr"
 description: "How to evaluate the best TikTok LIVE agencies in 2026: fees and Diamonds, contracts, creator support, how to verify an invite, and red flags."
 summary: "A checklist for comparing TikTok LIVE creator networks on fees, contracts, support and verification."
 date: 2026-11-23
@@ -59,7 +59,7 @@ Never assume an agency is free just because another creator told you agencies do
 
 TikTok allows Creator Networks to manage agreements through [LIVE Backstage](https://www.tiktok.com/live/creator-networks/en/blog/what-is-tiktok-live-backstage), which means some networks use fixed-term contracts or monthly streaming minimums while others have none. If an agency requires 15 to 60 hours a month or a notice period to leave, decide whether that fits your schedule first. See [how to leave a TikTok LIVE agency](/blog/how-to-leave-a-tiktok-live-agency/) if you are already signed with one.
 
-{% include cta.html title="Looking for zero fees and no contract?" text="Thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
+{% include cta.html title="Looking for zero fees and no contract?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
 
 ## How to verify an agency in TikTok
 
@@ -86,24 +86,24 @@ Skip any message or recruiter that shows these signs, no matter how big the netw
 > **Heads up** Walk away if an agency refuses to put its fee, Diamond, and exit terms in writing before sending your invitation.
 {: .callout .warn}
 
-## One example: how Thundrr works
+## One example: how thundrr works
 
-If you want a concrete benchmark to compare against, Thundrr is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network founded by Andrew Andrawes and based in Los Angeles. It has been a TikTok creator network since 2022 and supports 1,500+ creators across the United States, Latin America, the United Kingdom, and Australia.
+If you want a concrete benchmark to compare against, thundrr is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network founded by Andrew Andrawes and based in Los Angeles. It has been a TikTok creator network since 2022 and supports 1,500+ creators across the United States, Latin America, the United Kingdom, and Australia.
 
-| Area | What Thundrr states publicly |
+| Area | What thundrr states publicly |
 |---|---|
 | Cost to join | Free, with no fee and no cut of your Diamonds |
 | Contract | None |
 | Support | Every creator gets a dedicated creator manager |
-| App and tools | The [THUNDRR LIVE app](/app/) for stats, THUNDRR AI coaching, battles, tournaments and rewards |
+| App and tools | The [thundrr LIVE app](/app/) for stats, thundrr AI coaching, battles, tournaments and rewards |
 | TikTok LIVE handle | @thundrr.co |
 {: .compare}
 
-{% include graphic.html name="manager" caption="Every Thundrr creator gets a dedicated creator manager inside the THUNDRR LIVE app." %}
+{% include graphic.html name="manager" caption="Every thundrr creator gets a dedicated creator manager inside the thundrr LIVE app." %}
 
-You can read Thundrr's full list of TikTok event results and services on the [Thundrr awards and recognition page](/awards/), or follow [how to join a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/) when you are ready to apply.
+You can read thundrr's full list of TikTok event results and services on the [thundrr awards and recognition page](/awards/), or follow [how to join a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/) when you are ready to apply.
 
 > Compare any agency on written terms, real support, and an in-app TikTok invitation — never on promises of quick Diamonds.
 {: .pull}
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}

@@ -1,7 +1,7 @@
 ---
 title: "How to get more points in TikTok LIVE Fest 2026"
 accent: "LIVE Fest 2026"
-seo_title: "LIVE Fest 2026 Points: How Scoring Works + Tips | Thundrr"
+seo_title: "LIVE Fest 2026 Points: How Scoring Works + Tips | thundrr"
 description: "How TikTok LIVE Fest 2026 points work and how to earn more, using only the scoring TikTok has published: Votes, FEST Gifts, Bonus Hour, Double Blast and matches."
 summary: "Tactics for every round, built only on the LIVE Fest scoring TikTok has published."
 date: 2026-11-20
@@ -69,7 +69,7 @@ Votes are points your viewers can give without spending Coins. TikTok's Event Ru
 
 Votes can't be moved between accounts. More on how fans support creators is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/).
 
-{% include cta.html title="Want help planning your LIVE Fest week?" text="Thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help planning your LIVE Fest week?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Make one match a day count
 
@@ -114,16 +114,16 @@ TikTok's LIVE feature guidelines also name asking for Gifts through overly repet
 
 If you've lost LIVE access, [TikTok LIVE bans and restrictions](/blog/tiktok-live-ban-restriction/) explains how appeals work. For everyday growth, see [how to get more gifts on TikTok LIVE](/blog/how-to-get-more-gifts-on-tiktok-live/) and [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/).
 
-## Where Thundrr fits
+## Where thundrr fits
 
-Thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. Thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page and plan your LIVEs. Creators also take part in battles and tournaments hosted by Thundrr.
+Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page and plan your LIVEs. Creators also take part in battles and tournaments hosted by thundrr.
 
-Thundrr's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', LIVE FEST 2024: 2nd Place, US Diamond Track, and Community FEST 2024: 3rd Place, US Diamond Track. A past result doesn't predict a 2026 rank, and no agency can promise one.
+thundrr's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', LIVE FEST 2024: 2nd Place, US Diamond Track, and Community FEST 2024: 3rd Place, US Diamond Track. A past result doesn't predict a 2026 rank, and no agency can promise one.
 
-[Apply to join Thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
