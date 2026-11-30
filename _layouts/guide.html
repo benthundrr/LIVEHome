@@ -118,7 +118,7 @@
       <h1 class="post-h1 kin">{{ g_title_html }}</h1>
       <p class="lede">{{ page.summary | default: g_desc | escape }}</p>
       <div class="meta">
-        <span class="avatar logo"><img src="{{ site.guides.logo }}" alt=""></span>
+        <span class="avatar logo"><img src="{{ '/assets/brand/mark-halo-blue.png' | relative_url }}" alt="" width="512" height="512"></span>
         <span class="meta-tx">
           <b>{{ site.guides.author }}</b>
           <span><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%b %-d, %Y' }}</time><i></i>{{ g_mins }} min read</span>
@@ -168,7 +168,7 @@
       </div>
 
       <div class="g-bio">
-        <span class="avatar logo"><img src="{{ site.guides.logo }}" alt=""></span>
+        <span class="avatar logo"><img src="{{ '/assets/brand/mark-halo-blue.png' | relative_url }}" alt="" width="512" height="512"></span>
         <div class="g-bio-tx">
           <b>{{ site.guides.author }}</b>
         </div>
