@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Rules and Eligibility | Thundrr"
 description: "Who can enter LIVE Fest 2026, how fans send Votes, which rewards TikTok describes, and what can remove you from the campaign."
 summary: "Eligibility, fan Votes, rewards, and the conduct rules TikTok published."
 date: 2026-11-12
-last_modified_at: 2026-11-29
+last_modified_at: 2026-11-30
 icon: safety
 cover_frame: f06
 image: "/assets/img/og/live-fest-2026-rules.jpg"
@@ -44,7 +44,7 @@ You are eligible only if all of these are true:
 
 The region list is long, and it is grouped. It includes the United States, including Puerto Rico, Canada, a Spanish Latin America group, Brazil, the United Kingdom, much of Europe, Japan, South Korea, Indonesia, Vietnam, and an Oceania group that includes Australia and New Zealand. Read the full list on the campaign page before you assume a country is in. Your supporter region is separate: the rules set it from the device location of your first Gift after the regional competition begins, and it stays fixed for the rest of LIVE Fest 2026.
 
-[What TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/) has the dates and the I'm in button. Update the app before you rely on points. The rules say an older version may miss features or may not collect points at all.
+[What TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/) has the dates and the I'm in button. Update the app before you rely on points. The rules say an older version may miss features or may not collect points at all. If you're signing up now, see [LIVE Fest 2026 registration: how to join late](/blog/live-fest-2026-registration/).
 
 ## How fans send support
 

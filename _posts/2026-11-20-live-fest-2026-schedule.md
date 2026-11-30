@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Schedule and Dates | Thundrr"
 description: "Every TikTok LIVE Fest 2026 date TikTok has published, from sign-up to Power League, Fandom League and global finals, plus the dates still unannounced."
 summary: "Every LIVE Fest 2026 date TikTok has published so far, and the ones it hasn't announced yet."
 date: 2026-11-20
-last_modified_at: 2026-11-20
+last_modified_at: 2026-11-30
 icon: schedule
 image: "/assets/img/og/live-fest-2026-schedule.jpg"
 takeaways:
@@ -24,7 +24,7 @@ faq:
   - q: "Where is the LIVE Fest 2026 gala?"
     a: "TikTok says the global gala will be in Tokyo, Japan in 2027, after regional events that begin in January 2027. TikTok hasn't published the gala date or venue yet."
   - q: "Can I still join LIVE Fest 2026 after sign-up closed?"
-    a: "TikTok's Event Rules say creators who miss the sign-up period can still take part. They don't get the early points from that period."
+    a: "TikTok's Event Rules say creators who miss the sign-up period can still take part. They don't get the early points from that period. The steps are in our guide to LIVE Fest 2026 registration."
 ---
 
 ## LIVE Fest 2026 at a glance
