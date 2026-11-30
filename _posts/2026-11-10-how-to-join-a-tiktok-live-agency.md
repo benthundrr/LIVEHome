@@ -5,7 +5,7 @@ seo_title: "How to Join a TikTok LIVE Agency, Step by Step | thundrr"
 description: "How to join a TikTok LIVE agency: check your eligibility, find your invitation code in Agency Center, and accept the invitation in the TikTok app."
 summary: "Eligibility, your invitation code, and accepting an agency invitation in the TikTok app."
 date: 2026-11-10
-last_modified_at: 2026-11-23
+last_modified_at: 2026-11-30
 icon: manager
 cover_frame: f04
 image: "/assets/img/og/how-to-join-a-tiktok-live-agency.jpg"
@@ -73,7 +73,7 @@ Want the full checklist? Read [Are TikTok LIVE agencies legit?](/blog/are-tiktok
 
 ## If you're already in another agency
 
-Check what your current agreement says and what your Agency Center shows before you apply anywhere else. Then let us know about it when you apply.
+Check what your current agreement says and what your Agency Center shows before you apply anywhere else. If you're not sure which network you're in, see [how to find your agency on TikTok](/blog/how-to-find-your-agency-on-tiktok/). Then let us know about it when you apply.
 
 > The right agency explains its terms before you accept, and thundrr's are simple: free to join, no fee, no cut of your Diamonds, no contract.
 {: .pull}
