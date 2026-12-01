@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Power League 2026: Tracks and Rounds | thundrr"
 description: "How TikTok LIVE Fest 2026 Power League works: track placement, three rounds, the Legend, Crown and Rising tracks, scoring and the path to global finals."
 summary: "How Power League places creators, how its three rounds run, and what TikTok hasn't confirmed yet."
 date: 2026-11-21
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-01
 icon: battle
 image: "/assets/img/og/live-fest-2026-power-league.jpg"
 takeaways:
@@ -95,7 +95,7 @@ TikTok's LIVE Fest page dates the global finals from December 17 to 21, 2026, an
 
 TikTok's Event Rules list Power: Legend, Power: Crown and Power: Rising among the global track names. They also say a creator may be listed on up to three boards at once.
 
-Scoring shifts slightly at the finals. The rules add a line for the global finals: Vault Gifts sent in combo are 1 Coin = 4 points. Confirm on your campaign page.
+Scoring shifts slightly at the finals. The rules add a line for the global finals: Vault Gifts sent in combo are 1 Coin = 4 points. Confirm on your campaign page. How each Gift type counts across the leagues is in [LIVE Fest 2026 Gifts explained](/blog/live-fest-2026-gifts/).
 
 Votes matter all the way through. TikTok's rules say Votes have to be sent manually, and unused Votes expire at the end of the global finals. Who can take part, and what can remove you, is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/).
 

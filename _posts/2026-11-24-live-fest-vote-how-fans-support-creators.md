@@ -5,7 +5,7 @@ seo_title: "How to Vote in TikTok LIVE Fest 2026: A Fan Guide | thundrr"
 description: "How to vote in TikTok LIVE Fest 2026: how fans collect Votes from missions, send them by hand, and when FEST Gifts and Vault Gifts count for more."
 summary: "A guide creators can share: how to collect Votes, send them, and support a creator with Gifts."
 date: 2026-11-24
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 icon: gift
 image: "/assets/img/og/live-fest-vote-how-fans-support-creators.jpg"
 cover_title: "Vote in LIVE Fest 2026"
@@ -87,7 +87,7 @@ Gifts are the other half of fan support. TikTok's in-app league videos give each
 | Vault Gifts | 1 Coin = 2 points |
 | Votes | 1 Vote = 1 point |
 
-The leagues score a little differently, so the same Gift can count differently depending on when you send it. Confirm every rate on your campaign page.
+The leagues score a little differently, so the same Gift can count differently depending on when you send it. Confirm every rate on your campaign page. Every Gift rate by league is in [LIVE Fest 2026 Gifts explained](/blog/live-fest-2026-gifts/).
 
 - **Global finals** The rules add that Vault Gifts sent in combo are 1 Coin = 4 points
 - **Fandom League** One viewer's daily contribution from FEST Gifts or regular Gifts is capped at 300,000 points, so many fans can count for more than one big gifter
