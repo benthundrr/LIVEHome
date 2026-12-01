@@ -93,7 +93,7 @@ Talent League has a separate audition, and the rules say that audition starts on
 
 TikTok's sign-up video says five leagues open on November 20, each with its own path. The campaign videos and rules name four of them. The public page also schedules global finals. The fifth name is not on the public page, so check the campaign page on your account.
 
-Power League is where creators "race to climb up the rankings." TikTok's Power League video calls it three tracks, Legend, Crown, and Rising, across three rounds, with the Creator of 2026 title as the goal. [How LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/) covers scoring.
+Power League is where creators "race to climb up the rankings." TikTok's Power League video calls it three tracks, Legend, Crown, and Rising, across three rounds, with the Creator of 2026 title as the goal. [How LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/) covers scoring. Which Gifts count for more is in [LIVE Fest 2026 Gifts: FEST Gifts and Vault Gifts](/blog/live-fest-2026-gifts/).
 
 Fandom League is where creators "connect with their viewers and celebrate community." The Fandom video says creators compete from December 9 to 15 in one of six tracks, across two rounds, for a place in the global finals.
 
