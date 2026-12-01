@@ -102,6 +102,8 @@ If you want a concrete benchmark to compare against, thundrr is a [TikTok LIVE a
 
 {% include graphic.html name="manager" caption="Every thundrr creator gets a dedicated creator manager inside the thundrr LIVE app." %}
 
+What that creator manager helps with is in [what a TikTok LIVE creator manager does](/blog/tiktok-live-creator-manager/).
+
 You can read thundrr's full list of TikTok event results and services on the [thundrr awards and recognition page](/awards/), or follow [how to join a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/) when you are ready to apply.
 
 > Compare any agency on written terms, real support, and an in-app TikTok invitation — never on promises of quick Diamonds.
