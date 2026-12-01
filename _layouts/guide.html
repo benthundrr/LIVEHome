@@ -9,6 +9,10 @@
 {%- assign g_draft = '[DRAFT – replace]' -%}
 {%- assign g_draft_html = '<span class="draft">[DRAFT – replace]</span>' -%}
 {%- assign g_body = content | replace: g_draft, g_draft_html -%}
+{%- if page.quick_answer -%}
+{%- assign g_qa_html = page.quick_answer | markdownify -%}
+{%- assign g_qa_text = page.quick_answer | markdownify | strip_html | strip -%}
+{%- endif -%}
 {% include guides/photo-picks.html %}
 {% include guides/compose-body.html %}
 {%- assign g_title_html = page.title | escape -%}
@@ -38,7 +42,8 @@
   "@type": ["BlogPosting", "Article"],
   "headline": {{ page.title | jsonify }},
   "url": {{ g_canon | jsonify }},
-  "description": {{ g_desc | jsonify }},
+  "description": {{ g_desc | jsonify }},{% if g_qa_text %}
+  "abstract": {{ g_qa_text | jsonify }},{% endif %}
   "image": [{{ g_img | jsonify }}],
   "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
   "dateModified": {{ g_mod | date_to_xmlschema | jsonify }},
@@ -147,6 +152,18 @@
     </aside>
 
     <div class="b-main">
+      {%- if page.quick_answer %}
+      <aside class="take qa" aria-labelledby="qaH">
+        <div class="take-in">
+          <div class="take-top">
+            <span class="take-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h8"/></svg></span>
+            <p class="take-h" id="qaH">Quick answer</p>
+          </div>
+          <div class="qa-body">{{ g_qa_html }}</div>
+        </div>
+      </aside>
+      {%- endif %}
+
       {%- if page.takeaways %}
       <aside class="take" aria-labelledby="takeH">
         <div class="take-in">

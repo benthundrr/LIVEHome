@@ -5,10 +5,11 @@ seo_title: "LIVE Fest 2026 Points and Rankings | thundrr"
 description: "How TikTok scores LIVE Fest 2026: Gifts, Votes, Power League tracks, Double Blast, and what to confirm on your campaign page."
 summary: "How Gifts, Votes, tracks, and bonuses become LIVE Fest 2026 points."
 date: 2026-11-12
-last_modified_at: 2026-11-14
+last_modified_at: 2026-12-01
 icon: diamond
 cover_frame: f05
 image: "/assets/img/og/live-fest-2026-rankings.jpg"
+quick_answer: "LIVE Fest ranks creators with points from Votes and from Coins spent on Gifts during LIVE. In the Power League video, regular Gifts are 1 Coin = 1 point, FEST Gifts and Vault Gifts are 1 Coin = 2 points, and 1 Vote = 1 point. Double Blast is 2x points for 30 minutes, it ends if the LIVE ends, and it does not run during Bonus Hour. Confirm every rate on your campaign page, because a past rank does not promise a 2026 result."
 takeaways:
   - "Points rank creators. TikTok says top creators receive rewards and honor titles."
   - "In the Power League video, regular Gifts are 1 Coin = 1 point, FEST Gifts and Vault Gifts are 1 Coin = 2 points, and 1 Vote = 1 point."

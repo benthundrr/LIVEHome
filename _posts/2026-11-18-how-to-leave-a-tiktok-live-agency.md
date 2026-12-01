@@ -5,10 +5,11 @@ seo_title: "How to Leave a TikTok LIVE Agency in 2026 | thundrr"
 description: "What TikTok's own pages say about leaving a TikTok LIVE agency in 2026, switching to a new creator network, cooling-down periods and second accounts."
 summary: "What to check before you request to leave, how switching works, and the mistakes that can cost you."
 date: 2026-11-18
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 icon: agency
 cover_frame: f09
 image: "/assets/img/og/how-to-leave-a-tiktok-live-agency.jpg"
+quick_answer: "Start with your agreement and with Agency Center in the TikTok app, under Settings and privacy, Creator tools, LIVE Center, then follow the options your own app gives you and talk to your agency. TikTok's policy says you can be in only one Creator Network at a time, and after you leave, other networks can't invite you during a cooling-down period. We couldn't find a public TikTok page that gives the length of that period, so go by what your app shows, and never use a second account to join another network."
 takeaways:
   - "TikTok calls agencies Creator Networks, and you join one through Agency Center in the TikTok app."
   - "TikTok's policy says you can be in only one Creator Network at a time."

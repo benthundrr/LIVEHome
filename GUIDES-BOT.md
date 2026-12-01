@@ -64,6 +64,7 @@ faq:
 | `cover_title` | Optional. Words on the card photo. If you leave it out, the card uses the title before the first colon. |
 | `cover_frame` | Optional. One of `f01`, `f02`, `f03`, `f04`, `f05`, `f06`, `f07`, `f09`. If you leave it out, the card picks a frame from that topic. |
 | `takeaways` | 3 to 5 short sentences. They appear in the Key takeaways box at the top. |
+| `quick_answer` | Optional. 2 to 4 sentences that answer the post's main question. Plain text or short markdown. Shown in the Quick answer box above Key takeaways. |
 | `faq` | Optional. 2 to 5 questions. Shown as a Questions section at the end. |
 
 Do not add `layout` or `author`. The byline is always thundrr and the site adds it. You may mention Andrew Andrawes as founder inside the post text.
