@@ -86,6 +86,8 @@ Some dates people search for aren't public yet. Here's what TikTok hasn't publis
 - **How the finals and the gala connect** TikTok's page dates the global finals December 17 to 21, and its announcement calls the Tokyo event the Global LIVE Fest final. TikTok hasn't explained how the two relate.
 {: .cards}
 
+What you can still watch while those dates are unannounced is in [how to watch TikTok LIVE Fest 2026](/blog/how-to-watch-live-fest-2026/).
+
 > **Heads up** Any post that gives a Tokyo gala date or a US regional date right now is guessing. We'll update this page when TikTok announces them.
 {: .callout .warn}
 

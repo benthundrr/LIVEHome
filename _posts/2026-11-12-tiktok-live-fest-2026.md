@@ -106,6 +106,8 @@ Global finals, December 17 to 21 on the public page, are "the ultimate stage whe
 
 The public page is the overview. The campaign page is the rulebook for your account. TikTok's Event Rules say you can take part only if you meet the eligibility list, including age, region, and account type. The full region list and the conduct rules are in [LIVE Fest 2026 eligibility, prizes, and rules](/blog/live-fest-2026-rules/).
 
+Watching the leagues and the finals from that page is covered in [how to watch TikTok LIVE Fest 2026](/blog/how-to-watch-live-fest-2026/).
+
 TikTok is also bringing back the LIVE Fest Creator Academy in the United States, Vietnam, Indonesia, and Latin America. The November 11 announcement says those are creator-led LIVE sessions on going LIVE and building a community. Watch for them on TikTok LIVE and on [@tiktok_livefest](https://www.tiktok.com/@tiktok_livefest).
 
 > The campaign page in your app is the copy that applies to your account. The public site is the map.
