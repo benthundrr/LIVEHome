@@ -59,6 +59,8 @@ It's also a first for the region. TikTok Japan says earlier global ceremonies we
 
 TikTok Japan says details of the global ceremony will be announced later. Until then, there's no public date, venue, host or lineup.
 
+Where to watch the in-app leagues and finals, and what TikTok has said about past gala streams, is in [how to watch TikTok LIVE Fest 2026 and the gala](/blog/how-to-watch-live-fest-2026/).
+
 {% include cta.html title="Want help planning your LIVE Fest finish?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Regional events from January 2027

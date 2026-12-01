@@ -135,6 +135,8 @@ The Event Rules cover viewers as well as creators. Breaking them can cost the cr
 
 Your viewers can't send Votes they don't know about. Share this page before a big LIVE, and say the basics out loud while you stream: do the missions, send the Votes by hand, and save them for Bonus Hour or your Double Blast.
 
+If they ask where the leagues and the gala show up, send them [how to watch TikTok LIVE Fest 2026](/blog/how-to-watch-live-fest-2026/).
+
 More ways to plan your own LIVEs are in [how to get more points in TikTok LIVE Fest 2026](/blog/how-to-get-more-points-live-fest/). [What TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/) covers sign-up, the [Crossover League](/blog/live-fest-2026-crossover-league/) guide covers short-video creators, and [LIVE Fest 2026 prizes and rewards](/blog/live-fest-2026-prizes-rewards/) covers what top creators can win. Past results are in [who won TikTok LIVE Fest, 2023 to 2025](/blog/live-fest-winners-2023-2024-2025/).
 
 thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
