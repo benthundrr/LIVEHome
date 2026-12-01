@@ -9,6 +9,7 @@ last_modified_at: 2026-12-01
 icon: schedule
 image: "/assets/img/og/how-to-watch-live-fest-2026.jpg"
 cover_title: "How to watch LIVE Fest"
+quick_answer: "You watch LIVE Fest 2026 inside the TikTok app, by watching the creators who are competing on TikTok LIVE. TikTok's LIVE Fest page dates Power League November 20 to December 6, Fandom League December 9 to 15 and the global finals December 17 to 21. TikTok points fans to TikTok LIVE, tiktok.com/livefest and @tiktok_livefest for updates. The Tokyo gala date, venue and how it will be shown are not announced."
 takeaways:
   - "LIVE Fest 2026 happens inside the TikTok app. You watch it by watching the creators who are competing, on TikTok LIVE."
   - "TikTok's LIVE Fest page dates Power League November 20 to December 6, Fandom League December 9 to 15 and the global finals December 17 to 21."

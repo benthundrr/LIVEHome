@@ -5,10 +5,11 @@ seo_title: "How to Check Your LIVE Fest Rank and Round | thundrr"
 description: "Where to see your TikTok LIVE Fest 2026 rank, how to tell if you advanced to the next Power League round, and what to do if you didn't."
 summary: "Where your LIVE Fest rank lives, when it's final, and what to do whether you advanced or not."
 date: 2026-11-27
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-01
 icon: growth
 image: "/assets/img/og/how-to-check-live-fest-rank.jpg"
 cover_title: "Check your LIVE Fest rank"
+quick_answer: "Your LIVE Fest rank lives on the campaign page in the TikTok app, which shows your track, your round dates and the boards you're on. The board isn't final mid-round. TikTok's Event Rules say leaderboard points can contain errors, and TikTok confirms final totals after each module ends. TikTok hasn't published one advance number for everyone, and your campaign page shows how many creators move on from your track."
 takeaways:
   - "Your LIVE Fest rank lives on the campaign page in the TikTok app. It shows your track, your round dates and the boards you're on."
   - "Watch your own track's board first. TikTok decides who advances from each round 1 track, and the number that moves on depends on the track."

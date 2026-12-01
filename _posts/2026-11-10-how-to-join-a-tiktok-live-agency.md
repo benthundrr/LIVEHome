@@ -5,10 +5,11 @@ seo_title: "How to Join a TikTok LIVE Agency, Step by Step | thundrr"
 description: "How to join a TikTok LIVE agency: check your eligibility, find your invitation code in Agency Center, and accept the invitation in the TikTok app."
 summary: "Eligibility, your invitation code, and accepting an agency invitation in the TikTok app."
 date: 2026-11-10
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 icon: manager
 cover_frame: f04
 image: "/assets/img/og/how-to-join-a-tiktok-live-agency.jpg"
+quick_answer: "You join a TikTok LIVE agency inside the TikTok app by accepting its invitation. Your invitation code is in Agency Center, under Settings and privacy, Creator tools, LIVE Center, and an agent uses that code to send the invitation you read and accept. To collect Diamonds from LIVE Gifts, TikTok requires you to be at least 18, or 19 in South Korea, and eligible to go LIVE."
 takeaways:
   - "You join a TikTok LIVE agency inside the TikTok app by accepting its invitation."
   - "Your invitation code is in Agency Center, under Settings and privacy, Creator tools, LIVE Center."

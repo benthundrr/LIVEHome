@@ -217,6 +217,13 @@ html.js :is(.take,.prose ul.cards,.prose ul.stats,.tbl,.prose blockquote,.prose 
   background:color-mix(in srgb,var(--acc-1) 18%,transparent);border:1px solid color-mix(in srgb,var(--acc-1) 34%,transparent);color:var(--acc-2)}
 .take-list i svg{width:12px;height:12px}
 .take-list strong{color:#fff}
+.take + .take{margin-top:16px}
+.take.qa .take-in{padding-bottom:22px}
+.qa-body{position:relative;margin-top:8px;font-size:15.5px;line-height:1.65;color:var(--text-soft)}
+.qa-body p{margin:0}
+.qa-body p+p{margin-top:12px}
+.qa-body a{color:var(--acc-2);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.qa-body strong{color:#fff}
 
 /* ============================================================
    PROSE + REUSABLE BLOCKS (see GUIDES-BOT.md for the syntax)
@@ -573,7 +580,9 @@ footer{position:relative;z-index:2;padding:88px 0 0;border-top:1px solid var(--b
   .hero-b .lede{margin-top:14px}
   .hero-b .meta{margin-top:22px}
   .take-in{padding:20px 18px 8px}
+  .take.qa .take-in{padding-bottom:20px}
   .take-list li{font-size:15px}
+  .qa-body{font-size:15px}
   .prose h2{margin-top:52px;padding-top:22px}
   .prose h3{font-size:18.5px}
   .prose ul.stats{grid-template-columns:1fr 1fr}

@@ -5,10 +5,11 @@ seo_title: "TikTok LIVE Fest 2026: How It Works and Every League | thundrr"
 description: "How TikTok LIVE Fest 2026 works: the dates TikTok has published, how to sign up, what each league scores and how the Global Finals fit in."
 summary: "When LIVE Fest 2026 is, how to join, and what each league covers."
 date: 2026-11-12
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 icon: schedule
 cover_frame: f07
 image: "/assets/img/og/tiktok-live-fest-2026.jpg"
+quick_answer: "TikTok LIVE Fest 2026 is TikTok's flagship year-end celebration of LIVE creators and their communities, with in-app competitions through the end of December. The public LIVE Fest page dates Power League from November 20 to December 6 and the global finals from December 17 to December 21. Creators sign up with I'm in on the campaign page, and missing that window still allows entry, without the early points."
 takeaways:
   - "TikTok calls LIVE Fest 2026 its flagship year-end celebration of LIVE creators and their communities."
   - "The public LIVE Fest page dates Power League from November 20 to December 6, and global finals from December 17 to December 21."
