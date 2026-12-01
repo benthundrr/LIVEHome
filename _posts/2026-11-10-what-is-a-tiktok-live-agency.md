@@ -43,6 +43,8 @@ TikTok lists the kinds of support a network may offer: onboarding, help planning
 
 At thundrr, every creator gets a dedicated creator manager.
 
+What that person helps with day to day, and what no manager can promise, is in [what a TikTok LIVE creator manager does](/blog/tiktok-live-creator-manager/).
+
 The thundrr LIVE app puts your LIVE in one place:
 
 - **Your dashboard** Diamonds, LIVE hours and active days, plus LIVE recaps and your performance history.

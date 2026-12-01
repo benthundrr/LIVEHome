@@ -102,6 +102,8 @@ thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok
 
 Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page and plan your LIVEs for the rest of LIVE Fest. Creators can follow their TikTok LIVE Fest progress in the app and take part in battles and tournaments hosted by thundrr.
 
+How that creator manager helps, including during LIVE Fest, is in [what a TikTok LIVE creator manager does](/blog/tiktok-live-creator-manager/).
+
 thundrr's results in TikTok events include LIVE FEST 2024: 2nd place, US Diamond Track; Community FEST 2024: 3rd place, US Diamond Track; and ranked top three in LIVE Fest: US 2023. A past result doesn't predict a 2026 rank, and no agency can promise a LIVE Fest rank.
 
 {% include graphic.html name="manager" caption="A creator manager can help you plan your LIVEs for the rest of LIVE Fest." %}

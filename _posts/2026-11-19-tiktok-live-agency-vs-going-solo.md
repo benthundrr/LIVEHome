@@ -135,6 +135,8 @@ Joining is free, with no fee and no contract. thundrr takes no cut of your Diamo
 
 Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app. Your manager can help you understand TikTok's LIVE rules and plan your next LIVE.
 
+The day-to-day work, and the limits, are in [what a TikTok LIVE creator manager does](/blog/tiktok-live-creator-manager/).
+
 {% include graphic.html name="manager" caption="Your creator manager is one message away in the thundrr app." %}
 
 The thundrr LIVE app also shows your Diamonds, LIVE hours and active days on your dashboard, and you can compete in battles and tournaments hosted by thundrr.

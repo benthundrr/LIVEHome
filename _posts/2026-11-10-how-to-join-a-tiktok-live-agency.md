@@ -61,6 +61,8 @@ TikTok says that after a creator accepts an invitation, the network "can begin e
 
 At thundrr, every creator gets a dedicated creator manager.
 
+After you join, [what a TikTok LIVE creator manager does](/blog/tiktok-live-creator-manager/) covers the help you get and what a manager can't promise.
+
 {% include graphic.html name="manager" caption="Every thundrr creator gets a dedicated creator manager." %}
 
 ## Staying safe while you join

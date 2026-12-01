@@ -1,13 +1,14 @@
 ---
 title: "TikTok LIVE at Art Basel Miami Beach (Dec 3, 2026): time, how to watch and what creators can learn"
 accent: "what creators can learn"
-seo_title: "TikTok LIVE Art Basel Miami Beach (Dec 3, 2026): Time & How to Watch | thundrr"
+seo_title: "TikTok LIVE Art Basel Miami Beach: How to Watch | thundrr"
 description: "TikTok LIVE goes inside Art Basel Miami Beach's Zero 10 on Thursday, Dec 3, 2026 at 7:30 PM ET. Here's how to watch and what LIVE creators can learn from TikTok's Comes Alive series."
 summary: "When and where to watch TikTok LIVE's Art Basel Miami Beach stream, how the Comes Alive discovery series works, and what it means for LIVE creators."
 date: 2026-12-01
 last_modified_at: 2026-12-01
 icon: growth
 image: "/assets/img/og/tiktok-live-art-basel-miami-beach.jpg"
+quick_answer: "TikTok announced on November 30, 2026 that TikTok LIVE and Art Basel will stream an early look at Zero 10 at Art Basel Miami Beach. The 90-minute LIVE starts Thursday, December 3, 2026 at 7:30 PM ET (4:30 PM PT), a day before the fair opens to the general public. Creators @lizabanks11 and @taylorquitara host it, and it also airs on @artbasel, @tiktok and @tiktoklive_us. Viewers can ask questions in chat, send custom-themed likes and vote in live polls."
 takeaways:
   - "TikTok announced on November 30, 2026 that TikTok LIVE and Art Basel will stream an early look at Zero 10 at Art Basel Miami Beach."
   - "The 90-minute LIVE starts Thursday, December 3, 2026 at 7:30 PM ET, a day before the fair opens to the general public."
