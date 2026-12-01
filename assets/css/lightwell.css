@@ -1870,23 +1870,23 @@ body.lw-site .prose .award-card-body h3{
 #live-app .appwrap .rv,#live-app .appwrap .rv.lift{filter:none;transition-duration:.3s;transition-delay:0ms}
 #live-app .split.kinetic .kch{filter:none;transition-duration:.28s;transition-delay:calc(var(--k,0ms) * .35)}
 
-/* Lockup: owner's gradient halo plus Montserrat ExtraBold "thundrr." (hero .tword). */
+/* Outline Breakout horizontal logo. Width matches the previous lockup so the nav does not shift; height follows the file aspect ratio. */
 .brand{width:126px;height:32px;min-height:0;flex:none;justify-content:flex-start;align-items:center;gap:0;padding:0;
   border-radius:0;background:none;box-shadow:none;overflow:visible;
   -webkit-backdrop-filter:none;backdrop-filter:none}
 .brand .lockup,.foot-brand .lockup{display:flex;align-items:center;flex:none}
-.brand .lockup{width:126px;height:22px;gap:8px}
-.lockup-mark{display:block;flex:none}
-.lockup-word{font-family:Montserrat,sans-serif;font-weight:800;letter-spacing:-.02em;color:#0062F0;
-  white-space:nowrap;font-synthesis:none}
-.brand .lockup-mark{width:22px;height:22px}
-.brand .lockup-word{font-size:22px;line-height:22px;width:96px;height:22px}
-.foot-brand .lockup{width:140px;height:24px;gap:8px;margin:0 0 20px}
-.foot-brand .lockup-mark{width:24px;height:24px}
-.foot-brand .lockup-word{font-size:24px;line-height:24px;width:108px;height:24px}
+.brand .lockup{width:126px;height:28.596px}
+.foot-brand .lockup{width:140px;height:31.773px;margin:0 0 20px}
+.brand .lockup .lockup-logo,
+.brand:hover .lockup .lockup-logo,
+.foot-brand .lockup .lockup-logo{
+  display:block;flex:none;max-width:none;object-fit:contain;filter:none;margin:0}
+.brand .lockup .lockup-logo,
+.brand:hover .lockup .lockup-logo{width:126px;height:28.596px}
+.foot-brand .lockup .lockup-logo{width:140px;height:31.773px}
 @media (max-width:768px){
   .brand{width:104px;height:28px}
-  .brand .lockup{width:104px;height:18px;gap:6px}
-  .brand .lockup-mark{width:18px;height:18px}
-  .brand .lockup-word{font-size:18px;line-height:18px;width:80px;height:18px}
+  .brand .lockup,
+  .brand .lockup .lockup-logo,
+  .brand:hover .lockup .lockup-logo{width:104px;height:23.602px}
 }

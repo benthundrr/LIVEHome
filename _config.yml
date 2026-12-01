@@ -31,9 +31,9 @@ defaults:
 
 guides:
   author: thundrr
-  logo: https://www.thundrr.co/assets/brand/logo-halo-v2-512.png
-  logo_footer: https://www.thundrr.co/assets/brand/lockup-halo-v2-white.png
-  default_image: https://www.thundrr.co/assets/brand/og-halo-v2.png
+  logo: https://www.thundrr.co/assets/brand/icon-breakout-512.png
+  logo_footer: https://www.thundrr.co/assets/brand/thundrr-horizontal-white.svg
+  default_image: https://www.thundrr.co/assets/brand/og-breakout.png
   default_image_alt: thundrr, a TikTok LIVE agency and creator network
   join_url: https://www.thundrr.co/join/
   ga_id: G-0YGVG14X39
