@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026: How It Works and Every League | thundrr"
 description: "How TikTok LIVE Fest 2026 works: the dates TikTok has published, how to sign up, what each league scores and how the Global Finals fit in."
 summary: "When LIVE Fest 2026 is, how to join, and what each league covers."
 date: 2026-11-12
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 icon: schedule
 cover_frame: f07
 image: "/assets/img/og/tiktok-live-fest-2026.jpg"
@@ -105,7 +105,7 @@ Global finals, December 17 to 21 on the public page, are "the ultimate stage whe
 
 ## What to check in the app
 
-The public page is the overview. The campaign page is the rulebook for your account. TikTok's Event Rules say you can take part only if you meet the eligibility list, including age, region, and account type. The full region list and the conduct rules are in [LIVE Fest 2026 eligibility, prizes, and rules](/blog/live-fest-2026-rules/).
+The public page is the overview. The campaign page is the rulebook for your account. TikTok's Event Rules say you can take part only if you meet the eligibility list, including age, region, and account type. The full region list and the conduct rules are in [LIVE Fest 2026 eligibility, prizes, and rules](/blog/live-fest-2026-rules/). If a word on the campaign page is new to you, the [LIVE Fest 2026 glossary](/blog/live-fest-2026-glossary/) explains each one.
 
 Watching the leagues and the finals from that page is covered in [how to watch TikTok LIVE Fest 2026](/blog/how-to-watch-live-fest-2026/).
 

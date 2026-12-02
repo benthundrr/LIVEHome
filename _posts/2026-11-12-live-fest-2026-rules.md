@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Rules and Eligibility | thundrr"
 description: "Who can enter LIVE Fest 2026, how fans send Votes, which rewards TikTok describes, and what can remove you from the campaign."
 summary: "Eligibility, fan Votes, rewards, and the conduct rules TikTok published."
 date: 2026-11-12
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-02
 icon: safety
 cover_frame: f06
 image: "/assets/img/og/live-fest-2026-rules.jpg"
@@ -50,7 +50,7 @@ The region list is long, and it is grouped. It includes the United States, inclu
 
 Viewers have their own missions. During sign-up they can invite creators, view the gameplay pages, and post a #LIVEFEST2026 video with the official templates, up to two videos a day. During the main competition the rules name a daily visit to the campaign page, sending any Gift, a daily Coin recharge, posting with the templates, becoming a creator's Guardian, and Votes that can appear in Treasure Boxes during a LIVE. The Vote count for each mission is printed on the campaign page.
 
-Votes only count when the viewer sends them. The rules say Votes must be sent manually during Power League, Fandom League, Talent League, and the global finals, and that 1 Vote = 1 point. Unused Votes expire at the end of the global finals, at the time shown on the page. Votes cannot be moved between accounts. If a video that earned Votes is removed or set to private before the campaign ends, those Votes are deducted.
+Votes only count when the viewer sends them. The rules say Votes must be sent manually during Power League, Fandom League, Talent League, and the global finals, and that 1 Vote = 1 point. Unused Votes expire at the end of the global finals, at the time shown on the page. Votes cannot be moved between accounts. If a video that earned Votes is removed or set to private before the campaign ends, those Votes are deducted. Plain definitions of Votes, FEST Gifts and the other campaign terms are in the [LIVE Fest 2026 glossary](/blog/live-fest-2026-glossary/).
 
 Gifts are the other half of support. [How LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/) has the Coin rates from TikTok's league videos. In Fandom League, one viewer's Gifts are capped at 300,000 points a day from FEST Gifts or regular Gifts.
 
