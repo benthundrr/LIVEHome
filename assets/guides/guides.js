@@ -1,4 +1,4 @@
-/* thundrr — TikTok LIVE Guides
+/* THUNDRR — TikTok LIVE Guides
    Motion plays once and only on scroll; nothing re-renders on tap or typing. */
 (function(){
   window.__guides=true;

@@ -1,18 +1,18 @@
 ---
 layout: app
 permalink: /app/
-title: "The thundrr LIVE App: Stats, Coaching, Tournaments and Rewards for TikTok LIVE Creators"
+title: "The THUNDRR LIVE App: Stats, Coaching, Tournaments and Rewards for TikTok LIVE Creators"
 accent: "TikTok LIVE Creators"
-seo_title: "The thundrr LIVE App: Stats, Coaching, Tournaments and Rewards for TikTok LIVE Creators"
-description: "The thundrr LIVE app puts LIVE stats, coaching, tournaments and rewards in one place. Free to join: no fee, no cut of diamonds, no contract."
-lede: "thundrr LIVE is a TikTok LIVE agency and creator network. Creators get a dedicated creator manager and an app that puts their LIVE stats, coaching, competitions and rewards in one place. Joining is free: no fee, no cut of your diamonds, no contract."
+seo_title: "The THUNDRR LIVE App: Stats, Coaching, Tournaments and Rewards for TikTok LIVE Creators"
+description: "The THUNDRR LIVE app puts LIVE stats, coaching, tournaments and rewards in one place. Free to join: no fee, no cut of diamonds, no contract."
+lede: "THUNDRR LIVE is a TikTok LIVE agency and creator network. Creators get a dedicated creator manager and an app that puts their LIVE stats, coaching, competitions and rewards in one place. Joining is free: no fee, no cut of your diamonds, no contract."
 faq:
   - q: "Is it free to join?"
     a: "Yes. Joining is free: no fee, no cut of your diamonds, no contract."
-  - q: "Does thundrr take a cut of diamonds?"
+  - q: "Does THUNDRR take a cut of diamonds?"
     a: "No. Free to join: no fee, no cut of your diamonds, no contract."
-  - q: "What is thundrr AI?"
-    a: "thundrr AI is an in-app LIVE coach that answers questions and gives advice based on your own stats, day or night."
+  - q: "What is THUNDRR AI?"
+    a: "THUNDRR AI is an in-app LIVE coach that answers questions and gives advice based on your own stats, day or night."
   - q: "Can I track LIVE Fest in the app?"
     a: "Yes. The app includes support for TikTok-hosted events and campaigns such as TikTok LIVE Fest, with progress tracked in the app."
   - q: "Do I get a creator manager?"
@@ -23,7 +23,7 @@ faq:
 
 ## What creators get
 
-The thundrr LIVE app is where creators see LIVE stats, get coaching, compete, and pick up rewards.
+The THUNDRR LIVE app is where creators see LIVE stats, get coaching, compete, and pick up rewards.
 
 ### Know where you stand
 
@@ -33,7 +33,7 @@ The thundrr LIVE app is where creators see LIVE stats, get coaching, compete, an
 
 ### Coaching, any time
 
-- **thundrr AI** An in-app LIVE coach that answers questions and gives advice based on your own stats, day or night.
+- **THUNDRR AI** An in-app LIVE coach that answers questions and gives advice based on your own stats, day or night.
 - **LIVE Guides** LIVE Guides in the app, with your coach.
 - **Your creator manager** Your dedicated creator manager, one tap away in app messages.
 {: .cards}
@@ -41,7 +41,7 @@ The thundrr LIVE app is where creators see LIVE stats, get coaching, compete, an
 ### Compete and get seen
 
 - **Leaderboards** Leaderboards and daily rankings across the network.
-- **Battles and tournaments** TikTok LIVE battles and tournaments hosted by thundrr, with prizes.
+- **Battles and tournaments** TikTok LIVE battles and tournaments hosted by THUNDRR, with prizes.
 - **TikTok LIVE Fest** Support for TikTok-hosted events and campaigns such as TikTok LIVE Fest, with progress tracked in the app.
 - **Top gifters** A top gifters view to see and thank supporters.
 {: .cards}
@@ -50,15 +50,15 @@ The thundrr LIVE app is where creators see LIVE stats, get coaching, compete, an
 
 - **Tasks and badges** Tasks and achievements that reward consistency, with badges.
 - **Rewards store** A rewards store where creators redeem what they earn.
-- **Milestone merch** Exclusive thundrr merch shipped to creators who hit major diamond milestones.
+- **Milestone merch** Exclusive THUNDRR merch shipped to creators who hit major diamond milestones.
 - **Refer & Earn** Refer & Earn rewards for referring creators who join.
 {: .cards}
 
 ### Stay in the loop
 
-- **thundrr Alerts** Official updates, rewards and news.
+- **THUNDRR Alerts** Official updates, rewards and news.
 - **Push notifications** Push notifications for approvals, rewards and events.
-- **Community chat** Community chat with other thundrr creators.
+- **Community chat** Community chat with other THUNDRR creators.
 {: .cards}
 
 ## What supporters get
@@ -72,7 +72,7 @@ Supporters (gifters) join the creator's supporter space in the app with the crea
 
 ## Proof points
 
-- Since 2022, thundrr LIVE has supported 1,500+ LIVE creators across the US.
+- Since 2022, THUNDRR LIVE has supported 1,500+ LIVE creators across the US.
 - Every creator gets a dedicated creator manager.
 - Free to join: no fee, no cut of diamonds, no contract.
 - LIVE FEST 2024: 2nd place, US Diamond Track.
@@ -82,4 +82,4 @@ Supporters (gifters) join the creator's supporter space in the app with the crea
 - 2024 Creator Network Partner Summit: Top Revenue Award, 3rd place.
 - First US Creator Network to reach 200M Diamonds in 30 days (Feb 23, 2024).
 
-[Join thundrr free](https://www.thundrr.co/join/){: .button}
+[Join THUNDRR free](https://www.thundrr.co/join/){: .button}

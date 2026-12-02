@@ -1,7 +1,7 @@
 ---
 title: "How to check your LIVE Fest rank and if you advanced"
 accent: "if you advanced"
-seo_title: "How to Check Your LIVE Fest Rank and Round | thundrr"
+seo_title: "How to Check Your LIVE Fest Rank and Round | THUNDRR"
 description: "Where to see your TikTok LIVE Fest 2026 rank, how to tell if you advanced to the next Power League round, and what to do if you didn't."
 summary: "Where your LIVE Fest rank lives, when it's final, and what to do whether you advanced or not."
 date: 2026-11-27
@@ -76,7 +76,7 @@ TikTok hasn't published how round 1 tracks map onto Legend, Crown and Rising. If
 > **Heads up** A post or account that lists an exact advance cutoff for every track is guessing. TikTok shows the number for your track on your campaign page.
 {: .callout .warn}
 
-{% include cta.html title="Want help reading your LIVE Fest board?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help reading your LIVE Fest board?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## If you made the next round
 
@@ -122,18 +122,18 @@ If something still looks wrong after the module closes, contact TikTok through t
 > Your campaign page is the only scoreboard that counts. Check it after each round closes, then plan the next one.
 {: .pull}
 
-## Where thundrr fits
+## Where THUNDRR fits
 
-thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page and plan your next round. Creators can follow their TikTok LIVE Fest progress in the thundrr app and take part in battles and tournaments hosted by thundrr.
+Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page and plan your next round. Creators can follow their TikTok LIVE Fest progress in the THUNDRR app and take part in battles and tournaments hosted by THUNDRR.
 
 No agency can change a TikTok leaderboard or promise a LIVE Fest rank. TikTok runs the boards and confirms the totals.
 
 {% include graphic.html name="manager" caption="A creator manager can help you read your LIVE Fest board and plan the next round." %}
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

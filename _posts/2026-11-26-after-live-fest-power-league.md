@@ -1,7 +1,7 @@
 ---
 title: "What happens after LIVE Fest Power League ends?"
 accent: "Power League ends"
-seo_title: "What Happens After LIVE Fest Power League Ends? | thundrr"
+seo_title: "What Happens After LIVE Fest Power League Ends? | THUNDRR"
 description: "What happens when TikTok LIVE Fest 2026 Power League ends on December 6: final totals, rewards, Votes, the global finals path and Fandom League next."
 summary: "Final totals, rewards, Votes and the leagues that come next, based on what TikTok has published."
 date: 2026-11-26
@@ -58,7 +58,7 @@ TikTok's LIVE Fest page calls the global finals the ultimate stage where creator
 > **Heads up** TikTok hasn't published how many creators advance from round 3 to the global finals. A post that gives one cutoff for every track is guessing.
 {: .callout .warn}
 
-{% include cta.html title="Want help planning the rest of LIVE Fest?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help planning the rest of LIVE Fest?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Your Power League rewards
 
@@ -127,18 +127,18 @@ Some things creators ask about after Power League aren't public. TikTok shows th
 
 More on the finals and the gala is in [LIVE Fest 2026 global finals and Tokyo gala](/blog/live-fest-2026-global-finals-tokyo/), and every date TikTok has published is in the [LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/). Who can take part, and what can remove you, is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/).
 
-## Where thundrr fits
+## Where THUNDRR fits
 
-thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page and plan your LIVEs for Fandom League and Talent League. Creators can follow their TikTok LIVE Fest progress in the app and take part in battles and tournaments hosted by thundrr.
+Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page and plan your LIVEs for Fandom League and Talent League. Creators can follow their TikTok LIVE Fest progress in the app and take part in battles and tournaments hosted by THUNDRR.
 
-thundrr's results in TikTok events include LIVE FEST 2024: 2nd place, US Diamond Track; Community FEST 2024: 3rd place, US Diamond Track; and ranked top three in LIVE Fest: US 2023. A past result doesn't predict a 2026 rank. TikTok runs the LIVE Fest leaderboards, and no agency can promise a LIVE Fest rank.
+THUNDRR's results in TikTok events include LIVE FEST 2024: 2nd place, US Diamond Track; Community FEST 2024: 3rd place, US Diamond Track; and ranked top three in LIVE Fest: US 2023. A past result doesn't predict a 2026 rank. TikTok runs the LIVE Fest leaderboards, and no agency can promise a LIVE Fest rank.
 
 {% include graphic.html name="manager" caption="A creator manager can help you plan your LIVEs for the leagues after Power League." %}
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

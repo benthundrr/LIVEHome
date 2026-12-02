@@ -1,7 +1,7 @@
 ---
 title: "How to win TikTok LIVE Battles"
 accent: "LIVE Battles"
-seo_title: "How to Win TikTok LIVE Battles | thundrr"
+seo_title: "How to Win TikTok LIVE Battles | THUNDRR"
 description: "How TikTok LIVE Battles work and how to win them: match points, how to pick opponents, Power-ups, the final 30 seconds, and getting gifters ready."
 summary: "Match points, opponents, Power-ups and timing, based on how TikTok says LIVE matches work."
 date: 2026-11-14
@@ -66,7 +66,7 @@ TikTok says recommended creators are suggested based on basic account informatio
 - **A good sport** The victory lap task should stay fun and within the Community Guidelines.
 {: .cards}
 
-{% include cta.html title="Want a manager in your corner?" text="thundrr is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
+{% include cta.html title="Want a manager in your corner?" text="THUNDRR is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
 
 ## Power-ups
 
@@ -117,18 +117,18 @@ For more ways to earn Gifts the right way, read [How to get more Gifts on TikTok
 > A good Battle is a show both rooms want to watch, whoever wins.
 {: .pull}
 
-## Battles and tournaments in the thundrr app
+## Battles and tournaments in the THUNDRR app
 
-thundrr creators can also compete in battles and tournaments hosted by thundrr, with prizes. The thundrr LIVE app shows leaderboards and daily rankings across the network, and tracks your progress in TikTok events like LIVE Fest.
+THUNDRR creators can also compete in battles and tournaments hosted by THUNDRR, with prizes. The THUNDRR LIVE app shows leaderboards and daily rankings across the network, and tracks your progress in TikTok events like LIVE Fest.
 
 - **Leaderboards** See where you stand in the network's daily rankings.
-- **thundrr tournaments** Battles and tournaments hosted by thundrr, with prizes.
+- **THUNDRR tournaments** Battles and tournaments hosted by THUNDRR, with prizes.
 - **LIVE Fest tracking** Follow your progress in TikTok-hosted events and campaigns.
 - **Supporter space** Your gifters can follow tournaments and a calendar of your upcoming LIVEs.
 {: .cards}
 
-Every creator gets a dedicated creator manager, one tap away in app messages. thundrr is free to join, with no fee and no cut of your diamonds. [The thundrr LIVE app](/app/) covers battles, tournaments and rankings.
+Every creator gets a dedicated creator manager, one tap away in app messages. THUNDRR is free to join, with no fee and no cut of your diamonds. [The THUNDRR LIVE app](/app/) covers battles, tournaments and rankings.
 
 New here? Start with [What is a TikTok LIVE agency?](/blog/what-is-a-tiktok-live-agency/) or [How to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/).
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

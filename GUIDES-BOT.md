@@ -5,7 +5,7 @@ The site builds everything else from that file: the page design, title tag, desc
 Open Graph and Twitter tags, Article and Breadcrumb data, the Guides page card, "More guides" and the sitemap.
 The card photo is automatic. The social image is not: generate it and set `image:` (see below).
 
-The brand name is always written lowercase: thundrr. Never capitalize it in titles, body copy, or schema.
+The brand name is always written uppercase: THUNDRR. Use that casing in titles, body copy, and schema.
 
 Live URL of a guide: `https://www.thundrr.co/blog/<slug>/`
 
@@ -33,7 +33,7 @@ Never put a double quote inside a value (use single quotes instead).
 ---
 title: "How TikTok LIVE Battles work"
 accent: "LIVE Battles work"
-seo_title: "How TikTok LIVE Battles Work | thundrr"
+seo_title: "How TikTok LIVE Battles Work | THUNDRR"
 description: "How TikTok LIVE Battles are scored, how long they last and how to pick matchups, from a TikTok LIVE agency and creator network."
 summary: "Scoring, timing and how to pick your matchups."
 date: 2026-11-12
@@ -54,7 +54,7 @@ faq:
 |---|---|
 | `title` | The big page title. Sentence case. 60 characters max. |
 | `accent` | Optional. 2 to 4 words copied **exactly** from the end of `title`. Shown in the moving blue gradient. |
-| `seo_title` | The Google title. Ends with ` \| thundrr`. **60 characters max, counting everything.** |
+| `seo_title` | The Google title. Ends with ` \| THUNDRR`. **60 characters max, counting everything.** |
 | `description` | The Google snippet. One sentence, **120 to 155 characters**. |
 | `summary` | One line under the title and on the Guides card. 110 characters max. |
 | `date` | Today. Must match the date in the file name. |
@@ -67,7 +67,7 @@ faq:
 | `quick_answer` | Optional. 2 to 4 sentences that answer the post's main question. Plain text or short markdown. Shown in the Quick answer box above Key takeaways. |
 | `faq` | Optional. 2 to 5 questions. Shown as a Questions section at the end. |
 
-Do not add `layout` or `author`. The byline is always thundrr and the site adds it. You may mention Andrew Andrawes as founder inside the post text.
+Do not add `layout` or `author`. The byline is always THUNDRR and the site adds it. You may mention Andrew Andrawes as founder inside the post text.
 
 ### Card cover and social image
 
@@ -109,10 +109,10 @@ That writes `/assets/img/og/<slug>.jpg`. Set `image:` to that path and commit th
 {: .stats}
 ```
 
-**Comparison table** — `Yes` and `No` turn into icons, and the last column is highlighted, so put thundrr last:
+**Comparison table** — `Yes` and `No` turn into icons, and the last column is highlighted, so put THUNDRR last:
 
 ```markdown
-| What you get | On your own | With thundrr |
+| What you get | On your own | With THUNDRR |
 |---|---|---|
 | A dedicated creator manager | No | Yes |
 | Fee to join | None | None |
@@ -149,7 +149,7 @@ That writes `/assets/img/og/<slug>.jpg`. Set `image:` to that path and commit th
 {% include cta.html %}
 ```
 
-You can change its words: `{% include cta.html title="Want help with Battles?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators." %}`
+You can change its words: `{% include cta.html title="Want help with Battles?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators." %}`
 
 **Graphics** — at most one of each per guide, only where they fit the section:
 
@@ -161,7 +161,7 @@ You can change its words: `{% include cta.html title="Want help with Battles?" t
 **Apply button** — always the last line of the guide:
 
 ```markdown
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}
 ```
 
 **Links** — link other guides as `/blog/<slug>/`. Link outside the site only to TikTok's own pages.
@@ -172,14 +172,14 @@ Every guide uses at least three different blocks, one Apply panel, and ends with
 
 ## 4. Brand rules
 
-- thundrr is a TikTok LIVE agency and creator network. Never call thundrr an official TikTok partner, a partner agency, or partnered with TikTok. Never write "Official TikTok LIVE Agency". Guides cover TikTok LIVE only: never mention TikTok Shop, thundrr Shop, thundrr GO, or travel and hotel programs.
-- Never claim @thundrr.co is the only thundrr handle, thundrr's only TikTok LIVE handle, or thundrr's only TikTok LIVE account. thundrr recruits from many handles. Never write that another account recruiting for thundrr isn't us.
+- THUNDRR is a TikTok LIVE agency and creator network. Never call THUNDRR an official TikTok partner, a partner agency, or partnered with TikTok. Never write "Official TikTok LIVE Agency". Guides cover TikTok LIVE only: never mention TikTok Shop, THUNDRR Shop, THUNDRR GO, or travel and hotel programs.
+- Never claim @thundrr.co is the only THUNDRR handle, THUNDRR's only TikTok LIVE handle, or THUNDRR's only TikTok LIVE account. THUNDRR recruits from many handles. Never write that another account recruiting for THUNDRR isn't us.
 - Say "LIVE Battles" or "Battles". Never "PK".
 - Never write "X, not Y" contrast sentences (for example "An agency, not a middleman"). Say the thing directly.
 - No emojis. No mention of Discord.
 - Write LIVE in capitals when it means TikTok LIVE.
 - Plain, direct sentences. Sentence case headings. American English.
-- The byline is thundrr, not a person. You may name Andrew Andrawes as founder inside the post text. Don't add email addresses or phone numbers.
+- The byline is THUNDRR, not a person. You may name Andrew Andrawes as founder inside the post text. Don't add email addresses or phone numbers.
 
 ---
 
@@ -188,12 +188,12 @@ Every guide uses at least three different blocks, one Apply panel, and ends with
 Only use facts from this list or from https://www.thundrr.co. Never invent numbers, payouts, diamond rates,
 percentages, follower minimums, rankings, quotes or creator names. If you can't confirm something, leave it out.
 
-- thundrr is a TikTok LIVE agency and creator network of 1,500+ creators, headquartered in Los Angeles.
-- No agency fees. thundrr doesn't take a percentage of creator earnings.
+- THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators, headquartered in Los Angeles.
+- No agency fees. THUNDRR doesn't take a percentage of creator earnings.
 - Every creator gets a dedicated creator manager.
 - Applications are reviewed by hand.
 - Joining works in four steps: Apply, Intro call, Join and get onboarded, Go LIVE with a plan.
-- Creators can usually switch from another agency once their current agreement allows it. thundrr won't ask anyone to break a contract.
+- Creators can usually switch from another agency once their current agreement allows it. THUNDRR won't ask anyone to break a contract.
 
 If a paragraph needs Ben to check a claim, start it with `[DRAFT – replace]` — it shows as a yellow tag on the page.
 
@@ -223,4 +223,4 @@ If a paragraph needs Ben to check a claim, start it with `[DRAFT – replace]` �
 - [ ] Ends with the Apply button
 - [ ] `image` is `/assets/img/og/<slug>.jpg` and that file is in the pull request
 - [ ] Brand rules and facts list followed
-- [ ] Never claim @thundrr.co is the only thundrr handle
+- [ ] Never claim @thundrr.co is the only THUNDRR handle

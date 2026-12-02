@@ -1,7 +1,7 @@
 ---
 title: "How to get more gifts on TikTok LIVE without begging"
 accent: "without begging"
-seo_title: "How to Get More Gifts on TikTok LIVE | thundrr"
+seo_title: "How to Get More Gifts on TikTok LIVE | THUNDRR"
 description: "How to get more Gifts on TikTok LIVE without begging: LIVE goals, small Gift prompts, real thank-yous, Battles, and the gift baiting TikTok restricts."
 summary: "LIVE goals, small Gift prompts, real thank-yous, and the gift baiting that gets LIVEs restricted."
 date: 2026-11-14
@@ -22,7 +22,7 @@ faq:
   - q: "What is a LIVE goal on TikTok?"
     a: "A LIVE goal shows viewers a target for specific Gifts during your LIVE. You write a description, pick the Gifts and quantity, can add a prize for contributors, and can show it as a sticker."
   - q: "Can a TikTok LIVE agency get me more Gifts?"
-    a: "No agency controls what viewers send. A manager can help you plan your LIVEs, use TikTok's tools well and stay within the rules. thundrr is free to join, with no fee and no cut of your diamonds. The thundrr LIVE app shows your top gifters so you can thank them."
+    a: "No agency controls what viewers send. A manager can help you plan your LIVEs, use TikTok's tools well and stay within the rules. THUNDRR is free to join, with no fee and no cut of your diamonds. The THUNDRR LIVE app shows your top gifters so you can thank them."
   - q: "Who can receive Gifts on TikTok LIVE?"
     a: "TikTok requires creators to be at least 18 (19 in South Korea), to live where LIVE Gifts are available, to be eligible to go LIVE, and to keep an account in good standing."
 ---
@@ -61,7 +61,7 @@ Keep it short and pair your voice with on-screen text, so late arrivals can foll
 > **Tip** Tell viewers what to send, and what happens when they do. That's an invitation to play along.
 {: .callout .tip}
 
-{% include cta.html title="Want help planning your LIVEs?" text="thundrr is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
+{% include cta.html title="Want help planning your LIVEs?" text="THUNDRR is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
 
 ## Thank gifters the right way
 
@@ -105,23 +105,23 @@ The guidelines also restrict LIVEs where a creator only presents two opposing vi
 > **Heads up** A LIVE that misleads viewers or manipulates engagement can lose access to Gifts. Keep every Gift prompt honest and tied to your content.
 {: .callout .warn}
 
-## How the thundrr app helps
+## How the THUNDRR app helps
 
 No agency controls what viewers send. What you can do is know your supporters, thank them well and keep building LIVEs they want to join.
 
 - **Top gifters view** See who supports you most, so you can thank them by name.
-- **Supporter space** Your gifters join your space in the thundrr LIVE app with your link, where they can see their place among your top supporters, chat, and check a calendar of your upcoming LIVEs and events.
+- **Supporter space** Your gifters join your space in the THUNDRR LIVE app with your link, where they can see their place among your top supporters, chat, and check a calendar of your upcoming LIVEs and events.
 - **LIVE recaps** Look back at each LIVE after you stream, and track your Diamonds, LIVE hours and active days on your dashboard.
-- **Coaching on call** Ask thundrr AI, the in-app LIVE coach, or read the LIVE Guides when you're planning your next Gift moment.
+- **Coaching on call** Ask THUNDRR AI, the in-app LIVE coach, or read the LIVE Guides when you're planning your next Gift moment.
 {: .cards}
 
-Every creator gets a dedicated creator manager, one tap away in app messages. The [thundrr LIVE app](/app/) also has community chat with other thundrr creators.
+Every creator gets a dedicated creator manager, one tap away in app messages. The [THUNDRR LIVE app](/app/) also has community chat with other THUNDRR creators.
 
 > The best Gift prompt is a LIVE people don't want to leave.
 {: .pull}
 
-thundrr is free to join, with no fee, no cut of your Diamonds, and no contract.
+THUNDRR is free to join, with no fee, no cut of your Diamonds, and no contract.
 
 More reading: [How to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/) and [What is a TikTok LIVE agency?](/blog/what-is-a-tiktok-live-agency/). For how Gifts become Diamonds and US dollars, read [TikTok Diamonds to USD: how LIVE Gifts turn into money](/blog/tiktok-diamonds-to-usd/).
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

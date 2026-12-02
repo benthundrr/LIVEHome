@@ -1,7 +1,7 @@
 ---
 title: "LIVE Fest 2026 eligibility, prizes, and rules"
 accent: "and rules"
-seo_title: "LIVE Fest 2026 Rules and Eligibility | thundrr"
+seo_title: "LIVE Fest 2026 Rules and Eligibility | THUNDRR"
 description: "Who can enter LIVE Fest 2026, how fans send Votes, which rewards TikTok describes, and what can remove you from the campaign."
 summary: "Eligibility, fan Votes, rewards, and the conduct rules TikTok published."
 date: 2026-11-12
@@ -59,7 +59,7 @@ Gifts are the other half of support. [How LIVE Fest 2026 points and rankings wor
 
 A viewer can opt out in the campaign page settings. Their contributions then disappear from supporter lists. Rejoining restores the earlier record. Creators who opt out lose their points and rankings from the boards, and campaign features leave their LIVEs, until they rejoin. If you'd rather leave the campaign, see [how to opt out of LIVE Fest and rejoin](/blog/live-fest-opt-out/).
 
-{% include cta.html title="Want help explaining Fest to your viewers?" text="thundrr is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
+{% include cta.html title="Want help explaining Fest to your viewers?" text="THUNDRR is a TikTok LIVE agency and creator network. Free to join, with no fee, no cut of your Diamonds, and no contract." %}
 
 ## What can get you removed
 
@@ -96,11 +96,11 @@ The Event Rules address the creator and the viewer. They tell the creator to sig
 
 A network can still be useful. It can help you read the track, plan the days, and explain Votes to the people already in the room. It cannot change the eligibility rules or the board.
 
-thundrr is a [TikTok LIVE agency and creator network](/) of 1,500+ creators, founded by Andrew Andrawes, and a creator network since 2022. It is free to join, with no fee, no cut of your Diamonds, and no contract. Every creator gets a dedicated creator manager. Results for the network are "Ranked top three in LIVE Fest: US 2023" and "LIVE FEST 2024: 2nd place, US Diamond Track." Creators can follow TikTok LIVE Fest progress in the [thundrr LIVE app](/app/).
+THUNDRR is a [TikTok LIVE agency and creator network](/) of 1,500+ creators, founded by Andrew Andrawes, and a creator network since 2022. It is free to join, with no fee, no cut of your Diamonds, and no contract. Every creator gets a dedicated creator manager. Results for the network are "Ranked top three in LIVE Fest: US 2023" and "LIVE FEST 2024: 2nd place, US Diamond Track." Creators can follow TikTok LIVE Fest progress in the [THUNDRR LIVE app](/app/).
 
-{% include graphic.html name="manager" caption="Every thundrr creator gets a dedicated creator manager." %}
+{% include graphic.html name="manager" caption="Every THUNDRR creator gets a dedicated creator manager." %}
 
-| What you get | On your own | With thundrr |
+| What you get | On your own | With THUNDRR |
 |---|---|---|
 | You still tap I'm in yourself | Yes | Yes |
 | A dedicated creator manager | No | Yes |
@@ -115,7 +115,7 @@ thundrr is a [TikTok LIVE agency and creator network](/) of 1,500+ creators, fou
 
 The shape is familiar, and the tracks have new names. In 2023, TikTok's [newsroom post](https://newsroom.tiktok.com/en-us/live-fest-2023) called LIVE Fest a global event across 50+ countries and regions. Creators were ranked automatically on points, and top creators could receive rewards, including a possible invitation to a global award event and extra Diamonds.
 
-For 2024, TikTok's later recap said LIVE Fest gathered almost 6 million creators and 477 million viewers. The 2024 result printed for thundrr uses the name Diamond Track. The 2026 rules do not.
+For 2024, TikTok's later recap said LIVE Fest gathered almost 6 million creators and 477 million viewers. The 2024 result printed for THUNDRR uses the name Diamond Track. The 2026 rules do not.
 
 LIVE Fest 2025 sign-up opened November 7, according to TikTok's [2025 kickoff post](https://newsroom.tiktok.com/tiktok-live-fest-2025-celebrating-growth-community-and-authenticity?lang=en-PH). The global celebration was February 12, 2026, at Planet Hollywood in Las Vegas. TikTok's [recap](https://newsroom.tiktok.com/tiktok-live-celebrates-creators-at-global-live-fest-event-in-las-vegas?lang=en) counts over 10 million creators in that competition, more than 800 creators in Las Vegas, and over four million viewers of the show, after nine regional events. The tracks honored there were Power League, Power League Rising Track, Crossover League, Fandom League, and Talent League for gaming, dancing, and music.
 
@@ -124,4 +124,4 @@ LIVE Fest 2026 keeps Power, Fandom, Talent, and Crossover, and it adds the publi
 > **Tip** Treat older blog posts carefully. A Diamond Track cutoff or a 2025 round date is a different campaign. The 2026 campaign page is the one to follow.
 {: .callout .tip}
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

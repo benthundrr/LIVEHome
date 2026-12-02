@@ -133,7 +133,7 @@ pool:
     h: 887
     pos: "center 24%"
   - file: stage-event.webp
-    alt: "thundrr creators at an agency event"
+    alt: "THUNDRR creators at an agency event"
     w: 1400
     h: 1050
     pos: "center 30%"
@@ -143,7 +143,7 @@ pool:
     h: 800
     pos: "center 45%"
   - file: creator-ringlight.webp
-    alt: "A thundrr creator going LIVE"
+    alt: "A THUNDRR creator going LIVE"
     w: 800
     h: 800
     pos: "40% 30%"

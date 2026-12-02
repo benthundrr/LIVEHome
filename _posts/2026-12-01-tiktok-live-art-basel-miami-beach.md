@@ -1,7 +1,7 @@
 ---
 title: "TikTok LIVE at Art Basel Miami Beach (Dec 3, 2026): time, how to watch and what creators can learn"
 accent: "what creators can learn"
-seo_title: "TikTok LIVE Art Basel Miami Beach: How to Watch | thundrr"
+seo_title: "TikTok LIVE Art Basel Miami Beach: How to Watch | THUNDRR"
 description: "TikTok LIVE goes inside Art Basel Miami Beach's Zero 10 on Thursday, Dec 3, 2026 at 7:30 PM ET. Here's how to watch and what LIVE creators can learn from TikTok's Comes Alive series."
 summary: "When and where to watch TikTok LIVE's Art Basel Miami Beach stream, how the Comes Alive discovery series works, and what it means for LIVE creators."
 date: 2026-12-01
@@ -66,7 +66,7 @@ In the U.S., the series has toured The Metropolitan Museum of Art, MoMA, LACMA, 
 
 Museums Come Alive sits inside **Comes Alive**, TikTok LIVE's global discovery program for LIVE experiences across education, food, travel and more.
 
-{% include cta.html title="Want help planning standout LIVEs?" text="thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help planning standout LIVEs?" text="THUNDRR is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Who it affects
 
@@ -89,12 +89,12 @@ Museums Come Alive sits inside **Comes Alive**, TikTok LIVE's global discovery p
 
 For more December LIVE news, see [Mariah Carey's Christmastime LIVE on TikTok](/blog/mariah-carey-christmastime-live-tiktok/) and the [No Kid Hungry gifts on TikTok LIVE](/blog/tiktok-live-no-kid-hungry-gifts/).
 
-## Where thundrr fits in
+## Where THUNDRR fits in
 
-thundrr is a TikTok LIVE agency and creator network. It has worked with creators since 2022 and has 1,500+ creators in the network.
+THUNDRR is a TikTok LIVE agency and creator network. It has worked with creators since 2022 and has 1,500+ creators in the network.
 
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager to help plan LIVE formats and schedules.
 
 To learn more, read [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/).
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

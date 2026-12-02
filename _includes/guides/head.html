@@ -1,4 +1,4 @@
-{%- if page.seo_title -%}{%- assign g_title = page.seo_title -%}{%- else -%}{%- assign g_title = page.title | append: ' | thundrr' -%}{%- endif -%}
+{%- if page.seo_title -%}{%- assign g_title = page.seo_title -%}{%- else -%}{%- assign g_title = page.title | append: ' | THUNDRR' -%}{%- endif -%}
 {%- assign g_desc = page.description | default: page.summary | strip_html | strip_newlines -%}
 {%- assign g_canon = page.url | absolute_url -%}
 {%- assign g_img = page.image | default: site.guides.default_image -%}
@@ -23,7 +23,7 @@
 <link rel="icon" href="{{ '/assets/brand/favicon-breakout-grad.ico' | relative_url }}" sizes="any">
 <link rel="apple-touch-icon" href="{{ '/assets/brand/apple-touch-icon-breakout.png' | relative_url }}">
 <link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
-<meta property="og:site_name" content="thundrr">
+<meta property="og:site_name" content="THUNDRR">
 <meta property="og:title" content="{{ g_title | escape }}">
 <meta property="og:description" content="{{ g_desc | escape }}">
 <meta property="og:type" content="{% if page.layout == 'guide' %}article{% else %}website{% endif %}">

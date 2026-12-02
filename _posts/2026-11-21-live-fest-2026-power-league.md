@@ -1,7 +1,7 @@
 ---
 title: "LIVE Fest 2026 Power League: Legend, Crown and Rising"
 accent: "Crown and Rising"
-seo_title: "LIVE Fest Power League 2026: Tracks and Rounds | thundrr"
+seo_title: "LIVE Fest Power League 2026: Tracks and Rounds | THUNDRR"
 description: "How TikTok LIVE Fest 2026 Power League works: track placement, three rounds, the Legend, Crown and Rising tracks, scoring and the path to global finals."
 summary: "How Power League places creators, how its three rounds run, and what TikTok hasn't confirmed yet."
 date: 2026-11-21
@@ -65,7 +65,7 @@ Points can follow you between rounds. TikTok's Event Rules say creators carry 5%
 
 Rising has a track history. TikTok's [Las Vegas recap](https://newsroom.tiktok.com/tiktok-live-celebrates-creators-at-global-live-fest-event-in-las-vegas?lang=en) lists Power League and Power League Rising Track among the seven LIVE Fest 2025 categories, with the top creator in each taking home that track's title.
 
-{% include cta.html title="Want help reading your Power League track?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help reading your Power League track?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## How Power League points add up
 
@@ -116,16 +116,16 @@ Some Power League details people search for aren't public. TikTok shows them in 
 
 You also need to meet TikTok's [LIVE requirements](/blog/tiktok-live-requirements/) to go LIVE at all. For year-round growth, read [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/), and check [TikTok LIVE giveaway rules](/blog/tiktok-live-giveaway-rules/) before you run one during a round.
 
-## Where thundrr fits
+## Where THUNDRR fits
 
-thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your track and plan your LIVEs. Creators can follow their TikTok LIVE Fest progress in the app and take part in battles and tournaments hosted by thundrr.
+Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your track and plan your LIVEs. Creators can follow their TikTok LIVE Fest progress in the app and take part in battles and tournaments hosted by THUNDRR.
 
-thundrr's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', LIVE FEST 2024: 2nd Place, US Diamond Track, and Community FEST 2024: 3rd Place, US Diamond Track. A past result doesn't predict a 2026 rank. TikTok runs the LIVE Fest leaderboards, and no agency can promise a LIVE Fest rank.
+THUNDRR's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', LIVE FEST 2024: 2nd Place, US Diamond Track, and Community FEST 2024: 3rd Place, US Diamond Track. A past result doesn't predict a 2026 rank. TikTok runs the LIVE Fest leaderboards, and no agency can promise a LIVE Fest rank.
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

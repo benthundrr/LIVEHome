@@ -1,7 +1,7 @@
 ---
 title: "How fans vote and support a creator in LIVE Fest 2026"
 accent: "in LIVE Fest 2026"
-seo_title: "How to Vote in TikTok LIVE Fest 2026: A Fan Guide | thundrr"
+seo_title: "How to Vote in TikTok LIVE Fest 2026: A Fan Guide | THUNDRR"
 description: "How to vote in TikTok LIVE Fest 2026: how fans collect Votes from missions, send them by hand, and when FEST Gifts and Vault Gifts count for more."
 summary: "A guide creators can share: how to collect Votes, send them, and support a creator with Gifts."
 date: 2026-11-24
@@ -74,7 +74,7 @@ Votes can't be moved between accounts, so collect them on the account you'll use
 > A Gift and a Vote are both support. Only the Vote you actually send becomes a point.
 {: .pull}
 
-{% include cta.html title="Creating for LIVE Fest?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Creating for LIVE Fest?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## How Gifts, FEST Gifts and Vault Gifts count
 
@@ -139,20 +139,20 @@ If they ask where the leagues and the gala show up, send them [how to watch TikT
 
 More ways to plan your own LIVEs are in [how to get more points in TikTok LIVE Fest 2026](/blog/how-to-get-more-points-live-fest/). [What TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/) covers sign-up, the [Crossover League](/blog/live-fest-2026-crossover-league/) guide covers short-video creators, and [LIVE Fest 2026 prizes and rewards](/blog/live-fest-2026-prizes-rewards/) covers what top creators can win. Past results are in [who won TikTok LIVE Fest, 2023 to 2025](/blog/live-fest-winners-2023-2024-2025/).
 
-thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
-thundrr is a [TikTok LIVE agency and creator network](/) that has worked with 1,500+ creators since 2022.
+THUNDRR is a [TikTok LIVE agency and creator network](/) that has worked with 1,500+ creators since 2022.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page and plan when to ask your viewers for Votes.
+Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page and plan when to ask your viewers for Votes.
 
-Creators can follow their TikTok LIVE Fest progress in the [thundrr LIVE app](/app/) and take part in battles and tournaments hosted by thundrr. Supporters can join a creator's supporter space in the app with the creator's link, with their place among top supporters, supporter chat and a calendar of upcoming LIVEs and events.
+Creators can follow their TikTok LIVE Fest progress in the [THUNDRR LIVE app](/app/) and take part in battles and tournaments hosted by THUNDRR. Supporters can join a creator's supporter space in the app with the creator's link, with their place among top supporters, supporter chat and a calendar of upcoming LIVEs and events.
 
-thundrr's results in TikTok events include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024 2nd Place US Diamond Track" and "Community FEST 2024 3rd Place US Diamond Track". A past result doesn't predict a 2026 rank. No agency can promise a LIVE Fest rank or a prize.
+THUNDRR's results in TikTok events include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024 2nd Place US Diamond Track" and "Community FEST 2024 3rd Place US Diamond Track". A past result doesn't predict a 2026 rank. No agency can promise a LIVE Fest rank or a prize.
 
 {% include graphic.html name="manager" caption="A creator manager can help you plan when to remind viewers to send their Votes." %}
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

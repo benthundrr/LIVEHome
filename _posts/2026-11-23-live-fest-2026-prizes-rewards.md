@@ -1,7 +1,7 @@
 ---
 title: "LIVE Fest 2026 prizes and rewards: what TikTok has said"
 accent: "what TikTok has said"
-seo_title: "LIVE Fest 2026 Prizes, Rewards and the Tokyo Gala | thundrr"
+seo_title: "LIVE Fest 2026 Prizes, Rewards and the Tokyo Gala | THUNDRR"
 description: "What LIVE Fest 2026 winners can get: the Creator of 2026 title, in-app rewards, swag, trophies and a possible Tokyo gala invite, plus what's unconfirmed."
 summary: "The honors, in-app rewards and gala invite TikTok describes for LIVE Fest 2026, and what is unconfirmed."
 date: 2026-11-23
@@ -73,7 +73,7 @@ Swag boxes and trophies are claimed through in-app instructions, which can ask f
 
 If you don't follow the claim instructions on time, you lose that reward. If TikTok can't confirm a winner, the reward can go to the next person under the same criteria.
 
-{% include cta.html title="Want help reading your LIVE Fest rewards?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help reading your LIVE Fest rewards?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## The Tokyo gala invitation and travel
 
@@ -120,20 +120,20 @@ The league guides explain who competes where: [Power League](/blog/live-fest-202
 
 Your account has to stay eligible to claim anything. Check [TikTok LIVE requirements](/blog/tiktok-live-requirements/) and [TikTok LIVE bans and restrictions](/blog/tiktok-live-ban-restriction/) before the finals.
 
-## Where thundrr fits
+## Where THUNDRR fits
 
-thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page, track claim deadlines and plan your LIVEs for the finals.
+Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page, track claim deadlines and plan your LIVEs for the finals.
 
-Creators can follow their TikTok LIVE Fest progress in the [thundrr LIVE app](/app/) and take part in battles and tournaments hosted by thundrr.
+Creators can follow their TikTok LIVE Fest progress in the [THUNDRR LIVE app](/app/) and take part in battles and tournaments hosted by THUNDRR.
 
-thundrr's results in TikTok events include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024 2nd Place US Diamond Track" and "Community FEST 2024 3rd Place US Diamond Track". A past result doesn't predict a 2026 prize. TikTok runs the leaderboards, and no agency can promise a LIVE Fest rank, a reward or a gala invitation.
+THUNDRR's results in TikTok events include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024 2nd Place US Diamond Track" and "Community FEST 2024 3rd Place US Diamond Track". A past result doesn't predict a 2026 prize. TikTok runs the leaderboards, and no agency can promise a LIVE Fest rank, a reward or a gala invitation.
 
 {% include graphic.html name="manager" caption="A creator manager can help you check your rewards and claim deadlines on your campaign page." %}
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}
