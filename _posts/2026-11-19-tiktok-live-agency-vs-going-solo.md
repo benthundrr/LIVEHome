@@ -1,7 +1,7 @@
 ---
 title: "TikTok LIVE agency vs going solo: an honest comparison"
 accent: "an honest comparison"
-seo_title: "TikTok LIVE Agency vs Going Solo: Pros and Cons | thundrr"
+seo_title: "TikTok LIVE Agency vs Going Solo: Pros and Cons | THUNDRR"
 description: "The pros and cons of a TikTok LIVE agency vs going solo: what TikTok gives every creator, what a creator network adds, the trade-offs and a checklist."
 summary: "What you get on your own, what a creator network adds, the trade-offs, and a checklist to decide."
 date: 2026-11-19
@@ -13,7 +13,7 @@ takeaways:
   - "TikTok describes agencies, which it calls Creator Networks, as third parties independent from TikTok that support creators with LIVE operations, resources and guidance."
   - "What a network adds is people and structure: someone to plan with, ask questions and help you understand TikTok's policies."
   - "The trade-offs to check are fees, any cut of your Diamonds and contract terms, and they vary from network to network."
-  - "thundrr is free to join, with no fee, no cut of your Diamonds and no contract."
+  - "THUNDRR is free to join, with no fee, no cut of your Diamonds and no contract."
 faq:
   - q: "Is it better to join a TikTok LIVE agency or go solo?"
     a: "It depends on what you need. Going solo gives you TikTok's own LIVE tools and full control. A good agency adds a person to plan with and help you understand TikTok's rules, so the real question is whether that support is worth the terms the agency asks for."
@@ -23,8 +23,8 @@ faq:
     a: "Yes. TikTok's Help Center lists its LIVE and LIVE Gifts requirements, such as age, followers, location and an account in good standing. No agency membership appears in either list."
   - q: "Does an agency get me LIVE access?"
     a: "No. TikTok sets the requirements for LIVE and LIVE Gifts, and no agency can bypass them. An agency can help once you're able to go LIVE."
-  - q: "What does thundrr cost?"
-    a: "Nothing. thundrr is free to join, with no fee and no contract, and thundrr takes no cut of your Diamonds."
+  - q: "What does THUNDRR cost?"
+    a: "Nothing. THUNDRR is free to join, with no fee and no contract, and THUNDRR takes no cut of your Diamonds."
 ---
 
 ## What you get going solo
@@ -64,7 +64,7 @@ TikTok also says many networks encourage community, where creators exchange expe
 > The real difference is having someone in your corner who knows LIVE.
 {: .pull}
 
-{% include cta.html title="Want support without the strings?" text="thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want support without the strings?" text="THUNDRR is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Costs and trade-offs
 
@@ -93,15 +93,15 @@ TikTok notes that Creator Networks are independent businesses and that it doesn'
 
 Read [Are TikTok LIVE agencies legit?](/blog/are-tiktok-live-agencies-legit/) for the warning signs. And if you join a network and change your mind later, see [how to leave a TikTok LIVE agency](/blog/how-to-leave-a-tiktok-live-agency/).
 
-## Going solo vs thundrr side by side
+## Going solo vs THUNDRR side by side
 
-Here's how going solo compares with joining thundrr, using only what TikTok and thundrr publish.
+Here's how going solo compares with joining THUNDRR, using only what TikTok and THUNDRR publish.
 
-| What you get | Going solo | With thundrr |
+| What you get | Going solo | With THUNDRR |
 |---|---|---|
 | TikTok's LIVE tools, if you're eligible | Yes | Yes |
 | A dedicated creator manager | No | Yes |
-| Battles and tournaments hosted by thundrr | No | Yes |
+| Battles and tournaments hosted by THUNDRR | No | Yes |
 | A dashboard with your Diamonds, LIVE hours and active days | No | Yes |
 | Fee to join | None | None |
 | Cut of your Diamonds | None | None |
@@ -117,28 +117,28 @@ Answer these honestly. If most of your answers lean toward wanting support, an a
 3. **Weigh your time** Ask yourself whether you'd rather learn everything alone or have someone to ask.
 4. **Read the terms** Look for fees, any cut of your Diamonds and any contract before you accept.
 5. **Vet the agency** Know exactly who is inviting you and how to reach them.
-6. **Decide and apply** If an agency fits, follow our [guide to joining a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/), or [apply to thundrr](https://www.thundrr.co/join/).
+6. **Decide and apply** If an agency fits, follow our [guide to joining a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/), or [apply to THUNDRR](https://www.thundrr.co/join/).
 {: .steps}
 
 > **Tip** TikTok's [agency invite page](https://www.tiktok.com/tcn/agency_invite) says you get your invitation code in Agency Center and read and accept the invitation yourself. Take your time with that step.
 {: .callout .tip}
 
-## Where thundrr fits in
+## Where THUNDRR fits in
 
-thundrr is a [TikTok LIVE agency](https://www.thundrr.co/) founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a [TikTok LIVE agency](https://www.thundrr.co/) founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds.
+Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds.
 
-Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app. Your manager can help you understand TikTok's LIVE rules and plan your next LIVE.
+Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app. Your manager can help you understand TikTok's LIVE rules and plan your next LIVE.
 
 The day-to-day work, and the limits, are in [what a TikTok LIVE creator manager does](/blog/tiktok-live-creator-manager/).
 
-{% include graphic.html name="manager" caption="Your creator manager is one message away in the thundrr app." %}
+{% include graphic.html name="manager" caption="Your creator manager is one message away in the THUNDRR app." %}
 
-The thundrr LIVE app also shows your Diamonds, LIVE hours and active days on your dashboard, and you can compete in battles and tournaments hosted by thundrr.
+The THUNDRR LIVE app also shows your Diamonds, LIVE hours and active days on your dashboard, and you can compete in battles and tournaments hosted by THUNDRR.
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

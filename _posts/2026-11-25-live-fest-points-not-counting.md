@@ -1,7 +1,7 @@
 ---
 title: "LIVE Fest points not counting? What TikTok's rules say"
 accent: "TikTok's rules say"
-seo_title: "LIVE Fest Points Not Counting? Why and What to Do | thundrr"
+seo_title: "LIVE Fest Points Not Counting? Why and What to Do | THUNDRR"
 description: "LIVE Fest 2026 points missing or lower than expected? The reasons in TikTok's Event Rules, from unsent Votes to Double Blast timing, and what to check."
 summary: "The reasons TikTok's own rules give for points that don't show up, and what to check on your campaign page."
 date: 2026-11-25
@@ -60,7 +60,7 @@ Most of these come down to timing and habits, so they're fixable for the next LI
 > **Tip** Write down your Bonus Hour start and end from the campaign page before you plan Double Blast. Confirm the local time in the app, since the 21:00 to 22:00 label in TikTok's Power League video isn't a universal clock.
 {: .callout .tip}
 
-{% include cta.html title="Want a second pair of eyes on your LIVE Fest plan?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want a second pair of eyes on your LIVE Fest plan?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Votes, Gifts and the bonus windows
 
@@ -111,18 +111,18 @@ Work through these in order before your next LIVE.
 
 If something still looks wrong after the module closes, contact TikTok through the app. For how scoring works from the ground up, read [how LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/), then [how to get more points in TikTok LIVE Fest 2026](/blog/how-to-get-more-points-live-fest/). Round dates are in [the LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/), and the big picture is in [the TikTok LIVE Fest 2026 guide](/blog/tiktok-live-fest-2026/).
 
-## Where thundrr fits
+## Where THUNDRR fits
 
-thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page and plan your bonus windows. Creators can follow their TikTok LIVE Fest progress in the [thundrr LIVE app](/app/) and take part in battles and tournaments hosted by thundrr.
+Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page and plan your bonus windows. Creators can follow their TikTok LIVE Fest progress in the [THUNDRR LIVE app](/app/) and take part in battles and tournaments hosted by THUNDRR.
 
 No agency can fix a TikTok leaderboard or promise a LIVE Fest rank. TikTok runs the boards and confirms the totals.
 
 {% include graphic.html name="manager" caption="A creator manager can help you plan your LIVE Fest bonus windows." %}
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

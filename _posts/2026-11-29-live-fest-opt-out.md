@@ -1,7 +1,7 @@
 ---
 title: "How to opt out of LIVE Fest 2026, and how to rejoin"
 accent: "and how to rejoin"
-seo_title: "How to Opt Out of TikTok LIVE Fest 2026 | thundrr"
+seo_title: "How to Opt Out of TikTok LIVE Fest 2026 | THUNDRR"
 description: "How to opt out of TikTok LIVE Fest 2026, what happens to your points, rank and rewards when you do, and how rejoining works, per TikTok's own rules."
 summary: "Where the Opt Out link is, what leaves the boards when you use it, and what changes when you come back."
 date: 2026-11-29
@@ -76,7 +76,7 @@ The rewards side comes from the US Campaign Terms. They say that once you opt ou
 
 TikTok also hasn't said what happens if you're opted out when a round closes. TikTok's Event Rules say leaderboard points may contain errors, and TikTok settles the final totals after each module ends.
 
-{% include cta.html title="Not sure whether to stay in LIVE Fest?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Not sure whether to stay in LIVE Fest?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## How to rejoin LIVE Fest
 
@@ -107,18 +107,18 @@ Opting out is the right tool for some reasons and the wrong one for others.
 
 Who can take part, and what can get you removed, is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/). Every published date is in the [LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/), and the full campaign is in the [TikTok LIVE Fest 2026 guide](/blog/tiktok-live-fest-2026/).
 
-## Where thundrr fits
+## Where THUNDRR fits
 
-thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page before you decide to stay in or step out. Creators can follow their TikTok LIVE Fest progress in the thundrr app and take part in battles and tournaments hosted by thundrr.
+Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page before you decide to stay in or step out. Creators can follow their TikTok LIVE Fest progress in the THUNDRR app and take part in battles and tournaments hosted by THUNDRR.
 
 {% include graphic.html name="manager" caption="A creator manager can help you read your LIVE Fest campaign page." %}
 
-thundrr's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', 'LIVE FEST 2024 2nd Place US Diamond Track' and 'Community FEST 2024 3rd Place US Diamond Track'. A past result doesn't predict a 2026 rank, and no agency can promise one. TikTok runs the LIVE Fest leaderboards and settles the totals.
+THUNDRR's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', 'LIVE FEST 2024 2nd Place US Diamond Track' and 'Community FEST 2024 3rd Place US Diamond Track'. A past result doesn't predict a 2026 rank, and no agency can promise one. TikTok runs the LIVE Fest leaderboards and settles the totals.
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

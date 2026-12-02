@@ -1,7 +1,7 @@
 ---
 title: "TikTok LIVE stream key: how to get it and fix common errors"
 accent: "fix common errors"
-seo_title: "TikTok Stream Key: How to Get It and Fix Errors | thundrr"
+seo_title: "TikTok Stream Key: How to Get It and Fix Errors | THUNDRR"
 description: "How to get a TikTok LIVE stream key and RTMP URL in 2026, LIVE Studio vs OBS, and fixes for a key that won't show or connect, from TikTok's own pages."
 summary: "Who gets a stream key, where TikTok shows it, LIVE Studio vs OBS, and what to do when the key won't work."
 date: 2026-11-25
@@ -79,7 +79,7 @@ TikTok's OBS steps are short. Open OBS and pick or create your scene, add your s
 
 Copy the server URL TikTok shows you each time. TikTok doesn't publish a fixed RTMP address, so don't reuse one from a tutorial.
 
-{% include cta.html title="Want help setting up your LIVEs?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee and no contract, and thundrr takes no cut of your Diamonds." %}
+{% include cta.html title="Want help setting up your LIVEs?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee and no contract, and THUNDRR takes no cut of your Diamonds." %}
 
 ## TikTok LIVE Studio vs OBS
 
@@ -135,20 +135,20 @@ TikTok's pages don't cover a black screen in OBS, so we don't give fixes for it 
 
 [TikTok LIVE Fest 2026](/blog/tiktok-live-fest-2026/) is running now. TikTok's [announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, with in-app competitions running through the end of December. Set up your key early for a big LIVE, since an expired key or a closed browser tab can end your LIVE early.
 
-## How thundrr helps creators go LIVE from desktop
+## How THUNDRR helps creators go LIVE from desktop
 
-thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you plan your LIVEs and get ready for TikTok events such as LIVE Fest.
+Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you plan your LIVEs and get ready for TikTok events such as LIVE Fest.
 
-Creators can follow their TikTok LIVE Fest progress in the [thundrr LIVE app](/app/), get LIVE coaching from thundrr AI, and take part in battles and tournaments hosted by thundrr. Once you're streaming, see [how to get more gifts on TikTok LIVE](/blog/how-to-get-more-gifts-on-tiktok-live/), [how to get more gifters](/blog/how-to-get-more-gifters-on-tiktok-live/) and what the [TikTok LIVE Pro badge](/blog/tiktok-live-pro-badge/) means.
+Creators can follow their TikTok LIVE Fest progress in the [THUNDRR LIVE app](/app/), get LIVE coaching from THUNDRR AI, and take part in battles and tournaments hosted by THUNDRR. Once you're streaming, see [how to get more gifts on TikTok LIVE](/blog/how-to-get-more-gifts-on-tiktok-live/), [how to get more gifters](/blog/how-to-get-more-gifters-on-tiktok-live/) and what the [TikTok LIVE Pro badge](/blog/tiktok-live-pro-badge/) means.
 
 Your stream key and LIVE access come from TikTok and your own account, and no agency can hand them to you.
 
 {% include graphic.html name="manager" caption="Your creator manager is one tap away in app messages when you're setting up a LIVE." %}
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

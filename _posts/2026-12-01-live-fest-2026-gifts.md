@@ -1,7 +1,7 @@
 ---
 title: "LIVE Fest 2026 Gifts: how FEST Gifts and Vault Gifts count"
 accent: "how FEST Gifts and Vault Gifts count"
-seo_title: "TikTok LIVE Fest 2026 Gifts: FEST and Vault Gifts | thundrr"
+seo_title: "TikTok LIVE Fest 2026 Gifts: FEST and Vault Gifts | THUNDRR"
 description: "Which Gifts count for more in TikTok LIVE Fest 2026: FEST Gifts, Vault Gifts and regular Gifts, the rate in each league, the bonus windows and the Fandom cap."
 summary: "What FEST Gifts, Vault Gifts and regular Gifts are worth in each league, and when a Gift counts double."
 date: 2026-12-01
@@ -92,7 +92,7 @@ Crossover League, for short-video creators who also go LIVE, counts the Gifts se
 
 For the global finals, the one Gift line TikTok's rules add is that Vault Gifts sent in combo are 1 Coin = 4 points. What TikTok has said about the finals and the 2027 Tokyo gala is in [LIVE Fest 2026 global finals and the Tokyo gala](/blog/live-fest-2026-global-finals-tokyo/).
 
-{% include cta.html title="Competing in LIVE Fest?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Competing in LIVE Fest?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## When a Gift counts for more
 
@@ -142,16 +142,16 @@ TikTok has given the rates, but a few Gift details are only in the app or not pu
 
 If a Gift you sent doesn't seem to show up on a board, [why LIVE Fest points aren't counting](/blog/live-fest-points-not-counting/) covers the common causes, and [how to check your LIVE Fest rank](/blog/how-to-check-live-fest-rank/) shows where to look.
 
-## Where thundrr fits
+## Where THUNDRR fits
 
-thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining thundrr is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read the Gift rates on your campaign page and plan your LIVEs around each bonus window. Creators can follow their TikTok LIVE Fest progress in the thundrr app and see their top gifters, so they can thank the people supporting them.
+Joining THUNDRR is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read the Gift rates on your campaign page and plan your LIVEs around each bonus window. Creators can follow their TikTok LIVE Fest progress in the THUNDRR app and see their top gifters, so they can thank the people supporting them.
 
-thundrr's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', 'LIVE FEST 2024 2nd Place US Diamond Track' and 'Community FEST 2024 3rd Place US Diamond Track'. A past result doesn't predict a 2026 rank, and no agency can promise one. TikTok runs the LIVE Fest leaderboards and settles the totals.
+THUNDRR's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', 'LIVE FEST 2024 2nd Place US Diamond Track' and 'Community FEST 2024 3rd Place US Diamond Track'. A past result doesn't predict a 2026 rank, and no agency can promise one. TikTok runs the LIVE Fest leaderboards and settles the totals.
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

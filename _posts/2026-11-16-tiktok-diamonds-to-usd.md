@@ -1,7 +1,7 @@
 ---
 title: "TikTok Diamonds to USD: how LIVE Gifts turn into money"
 accent: "turn into money"
-seo_title: "TikTok Diamonds to USD: How LIVE Gifts Pay | thundrr"
+seo_title: "TikTok Diamonds to USD: How LIVE Gifts Pay | THUNDRR"
 description: "How TikTok LIVE Gifts become Diamonds and then US dollars, what TikTok's own policy says about the rate, and where to check your balance."
 summary: "How Coins, Gifts and Diamonds connect, what TikTok publishes about the rate, and where to see your balance."
 date: 2026-11-16
@@ -14,7 +14,7 @@ takeaways:
   - "TikTok sets the Gift-to-Diamond conversion rate and can change it, so there's no fixed rate to quote."
   - "When you withdraw, TikTok calculates the US dollar amount and shows the rate at the point of withdrawal."
   - "You can check your Diamonds any time in the TikTok app under Profile, Menu, Balance, LIVE rewards."
-  - "thundrr is free to join, with no fee, no cut of your Diamonds and no contract."
+  - "THUNDRR is free to join, with no fee, no cut of your Diamonds and no contract."
 faq:
   - q: "How much is 1 TikTok Diamond worth in USD?"
     a: "TikTok doesn't publish a fixed dollar value per Diamond. Its Virtual Items Policy says TikTok calculates the payout from factors including how many Diamonds you've collected, and shows the rate at the point of withdrawal."
@@ -24,8 +24,8 @@ faq:
     a: "In the TikTok app, tap Profile, tap the Menu button, select Balance, then tap LIVE rewards. TikTok's policy says creators can see their Diamonds on a real-time basis in their account."
   - q: "Who can collect Diamonds from LIVE Gifts?"
     a: "TikTok says you need to be at least 18 (19 in South Korea), live where LIVE Gifts are available, be eligible to go LIVE and keep your account in good standing."
-  - q: "Does thundrr take any of my Diamonds?"
-    a: "No. thundrr is free to join, with no fee, no cut of your Diamonds and no contract."
+  - q: "Does THUNDRR take any of my Diamonds?"
+    a: "No. THUNDRR is free to join, with no fee, no cut of your Diamonds and no contract."
 ---
 
 ## Coins vs Gifts vs Diamonds
@@ -69,7 +69,7 @@ TikTok's [guide to LIVE Gifts](https://www.tiktok.com/live/creator-networks/en/b
 
 Government, politician and political party accounts, plus certain public interest accounts, can't collect Diamonds through LIVE Gifts.
 
-{% include cta.html title="Want help growing your LIVE?" text="thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help growing your LIVE?" text="THUNDRR is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Where to see your own balance
 
@@ -101,9 +101,9 @@ TikTok also says it doesn't guarantee withdrawals within a specific time, and th
 > Diamonds turn into dollars at the rate TikTok shows you at withdrawal, so that's the only rate to trust.
 {: .pull}
 
-## How thundrr fits in
+## How THUNDRR fits in
 
-thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
@@ -111,12 +111,12 @@ thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok
 
 Joining is free, with no fee, no cut of your Diamonds and no contract. For the details, read [do TikTok LIVE agencies take your Diamonds?](/blog/do-tiktok-live-agencies-take-your-diamonds/)
 
-Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app. The app's dashboard also shows your Diamonds, LIVE hours and active days.
+Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app. The app's dashboard also shows your Diamonds, LIVE hours and active days.
 
-{% include graphic.html name="manager" caption="Your creator manager is one message away in the thundrr app." %}
+{% include graphic.html name="manager" caption="Your creator manager is one message away in the THUNDRR app." %}
 
 More Diamonds start with more viewers and more Gifts. Read [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/), [how to get more gifts on TikTok LIVE](/blog/how-to-get-more-gifts-on-tiktok-live/) and [how to win TikTok LIVE Battles](/blog/how-to-win-tiktok-live-battles/).
 
 New to agencies? Start with [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/) and [how to join a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/).
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

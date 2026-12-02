@@ -1,7 +1,7 @@
 ---
 title: "LIVE Fest 2026 glossary: every term explained"
 accent: "every term explained"
-seo_title: "LIVE Fest 2026 Glossary: Every Term Explained | thundrr"
+seo_title: "LIVE Fest 2026 Glossary: Every Term Explained | THUNDRR"
 description: "What tracks, rounds, modules, Votes, FEST Gifts, Double Blast, Bonus Hour and Take the Stage mean in TikTok LIVE Fest 2026, in plain words."
 summary: "Plain definitions for the leagues, tracks, points, bonuses and boards you see on the LIVE Fest campaign page."
 date: 2026-12-02
@@ -100,7 +100,7 @@ For the global finals, TikTok's rules add that Vault Gifts sent in combo are 1 C
 
 In Fandom League, TikTok's Fandom video caps one viewer's daily contribution from FEST Gifts or regular Gifts at 300,000 points. Check your campaign page. Because of the cap, support from many viewers can count for more than support from one.
 
-{% include cta.html title="Getting ready for the next league?" text="thundrr is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Getting ready for the next league?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## The bonuses: Bonus Hour, Double Blast, Match bonus and Take the Stage
 
@@ -143,16 +143,16 @@ The Opt Out link on the campaign page takes you out of LIVE Fest. TikTok's Event
 > The campaign page in your TikTok app is the final word on every rate, time and cutoff in this glossary.
 {: .pull}
 
-## Where thundrr fits
+## Where THUNDRR fits
 
-thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app, who can help you read your campaign page and plan your LIVEs around each league. Creators can also take part in battles and tournaments hosted by thundrr.
+Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page and plan your LIVEs around each league. Creators can also take part in battles and tournaments hosted by THUNDRR.
 
-thundrr's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', 'LIVE FEST 2024 2nd Place US Diamond Track' and 'Community FEST 2024 3rd Place US Diamond Track'. A past result doesn't predict a 2026 rank. TikTok runs the LIVE Fest leaderboards, and no agency can promise a LIVE Fest rank. For more on what an agency can and can't do, see [can a TikTok LIVE agency help in LIVE Fest](/blog/tiktok-live-agency-live-fest/).
+THUNDRR's results in TikTok events include 'Ranked top three in LIVE Fest: US 2023', 'LIVE FEST 2024 2nd Place US Diamond Track' and 'Community FEST 2024 3rd Place US Diamond Track'. A past result doesn't predict a 2026 rank. TikTok runs the LIVE Fest leaderboards, and no agency can promise a LIVE Fest rank. For more on what an agency can and can't do, see [can a TikTok LIVE agency help in LIVE Fest](/blog/tiktok-live-agency-live-fest/).
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

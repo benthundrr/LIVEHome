@@ -1,7 +1,7 @@
 ---
 title: "TikTok LIVE AI diagnosis update (Nov 2026): what to know"
 accent: "what to know"
-seo_title: "TikTok LIVE AI Diagnosis (Nov 2026): What to Know | thundrr"
+seo_title: "TikTok LIVE AI Diagnosis (Nov 2026): What to Know | THUNDRR"
 description: "TikTok Shop's US LIVE Dashboard now has AI diagnosis: an AI review of each LIVE with benchmarks, funnel gaps and key moments, ready about 48 hours later."
 summary: "What TikTok's AI diagnosis report shows after each US LIVE, where to find it and how to use it."
 date: 2026-11-23
@@ -64,7 +64,7 @@ TikTok also lists features as coming soon: opening the report from the summary w
 > **Heads up** The report isn't available in the TikTok Shop Seller app. Open it on desktop through Seller Center or LIVE Manager.
 {: .callout .warn}
 
-{% include cta.html title="Want help reading your LIVE stats?" text="thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help reading your LIVE stats?" text="THUNDRR is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## What LIVE creators should do now
 
@@ -79,12 +79,12 @@ TikTok's own example shows how specific the clips can be. In it, products were p
 
 If the report flags a missing giveaway, check [TikTok's LIVE giveaway rules](/blog/tiktok-live-giveaway-rules/) first. For a low tap-through rate or short viewing time, see [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/). If a violation shows up, our guide to [TikTok LIVE bans and restrictions](/blog/tiktok-live-ban-restriction/) explains notices and appeals.
 
-## Where thundrr fits in
+## Where THUNDRR fits in
 
-thundrr is a TikTok LIVE agency and creator network. It has worked with creators since 2022 and has 1,500+ creators in the network.
+THUNDRR is a TikTok LIVE agency and creator network. It has worked with creators since 2022 and has 1,500+ creators in the network.
 
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager to talk through what reports like this one mean for their next LIVE.
 
 To learn more, read [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/).
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

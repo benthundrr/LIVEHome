@@ -1,7 +1,7 @@
 ---
 title: "How to join a TikTok LIVE agency"
 accent: "TikTok LIVE agency"
-seo_title: "How to Join a TikTok LIVE Agency, Step by Step | thundrr"
+seo_title: "How to Join a TikTok LIVE Agency, Step by Step | THUNDRR"
 description: "How to join a TikTok LIVE agency: check your eligibility, find your invitation code in Agency Center, and accept the invitation in the TikTok app."
 summary: "Eligibility, your invitation code, and accepting an agency invitation in the TikTok app."
 date: 2026-11-10
@@ -14,7 +14,7 @@ takeaways:
   - "You join a TikTok LIVE agency inside the TikTok app by accepting its invitation."
   - "Your invitation code is in Agency Center, under Settings and privacy, Creator tools, LIVE Center."
   - "To collect Diamonds from LIVE Gifts, TikTok requires you to be at least 18 and eligible to go LIVE."
-  - "thundrr is free to join, with no fee, no cut of your Diamonds, and no contract."
+  - "THUNDRR is free to join, with no fee, no cut of your Diamonds, and no contract."
 faq:
   - q: "Where do I find my TikTok agency invitation code?"
     a: "Go to Settings and privacy, Creator tools, LIVE Center, Agency Center. TikTok's agency invite page also has a button that opens Agency Center for you."
@@ -22,8 +22,8 @@ faq:
     a: "TikTok's own LIVE requirements apply. TikTok says LIVE access depends on account activity, region and platform policies, so check your status in the app."
   - q: "How old do I have to be?"
     a: "To turn on LIVE Gifts and collect Diamonds, TikTok requires you to be at least 18, or 19 in South Korea."
-  - q: "Does it cost anything to join thundrr?"
-    a: "No. thundrr is free to join, with no fee, no cut of your Diamonds, and no contract."
+  - q: "Does it cost anything to join THUNDRR?"
+    a: "No. THUNDRR is free to join, with no fee, no cut of your Diamonds, and no contract."
   - q: "Can I join if I'm already with another agency?"
     a: "Check your current agreement and what your Agency Center shows first. Tell us about it when you apply."
 ---
@@ -44,26 +44,26 @@ TikTok says [LIVE access](https://www.tiktok.com/live/creator-networks/en/blog/h
 
 Joining a TikTok LIVE agency, which TikTok calls a Creator Network, happens inside the TikTok app. TikTok's [agency invite page](https://www.tiktok.com/tcn/agency_invite) explains the flow: an agent uses your invitation code to send an invitation, and you read and accept it.
 
-1. **Apply at thundrr.co/join** Start your application with thundrr.
+1. **Apply at thundrr.co/join** Start your application with THUNDRR.
 2. **Find your invitation code** In TikTok, go to Settings and privacy, Creator tools, LIVE Center, Agency Center.
 3. **Share your code** The agency uses it to send you an invitation.
-4. **Accept in the app** Read the invitation, check it's from thundrr, and accept it.
+4. **Accept in the app** Read the invitation, check it's from THUNDRR, and accept it.
 {: .steps}
 
-> **Tip** thundrr's TikTok account is @thundrr.co. Make sure the invitation matches before you accept.
+> **Tip** THUNDRR's TikTok account is @thundrr.co. Make sure the invitation matches before you accept.
 {: .callout .tip}
 
-{% include cta.html title="Ready to apply?" text="thundrr is free to join, with no fee, no cut of your Diamonds, and no contract." %}
+{% include cta.html title="Ready to apply?" text="THUNDRR is free to join, with no fee, no cut of your Diamonds, and no contract." %}
 
 ## After you accept
 
 TikTok says that after a creator accepts an invitation, the network "can begin establishing communication and providing relevant onboarding guidance." That guidance covers the resources available, how you'll work together, and what to expect.
 
-At thundrr, every creator gets a dedicated creator manager.
+At THUNDRR, every creator gets a dedicated creator manager.
 
 After you join, [what a TikTok LIVE creator manager does](/blog/tiktok-live-creator-manager/) covers the help you get and what a manager can't promise.
 
-{% include graphic.html name="manager" caption="Every thundrr creator gets a dedicated creator manager." %}
+{% include graphic.html name="manager" caption="Every THUNDRR creator gets a dedicated creator manager." %}
 
 ## Staying safe while you join
 
@@ -78,18 +78,18 @@ Want the full checklist? Read [Are TikTok LIVE agencies legit?](/blog/are-tiktok
 
 Check what your current agreement says and what your Agency Center shows before you apply anywhere else. If you're not sure which network you're in, see [how to find your agency on TikTok](/blog/how-to-find-your-agency-on-tiktok/). Then let us know about it when you apply.
 
-> The right agency explains its terms before you accept, and thundrr's are simple: free to join, no fee, no cut of your Diamonds, no contract.
+> The right agency explains its terms before you accept, and THUNDRR's are simple: free to join, no fee, no cut of your Diamonds, no contract.
 {: .pull}
 
-## Why creators choose thundrr
+## Why creators choose THUNDRR
 
-thundrr is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network based in Los Angeles. Founded by Andrew Andrawes, it works with 1,500+ creators and has been a Creator Network since 2022. Once you join, the [thundrr LIVE app](/app/) puts LIVE stats, coaching, tournaments and rewards in one place.
+THUNDRR is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network based in Los Angeles. Founded by Andrew Andrawes, it works with 1,500+ creators and has been a Creator Network since 2022. Once you join, the [THUNDRR LIVE app](/app/) puts LIVE stats, coaching, tournaments and rewards in one place.
 
 - **1,500+** creators
 - **200M** Diamonds in 30 days, the first US Creator Network to reach it (Feb 23, 2024)
 - **2022** Creator Network since
 {: .stats}
 
-Our results include "LIVE FEST 2024: 2nd place, US Diamond Track" and "Community FEST 2024: 3rd place, US Diamond Track" (see all six on [thundrr's awards and recognition page](/awards/)). Still comparing options? Read [how to choose a TikTok LIVE agency in 2026](/blog/how-to-choose-a-tiktok-live-agency/) or [What is a TikTok LIVE agency?](/blog/what-is-a-tiktok-live-agency/).
+Our results include "LIVE FEST 2024: 2nd place, US Diamond Track" and "Community FEST 2024: 3rd place, US Diamond Track" (see all six on [THUNDRR's awards and recognition page](/awards/)). Still comparing options? Read [how to choose a TikTok LIVE agency in 2026](/blog/how-to-choose-a-tiktok-live-agency/) or [What is a TikTok LIVE agency?](/blog/what-is-a-tiktok-live-agency/).
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

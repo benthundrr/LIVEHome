@@ -1,7 +1,7 @@
 ---
 title: "Are TikTok LIVE agencies legit?"
 accent: "agencies legit?"
-seo_title: "Are TikTok LIVE Agencies Legit? How to Spot a Scam | thundrr"
+seo_title: "Are TikTok LIVE Agencies Legit? How to Spot a Scam | THUNDRR"
 description: "Yes, real TikTok LIVE agencies and creator networks exist, and so do scams. Spot red flags, see how a real invite works in the app, and verify any agency."
 summary: "Red flags, how a real invitation works, and how to check any agency in a few minutes."
 date: 2026-11-10
@@ -22,7 +22,7 @@ faq:
   - q: "Should an agency ever ask for my password?"
     a: "No. TikTok says it will never ask for your password, and a real network doesn't need it to invite or support you."
   - q: "Do I have to pay to join a TikTok LIVE agency?"
-    a: "You shouldn't. thundrr is free to join, with no fee, no cut of your Diamonds, and no contract."
+    a: "You shouldn't. THUNDRR is free to join, with no fee, no cut of your Diamonds, and no contract."
   - q: "Is a TikTok LIVE agency part of TikTok?"
     a: "No. TikTok says Creator Networks are independent third-party businesses, and it doesn't endorse, sponsor or take responsibility for them."
   - q: "Is a TikTok creator network invite a scam?"
@@ -60,13 +60,13 @@ TikTok's [agency invite page](https://www.tiktok.com/tcn/agency_invite) lays out
 
 In its [post on agency invitations](https://www.tiktok.com/live/creator-networks/en/blog/tiktok-live-agency-invitation), TikTok says creators who get one "will have an opportunity to learn more about the Creator Network, understand the collaboration, and decide whether to continue the onboarding process."
 
-{% include cta.html title="Want an agency you can check?" text="thundrr is free to join, with no fee, no cut of your Diamonds, and no contract." %}
+{% include cta.html title="Want an agency you can check?" text="THUNDRR is free to join, with no fee, no cut of your Diamonds, and no contract." %}
 
-## How to verify thundrr or any agency
+## How to verify THUNDRR or any agency
 
-A real network can tell you who runs it, show where it's based, and point to results you can check. Already in a network? [Find your agency on TikTok](/blog/how-to-find-your-agency-on-tiktok/) before you compare. Here's how thundrr, a [TikTok LIVE agency](https://www.thundrr.co/) and creator network, measures up.
+A real network can tell you who runs it, show where it's based, and point to results you can check. Already in a network? [Find your agency on TikTok](/blog/how-to-find-your-agency-on-tiktok/) before you compare. Here's how THUNDRR, a [TikTok LIVE agency](https://www.thundrr.co/) and creator network, measures up.
 
-| Check | What to look for | thundrr |
+| Check | What to look for | THUNDRR |
 |---|---|---|
 | Named founder | A real person you can look up | Andrew Andrawes |
 | Base | A real location | Los Angeles |
@@ -74,7 +74,7 @@ A real network can tell you who runs it, show where it's based, and point to res
 | Creator Network since | A clear start date | 2022 |
 | Cost to join | None | Free, no fee, no cut of Diamonds, no contract |
 
-Results TikTok itself issued are harder to fake than screenshots of earnings. thundrr's include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024: 2nd place, US Diamond Track", and "First US Creator Network to reach 200M Diamonds in 30 days (Feb 23, 2024)" — see the full list on [thundrr's awards and recognition page](/awards/).
+Results TikTok itself issued are harder to fake than screenshots of earnings. THUNDRR's include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024: 2nd place, US Diamond Track", and "First US Creator Network to reach 200M Diamonds in 30 days (Feb 23, 2024)" — see the full list on [THUNDRR's awards and recognition page](/awards/).
 
 > The fastest test is simple: a real agency invites you inside TikTok and never asks for money or your password.
 {: .pull}
@@ -91,11 +91,11 @@ Ask how long any agreement lasts, whether there are minimum LIVE hours, and how 
 
 ### Who will support me?
 
-Ask who your contact will be and how you'll reach them. At thundrr, every creator gets a dedicated creator manager, one tap away in the [thundrr LIVE app](/app/).
+Ask who your contact will be and how you'll reach them. At THUNDRR, every creator gets a dedicated creator manager, one tap away in the [THUNDRR LIVE app](/app/).
 
 > **Tip** If an agency won't answer these questions before you accept, keep looking.
 {: .callout .tip}
 
 New to agencies? Start with [What is a TikTok LIVE agency?](/blog/what-is-a-tiktok-live-agency/), use our [2026 checklist for choosing a TikTok LIVE agency](/blog/how-to-choose-a-tiktok-live-agency/), or go straight to [how to join a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/). On fees and whether an agency takes your Diamonds, read [Do TikTok LIVE agencies take your Diamonds?](/blog/do-tiktok-live-agencies-take-your-diamonds/).
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

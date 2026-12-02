@@ -1,7 +1,7 @@
 ---
 title: "How to find your agency on TikTok and check if you're in one"
 accent: "check if you're in one"
-seo_title: "How to Find Your Agency on TikTok (2026) | thundrr"
+seo_title: "How to Find Your Agency on TikTok (2026) | THUNDRR"
 description: "How to find which TikTok LIVE agency you're in: where Agency Center is, what else to check, and what to do if you don't recognize your network."
 summary: "Where to look in the TikTok app, what else shows your agency, and what to do if something looks wrong."
 date: 2026-11-30
@@ -25,8 +25,8 @@ faq:
     a: "We couldn't find a public TikTok page or directory that lists which network a creator belongs to. TikTok says a network's account linked for creator scouting displays the Creator Network certification, which helps you check who you're talking to."
   - q: "What if I don't recognize the agency on my account?"
     a: "Don't accept new invitations or share your password while you sort it out. Use Report a problem under Settings and privacy to reach TikTok's helpdesk, and read our guide to leaving a TikTok LIVE agency before you request to leave."
-  - q: "Does thundrr charge to join?"
-    a: "No. thundrr is free to join, with no fee and no contract, and thundrr takes no cut of your Diamonds."
+  - q: "Does THUNDRR charge to join?"
+    a: "No. THUNDRR is free to join, with no fee and no contract, and THUNDRR takes no cut of your Diamonds."
 ---
 
 ## The short answer
@@ -70,7 +70,7 @@ Joining always runs through an invitation, so there's a trail. TikTok's guide to
 
 Messages alone don't prove you joined. Networks also message creators before they send an invitation, so a chat from a network only matters if you went on to accept its invitation.
 
-{% include cta.html title="Looking for a network to join?" text="thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Looking for a network to join?" text="THUNDRR is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## If you don't recognize the agency
 
@@ -105,20 +105,20 @@ So the checks happen on your account and in your messages. To see what a network
 
 No agency can grant LIVE access. TikTok sets the age, follower and location rules, which are in our [TikTok LIVE requirements](/blog/tiktok-live-requirements/) guide.
 
-## Where thundrr fits in
+## Where THUNDRR fits in
 
-thundrr is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
+THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok creator network since 2022 and works with 1,500+ creators.
 
 - **1,500+** creators in the network
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. thundrr takes no cut of your Diamonds.
+Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds.
 
-Every creator gets a dedicated creator manager, one tap away in app messages in the thundrr app. So if you join, you'll know who your network is and who to ask.
+Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app. So if you join, you'll know who your network is and who to ask.
 
-{% include graphic.html name="manager" caption="Your creator manager is one message away in the thundrr app." %}
+{% include graphic.html name="manager" caption="Your creator manager is one message away in the THUNDRR app." %}
 
-The thundrr LIVE app also shows your Diamonds, LIVE hours and active days on your dashboard, and you can compete in battles and tournaments hosted by thundrr. New to all this? Start with [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/), then read [how to join a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/).
+The THUNDRR LIVE app also shows your Diamonds, LIVE hours and active days on your dashboard, and you can compete in battles and tournaments hosted by THUNDRR. New to all this? Start with [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/), then read [how to join a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/).
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

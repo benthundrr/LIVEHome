@@ -1,7 +1,7 @@
 ---
 title: "TikTok Shop LIVE Group Deal update (Nov 2026): what creators need to know"
 accent: "what creators need to know"
-seo_title: "TikTok LIVE Group Deal Update (Nov 2026): Tiered Pricing | thundrr"
+seo_title: "TikTok LIVE Group Deal Update (Nov 2026): Tiered Pricing | THUNDRR"
 description: "TikTok Shop's US Group Deal for LIVE now has tiered group pricing, LIVE-only products, virtual bundles and several deals at once. Here's what creators should know."
 summary: "What changed in TikTok Shop's LIVE Group Deal, who can use it and how to run one well in your next shopping LIVE."
 date: 2026-11-24
@@ -67,7 +67,7 @@ The updated guide is dated November 20, 2026, and describes the new options as a
 > **Heads up** Stock isn't reserved when you create a deal. It's checked and locked when you press Start, and a deal can be blocked if stock runs short.
 {: .callout .warn}
 
-{% include cta.html title="Want help planning your shopping LIVEs?" text="thundrr is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help planning your shopping LIVEs?" text="THUNDRR is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## What LIVE creators should do now
 
@@ -82,12 +82,12 @@ For a Fixed group, TikTok suggests starting with a 10% discount, a group size of
 
 Group Deal works best with a full room, so read [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/). After the LIVE, the [TikTok LIVE AI diagnosis report](/blog/tiktok-live-ai-diagnosis/) can show how the deal moved your numbers. Running a giveaway in the same LIVE? Check [TikTok's LIVE giveaway rules](/blog/tiktok-live-giveaway-rules/) first.
 
-## Where thundrr fits in
+## Where THUNDRR fits in
 
-thundrr is a TikTok LIVE agency and creator network. It has worked with creators since 2022 and has 1,500+ creators in the network.
+THUNDRR is a TikTok LIVE agency and creator network. It has worked with creators since 2022 and has 1,500+ creators in the network.
 
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager to help plan LIVEs around new tools like this one.
 
 To learn more, read [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/).
 
-[Apply to join thundrr](https://www.thundrr.co/join/){: .button}
+[Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}
