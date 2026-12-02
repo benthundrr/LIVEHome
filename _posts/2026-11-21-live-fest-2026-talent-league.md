@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Talent League Audition Requirements | THUNDRR"
 description: "LIVE Fest 2026 Talent League audition requirements for the Music, Dancing and Gaming tracks, plus Take the Stage, scoring and the dates TikTok has shown."
 summary: "Audition lines for Music, Dancing and Gaming, how Talent League scores, and what TikTok hasn't confirmed."
 date: 2026-11-21
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-02
 icon: growth
 image: "/assets/img/og/live-fest-2026-talent-league.jpg"
 cover_title: "Talent League auditions"
@@ -68,7 +68,7 @@ Each track also has a content standard in the Event Rules. Missing it can revoke
 - **Gaming** At least 50% of the LIVE has to feature gaming-related content.
 {: .cards}
 
-Who can take part in LIVE Fest at all, and what can remove you, is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/). You also need to meet TikTok's [LIVE requirements](/blog/tiktok-live-requirements/) to go LIVE.
+Who can take part in LIVE Fest at all, and what can remove you, is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/). You also need to meet TikTok's [LIVE requirements](/blog/tiktok-live-requirements/) to go LIVE. A step-by-step prep list is in the [LIVE Fest Talent League checklist](/blog/live-fest-talent-league-checklist/).
 
 {% include cta.html title="Want help getting ready for Talent League?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 

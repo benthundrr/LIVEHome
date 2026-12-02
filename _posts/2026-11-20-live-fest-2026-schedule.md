@@ -112,7 +112,7 @@ The dates above only help if you plan your LIVEs around them. These steps use wh
 
 1. **Now, in Power League** Check your track and round dates on your campaign page, and find your Bonus Hour time before you tell viewers a clock time.
 2. **Before December 6** TikTok's Event Rules say creators carry 5% of their points from one round to the next, up to a cap that varies by track. Confirm the cap on your campaign page.
-3. **Before December 9** Read your Fandom League track. TikTok's Event Rules assign it from your number of active fans as of a date on the campaign page.
+3. **Before December 9** Read your Fandom League track. TikTok's Event Rules assign it from your number of active fans as of a date on the campaign page. For Talent League, use the [Talent League prep checklist](/blog/live-fest-talent-league-checklist/).
 4. **Before the global finals** Remind viewers that Votes have to be sent manually. TikTok's rules say unused Votes expire at the end of the global finals.
 {: .steps}
 
