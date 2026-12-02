@@ -44,8 +44,8 @@
     <div class="foot-bot">
       <div class="foot-copy">© {{ site.time | date: '%Y' }} THUNDRR. All rights reserved.</div>
       <div class="foot-legal">
-        <a href="https://www.thundrr.co/contact" target="_blank" rel="noopener">Privacy</a>
-        <a href="https://www.thundrr.co/contact" target="_blank" rel="noopener">Terms</a>
+        <a href="{{ '/privacy/' | relative_url }}"{% if page.url == '/privacy/' %} class="is-here"{% endif %}>Privacy</a>
+        <a href="{{ '/terms/' | relative_url }}"{% if page.url == '/terms/' %} class="is-here"{% endif %}>Terms</a>
       </div>
     </div>
   </div>
