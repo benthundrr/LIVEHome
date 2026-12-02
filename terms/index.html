@@ -1,0 +1,123 @@
+---
+layout: null
+permalink: /terms/
+title: Terms of Service
+accent: Terms
+seo_title: "Terms of Service | THUNDRR"
+description: "Terms for using thundrr.co, the site of THUNDRR, a TikTok creator network for TikTok LIVE creators. Covers eligibility, acceptable use, and Nevada law."
+---
+{%- assign g_title_html = page.title | escape -%}
+{%- if page.accent -%}
+  {%- assign g_acc = page.accent | escape -%}
+  {%- assign g_acc_html = '<span class="accent">' | append: g_acc | append: '</span>' -%}
+  {%- assign g_title_html = g_title_html | replace_first: g_acc, g_acc_html -%}
+{%- endif -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include guides/head.html %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Terms of Service",
+  "url": {{ page.url | absolute_url | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "dateModified": "2026-12-02",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "THUNDRR",
+    "url": "https://www.thundrr.co/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "THUNDRR",
+    "email": "info@thundrr.co",
+    "url": "https://www.thundrr.co/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+    {"@type": "ListItem", "position": 2, "name": "Terms of Service", "item": {{ page.url | absolute_url | jsonify }}}
+  ]
+}
+</script>
+</head>
+<body class="lw-site">
+{% include guides/nav.html %}
+
+<main class="page" id="main">
+  <header class="hero-b">
+    <div class="shell b-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        <span class="here here-keep" aria-current="page">Terms</span>
+      </nav>
+      <div class="live"><span class="live-badge"><i></i>LIVE</span><span class="live-tx">THUNDRR</span></div>
+      <h1 class="post-h1 kin">{{ g_title_html }}</h1>
+      <p class="lede">The terms that apply when you use thundrr.co. THUNDRR is a TikTok creator network that helps TikTok LIVE creators.</p>
+    </div>
+  </header>
+
+  <div class="shell b-wrap">
+    <div class="prose">
+      <p>Effective December 2, 2026. These terms govern your use of this website. They are a plain-language summary of the rules for the site, and they are not legal advice. If the THUNDRR app or the THUNDRR LIVE app presents its own terms, those terms apply to the app. These terms apply to thundrr.co.</p>
+
+      <h2 id="eligibility">Eligibility</h2>
+      <p>You must be at least 18 years old to use this site, to contact us through it, or to apply to join THUNDRR. The THUNDRR app and the THUNDRR LIVE app are for TikTok LIVE creators in this TikTok creator network who meet that age. By using the site, you confirm that you are 18 or older and able to agree to these terms. If you use the site for an organization, you confirm that you can bind that organization.</p>
+
+      <h2 id="use-of-the-site">Use of the site</h2>
+      <p>You may read this site, share links to it, and contact THUNDRR through it for your own lawful purposes. Please do not:</p>
+      <ul>
+        <li>Attempt to break, probe, or disrupt the site, or access it by any means other than the pages we publish</li>
+        <li>Scrape it at a volume that burdens the site or that bypasses normal browsing</li>
+        <li>Send anything unlawful, misleading, or that infringes someone else's rights</li>
+        <li>Submit an application in someone else's name without their permission, or misrepresent who you are</li>
+        <li>Use the site to distribute malware or unsolicited bulk messages</li>
+      </ul>
+      <p>We may remove content, refuse a message, or block access when we believe these terms have been broken. Guides and other pages are for general information about TikTok LIVE and this TikTok creator network.</p>
+
+      <h2 id="no-guarantee-of-results">No guarantee of results</h2>
+      <p>Everything on this site is information. Nothing here is an offer, a quote, or a contract, and nothing here by itself creates a relationship between you and THUNDRR. Any arrangement to join the network is separate from these website terms.</p>
+      <p>We do not guarantee any result from reading this site, applying through it, joining the network, or using the THUNDRR app or the THUNDRR LIVE app. There is no guarantee of an invitation, a larger audience, a ranking, or any other outcome. What happens depends on your content, your consistency, your audience, and TikTok's own rules, and outcomes vary widely. Examples and descriptions on the site describe the network in general. They are not a forecast for any one creator.</p>
+
+      <h2 id="intellectual-property">Intellectual property</h2>
+      <p>The THUNDRR name, logo, text, graphics, and design on this site belong to THUNDRR or its licensors. You may make a temporary copy in your browser while you view the site, and you may quote a short passage with credit and a link. You may not copy the site, reuse the logo, or present our materials as your own without written permission.</p>
+      <p>Names and marks of other companies, including TikTok, belong to their owners. Use of those names on this site is for identification and does not mean those owners sponsor or endorse THUNDRR.</p>
+
+      <h2 id="third-party-links">Third-party links</h2>
+      <p>The site links to third-party sites and services, including TikTok and forms hosted elsewhere. We are not responsible for their content, availability, or handling of your information. Read their terms and privacy policies before you use them. An application started at <a href="{{ '/join/' | relative_url }}">/join/</a> continues on a TikTok page, and TikTok's terms apply there.</p>
+      <p>THUNDRR is not affiliated with TikTok. TikTok does not operate this site, the THUNDRR app, or the THUNDRR LIVE app. A link to TikTok is not a statement that TikTok has reviewed or approved anything we publish.</p>
+
+      <h2 id="limitation-of-liability">Limitation of liability</h2>
+      <p>To the fullest extent the law allows, THUNDRR and its people are not liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data, goodwill, or other intangible losses, arising out of your use of the site or your reliance on information published here. This applies whether the claim is in contract, negligence, or any other theory, and whether or not we were advised of the possibility.</p>
+      <p>Nothing in these terms limits liability that cannot lawfully be limited, including liability for fraud or for death or personal injury caused by negligence where the law does not allow that limit.</p>
+
+      <h2 id="disclaimer-of-warranties">Disclaimer of warranties</h2>
+      <p>The site, the guides, and the other content are provided "as is" and "as available." To the fullest extent the law allows, THUNDRR disclaims all warranties, whether express, implied, or statutory, including warranties of merchantability, fitness for a particular purpose, title, and non-infringement. We do not guarantee that the site will be uninterrupted, error-free, or free of harmful components, or that information on it is complete or current.</p>
+
+      <h2 id="governing-law">Governing law</h2>
+      <p>These terms are governed by the laws of the State of Nevada, without regard to conflict-of-law rules. Courts located in the State of Nevada have exclusive jurisdiction over disputes arising out of these terms or the site, and you consent to that jurisdiction and venue. THUNDRR may still seek injunctive relief in any court with jurisdiction to protect its intellectual property or to stop misuse of the site. If a provision of these terms is held unenforceable, the rest remains in effect.</p>
+
+      <h2 id="changes">Changes</h2>
+      <p>We may update these terms. When we do, we will change the effective date at the top of this page. The updated terms apply from that date. If you keep using the site after the updated terms are posted, you accept them. If you do not agree to the updated terms, stop using the site.</p>
+
+      <h2 id="contact">Contact</h2>
+      <p>Questions about these terms: <a href="mailto:info@thundrr.co">info@thundrr.co</a>.</p>
+      <p>How we handle personal information is described in the <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a>.</p>
+    </div>
+  </div>
+</main>
+
+{% include guides/footer.html %}
+
+<script src="{{ '/assets/js/lightwell.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/guides/guides.js' | relative_url }}" defer></script>
+</body>
+</html>
