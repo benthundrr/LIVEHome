@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Fandom League 2026: How It Works | THUNDRR"
 description: "How TikTok LIVE Fest 2026 Fandom League works, December 9 to 15: six tracks, scoring, how fans help and a prep checklist before it starts."
 summary: "Dates, tracks, scoring and a prep checklist for Fandom League, December 9 to 15."
 date: 2026-11-21
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-02
 icon: gift
 image: "/assets/img/og/live-fest-2026-fandom-league.jpg"
 takeaways:
@@ -78,7 +78,7 @@ How Double Blast and Bonus Hour work, including the rule that they can't overlap
 
 ## How fans help
 
-Votes and Gifts are the two ways viewers add to your Fandom League score. TikTok's Event Rules say 1 Vote = 1 point, and that Votes have to be sent manually during Fandom League, as well as during Power League, Talent League and the global finals. Confirm on your campaign page.
+Votes and Gifts are the two ways viewers add to your Fandom League score. TikTok's Event Rules say 1 Vote = 1 point, and that Votes have to be sent manually during Fandom League, as well as during Power League, Talent League and the global finals. Confirm on your campaign page. If you're in Talent League instead, see the [Talent League prep checklist](/blog/live-fest-talent-league-checklist/).
 
 Viewers collect those Votes from missions. During the main competition, TikTok's rules name a daily visit to the campaign page, sending any Gift, a daily Coin recharge, posting with TikTok's LIVE Fest templates, becoming a creator's Guardian, and Votes that can appear in Treasure Boxes during a LIVE. The Vote count for each mission is printed on the campaign page.
 

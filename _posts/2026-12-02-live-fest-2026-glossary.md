@@ -122,7 +122,7 @@ The planning side is in [Double Blast and Bonus Hour in LIVE Fest 2026](/blog/li
 
 ### Audition
 
-In Talent League, an audition line decides who can enter each track. TikTok's Talent video says Music is for music-certified creators, Dancing asks for 3 dance LIVEs in the past 7 days with at least 5% dance content, and Gaming asks for at least 50% gaming content across 14 days. Once your track is set, your LIVE has to keep showing that talent.
+In Talent League, an audition line decides who can enter each track. TikTok's Talent video says Music is for music-certified creators, Dancing asks for 3 dance LIVEs in the past 7 days with at least 5% dance content, and Gaming asks for at least 50% gaming content across 14 days. Once your track is set, your LIVE has to keep showing that talent. What to check before Talent League opens is in the [Talent League prep checklist](/blog/live-fest-talent-league-checklist/).
 
 ### Crossover level and Crossover Icon
 
