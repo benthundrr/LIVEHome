@@ -1,0 +1,149 @@
+---
+layout: null
+permalink: /privacy/
+title: Privacy Policy
+accent: Privacy
+seo_title: "Privacy Policy | THUNDRR"
+description: "How THUNDRR, a TikTok creator network for TikTok LIVE creators, collects, uses, and shares information from thundrr.co, including applications, analytics, and cookies."
+---
+{%- assign g_title_html = page.title | escape -%}
+{%- if page.accent -%}
+  {%- assign g_acc = page.accent | escape -%}
+  {%- assign g_acc_html = '<span class="accent">' | append: g_acc | append: '</span>' -%}
+  {%- assign g_title_html = g_title_html | replace_first: g_acc, g_acc_html -%}
+{%- endif -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include guides/head.html %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Privacy Policy",
+  "url": {{ page.url | absolute_url | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "dateModified": "2026-12-02",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "THUNDRR",
+    "url": "https://www.thundrr.co/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "THUNDRR",
+    "email": "info@thundrr.co",
+    "url": "https://www.thundrr.co/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+    {"@type": "ListItem", "position": 2, "name": "Privacy Policy", "item": {{ page.url | absolute_url | jsonify }}}
+  ]
+}
+</script>
+</head>
+<body class="lw-site">
+{% include guides/nav.html %}
+
+<main class="page" id="main">
+  <header class="hero-b">
+    <div class="shell b-wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="{{ '/' | relative_url }}">Home</a>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+        <span class="here here-keep" aria-current="page">Privacy</span>
+      </nav>
+      <div class="live"><span class="live-badge"><i></i>LIVE</span><span class="live-tx">THUNDRR</span></div>
+      <h1 class="post-h1 kin">{{ g_title_html }}</h1>
+      <p class="lede">What we collect when you use this site, why we use it, and how to ask us to delete it.</p>
+    </div>
+  </header>
+
+  <div class="shell b-wrap">
+    <div class="prose">
+      <p>Effective December 2, 2026. This is a plain-language summary of how THUNDRR handles personal information on thundrr.co. It is not legal advice.</p>
+
+      <h2 id="who-we-are">Who we are</h2>
+      <p>THUNDRR is a TikTok creator network that helps TikTok LIVE creators. Creators in the network use the THUNDRR app and the THUNDRR LIVE app. This policy covers the website at thundrr.co, including the guides, the contact page, and applications started at <a href="{{ '/join/' | relative_url }}">/join/</a>.</p>
+      <p>For anything in this policy, email <a href="mailto:info@thundrr.co">info@thundrr.co</a>.</p>
+
+      <h2 id="information-we-collect">Information we collect</h2>
+      <ul>
+        <li><strong>Contact messages.</strong> When you email us, including from the <a href="{{ '/contact/' | relative_url }}">contact page</a>, we receive your email address, anything in the message, and any name or other details you include.</li>
+        <li><strong>Application data submitted via /join/.</strong> Choosing a region at <a href="{{ '/join/' | relative_url }}">/join/</a> continues to a TikTok page for that region. We receive the application information submitted there so we can review it. That typically includes a TikTok handle, contact details, region, and any other information the applicant chooses to provide. TikTok's own privacy policy applies to information TikTok collects on that page.</li>
+        <li><strong>Analytics.</strong> We use Google Analytics on this site. It records information such as pages viewed, roughly where a visit comes from, device and browser type, and the referring site. We use those records in aggregate to understand how the site is used. We do not use analytics to make a decision about an application.</li>
+        <li><strong>Cookies and on-device storage.</strong> Google Analytics uses cookies to recognize a browser across pages and to measure visits. Your browser may also store a region preference, and the homepage may keep a short-lived copy of public page content so it can load again if a request fails. That stored information stays on your device.</li>
+        <li><strong>Technical data.</strong> The site is hosted on GitHub Pages, which may record standard server logs, including IP address, browser type, and the pages requested. We use those logs to operate and secure the site.</li>
+      </ul>
+      <p>We do not ask for payment details on this site.</p>
+
+      <h2 id="how-we-use-it">How we use it</h2>
+      <ul>
+        <li>To read and reply to messages, and to review applications from people who want to join the TikTok creator network</li>
+        <li>To operate the THUNDRR app and the THUNDRR LIVE app for creators who use them, including account access and messages with a creator manager</li>
+        <li>To measure traffic, fix problems, and improve the site</li>
+        <li>To keep the site secure and to meet legal obligations</li>
+      </ul>
+      <p>We do not sell personal information.</p>
+
+      <h2 id="how-we-share-it">How we share it</h2>
+      <p>We share personal information only in these cases:</p>
+      <ul>
+        <li><strong>Service providers.</strong> Companies that host the site, measure traffic, deliver email, serve fonts, or process an application, and only so they can perform those services for us.</li>
+        <li><strong>Legal reasons.</strong> When we believe disclosure is required by law, regulation, or legal process, or when it is needed to protect the rights, safety, and security of THUNDRR, creators, or others.</li>
+        <li><strong>A business transfer.</strong> If THUNDRR is involved in a merger, acquisition, or similar transaction, the information covered here may transfer with the business. The recipient will still be expected to handle it as this policy describes.</li>
+      </ul>
+      <p>We do not share personal information with advertisers for their own marketing.</p>
+
+      <h2 id="third-party-services">Third-party services</h2>
+      <ul>
+        <li><strong>TikTok.</strong> We link to TikTok, and an application started at /join/ continues on a TikTok page. Joining a TikTok creator network is also handled inside TikTok. TikTok's terms and privacy policy apply to a TikTok account and to information collected on TikTok's pages. THUNDRR is not affiliated with TikTok.</li>
+        <li><strong>Analytics.</strong> Google Analytics, as described above. Google's privacy policy describes how Google handles analytics data.</li>
+        <li><strong>Fonts.</strong> The site loads typefaces from Google Fonts, so your browser requests them from Google.</li>
+        <li><strong>Hosting.</strong> GitHub Pages hosts thundrr.co and may process server logs.</li>
+      </ul>
+      <p>When you leave thundrr.co for another site, that site's privacy policy applies.</p>
+
+      <h2 id="data-retention">Data retention</h2>
+      <p>We keep contact messages and application information while we are reviewing them or corresponding with you, and for a reasonable period afterward in case you write again or we need the record for security, dispute, or legal reasons. Analytics records are kept on the schedule set in our analytics account. Server logs are kept for the period our host retains them.</p>
+      <p>You can ask us to delete your information. We will delete or de-identify it unless we need to keep a limited record to meet a legal obligation, resolve a dispute, or complete a request that is already in progress. We may keep a short record that we received and completed the deletion request itself.</p>
+
+      <h2 id="your-rights">Your rights, including California</h2>
+      <p>Wherever you are, you can ask us to show you the personal information we hold about you, to correct it, or to delete it. Email <a href="mailto:info@thundrr.co">info@thundrr.co</a>. We may need to confirm that the request comes from you before we complete an access or deletion request.</p>
+      <p>If you are a California resident, the California Consumer Privacy Act (CCPA), as amended, gives you these rights:</p>
+      <ul>
+        <li><strong>Know.</strong> You can ask what personal information we collect, use, and disclose, and for the categories of sources and recipients.</li>
+        <li><strong>Delete.</strong> You can ask us to delete personal information we collected from you, subject to exceptions the law allows.</li>
+        <li><strong>Correct.</strong> You can ask us to correct inaccurate personal information we hold about you.</li>
+        <li><strong>Non-discrimination.</strong> We will not deny the site, charge a different price, or provide a different level of service because you exercised these rights.</li>
+      </ul>
+      <p>We do not sell personal information, and we do not share it for cross-context behavioral advertising, as those terms are used in the CCPA. To submit a request, including a deletion request, email <a href="mailto:info@thundrr.co">info@thundrr.co</a> with the subject "Privacy request" and enough detail for us to find the right record. You may use an authorized agent if you provide written permission and we can verify your identity. We will respond within the time the law requires.</p>
+
+      <h2 id="children">Children</h2>
+      <p>This site, the THUNDRR app, and the THUNDRR LIVE app are not for anyone under 18. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and you believe we have information from a child under 13, email <a href="mailto:info@thundrr.co">info@thundrr.co</a> and we will delete it. This section is our notice under the Children's Online Privacy Protection Act (COPPA).</p>
+
+      <h2 id="security">Security</h2>
+      <p>We use reasonable administrative and technical measures designed to protect personal information against unauthorized access, loss, and misuse. No method of transmission or storage is completely secure, and we cannot promise that a breach is impossible.</p>
+
+      <h2 id="changes">Changes</h2>
+      <p>If this policy changes, we will update the effective date at the top of this page. When a change is material, we will describe it on this page. The version you see here is the one that applies from that date.</p>
+
+      <h2 id="contact">Contact</h2>
+      <p>Email <a href="mailto:info@thundrr.co">info@thundrr.co</a> for a privacy question, an access request, a correction, or a deletion request.</p>
+      <p>The rules for using the site are in the <a href="{{ '/terms/' | relative_url }}">Terms of Service</a>.</p>
+    </div>
+  </div>
+</main>
+
+{% include guides/footer.html %}
+
+<script src="{{ '/assets/js/lightwell.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/guides/guides.js' | relative_url }}" defer></script>
+</body>
+</html>
