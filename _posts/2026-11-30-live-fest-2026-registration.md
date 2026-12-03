@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Registration: Join Late | THUNDRR"
 description: "How to register for TikTok LIVE Fest 2026 after the sign-up round, what a late sign-up still lets you enter in December, and what TikTok hasn't confirmed."
 summary: "Where to sign up now, what you can still enter in December, and what a late sign-up gives up."
 date: 2026-11-30
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-03
 icon: schedule
 image: "/assets/img/og/live-fest-2026-registration.jpg"
 cover_title: "Join LIVE Fest late"
@@ -32,7 +32,7 @@ faq:
 
 Yes, you can still join TikTok LIVE Fest 2026. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) says the campaign is ongoing and invites people to join now, and TikTok's Event Rules say creators who miss the sign-up period can still take part.
 
-Registration happens in the TikTok app. You open the LIVE Fest campaign page and tap **I'm in**. A late sign-up gives up the early points from the sign-up round, and nothing in TikTok's rules says it costs you anything else.
+Registration happens in the TikTok app. You open the LIVE Fest campaign page and tap **I'm in**. A late sign-up gives up the early points from the sign-up round, and nothing in TikTok's rules says it costs you anything else. Sign-up only happens there, so treat outside registration links as a likely scam: [how to spot LIVE Fest scams](/blog/is-tiktok-live-fest-legit/).
 
 - **Where** The LIVE Fest campaign page in the TikTok app
 - **How** Tap I'm in on that page

@@ -5,7 +5,7 @@ seo_title: "Can a TikTok LIVE Agency Help in LIVE Fest? | THUNDRR"
 description: "What a TikTok LIVE agency can and can't do for you in LIVE Fest 2026, based on TikTok's own rules, plus what to check before you join one mid-campaign."
 summary: "What TikTok's rules allow, what no agency can do for you, and what to check before joining one mid-campaign."
 date: 2026-11-26
-last_modified_at: 2026-11-26
+last_modified_at: 2026-12-03
 icon: agency
 image: "/assets/img/og/tiktok-live-agency-live-fest.jpg"
 cover_title: "Agencies and LIVE Fest"
@@ -67,7 +67,7 @@ Some promises sound helpful and break TikTok's rules, or can't be kept at all. B
 > **Warning** TikTok's rules let it remove creators for using bots or fake engagement, or for taking part with more than one account. A VPN or another tool that hides your location fails the eligibility rules. Anyone who suggests one of these is risking your campaign.
 {: .callout .warn}
 
-If your points look wrong, [LIVE Fest points not counting?](/blog/live-fest-points-not-counting/) walks through what TikTok's rules say.
+If your points look wrong, [LIVE Fest points not counting?](/blog/live-fest-points-not-counting/) walks through what TikTok's rules say. Offers to sell Votes, points or a rank are covered in [how to spot LIVE Fest scams](/blog/is-tiktok-live-fest-legit/).
 
 ## Where a creator network can help
 

@@ -5,7 +5,7 @@ seo_title: "How to Watch TikTok LIVE Fest 2026 and the Gala | THUNDRR"
 description: "Where to watch TikTok LIVE Fest 2026: the in-app leagues and finals, the accounts TikTok posts updates on, and what's known about the Tokyo gala stream."
 summary: "Where to follow the leagues, the finals and the Tokyo gala, and which TikTok accounts carry the updates."
 date: 2026-12-01
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-03
 icon: schedule
 image: "/assets/img/og/how-to-watch-live-fest-2026.jpg"
 cover_title: "How to watch LIVE Fest"
@@ -93,6 +93,8 @@ TikTok is also bringing back the LIVE Fest Creator Academy in the United States,
 
 > **Heads up** Winners are announced by TikTok. If an account you don't recognize posts LIVE Fest results before TikTok does, wait for TikTok's newsroom or your campaign page.
 {: .callout .warn}
+
+Be wary of anyone posting results or prize claims before TikTok does; see [how to spot LIVE Fest scams](/blog/is-tiktok-live-fest-legit/).
 
 ## How past LIVE Fest celebrations were shown
 

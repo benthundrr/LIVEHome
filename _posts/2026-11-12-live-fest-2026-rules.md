@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Rules and Eligibility | THUNDRR"
 description: "Who can enter LIVE Fest 2026, how fans send Votes, which rewards TikTok describes, and what can remove you from the campaign."
 summary: "Eligibility, fan Votes, rewards, and the conduct rules TikTok published."
 date: 2026-11-12
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 icon: safety
 cover_frame: f06
 image: "/assets/img/og/live-fest-2026-rules.jpg"
@@ -77,7 +77,7 @@ Talent League has a content rule of its own. After you confirm a track, you have
 
 Rewards have a deadline too. If you do not follow the claim instructions on time, you are disqualified from that reward. If a winner cannot be confirmed, the reward can be forfeited and offered to the next person under the same criteria.
 
-> **Heads up** A VPN, a second account, or a plugin that inflates Gifts is an eligibility problem in the written rules. Fix the account before the round starts.
+> **Heads up** A VPN, a second account, or a plugin that inflates Gifts is an eligibility problem in the written rules. Fix the account before the round starts. Paid points boosts and Vote sellers are covered in [is TikTok LIVE Fest legit?](/blog/is-tiktok-live-fest-legit/).
 {: .callout .warn}
 
 ## Rewards TikTok describes
