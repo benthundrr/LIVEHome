@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Schedule and Dates | THUNDRR"
 description: "Every TikTok LIVE Fest 2026 date TikTok has published, from sign-up to Power League, Fandom League and global finals, plus the dates still unannounced."
 summary: "Every LIVE Fest 2026 date TikTok has published so far, and the ones it hasn't announced yet."
 date: 2026-11-20
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 icon: schedule
 image: "/assets/img/og/live-fest-2026-schedule.jpg"
 quick_answer: "TikTok's LIVE Fest page dates Power League from November 20 to December 6, 2026, Fandom League from December 9 to 15, and the global finals from December 17 to 21. TikTok's newsroom says the campaign began November 9, and TikTok's Japan announcement says the in-app ranking event opened November 6. Regional events start in January 2027, ahead of a global gala in Tokyo, and the gala date is not announced."
@@ -113,7 +113,7 @@ The dates above only help if you plan your LIVEs around them. These steps use wh
 1. **Now, in Power League** Check your track and round dates on your campaign page, and find your Bonus Hour time before you tell viewers a clock time.
 2. **Before December 6** TikTok's Event Rules say creators carry 5% of their points from one round to the next, up to a cap that varies by track. Confirm the cap on your campaign page.
 3. **Before December 9** Read your Fandom League track. TikTok's Event Rules assign it from your number of active fans as of a date on the campaign page. For Talent League, use the [Talent League prep checklist](/blog/live-fest-talent-league-checklist/).
-4. **Before the global finals** Remind viewers that Votes have to be sent manually. TikTok's rules say unused Votes expire at the end of the global finals.
+4. **Before the global finals** Remind viewers that Votes have to be sent manually. TikTok's rules say unused Votes expire at the end of the global finals. For the finals, use the [global finals prep checklist](/blog/live-fest-global-finals-checklist/).
 {: .steps}
 
 Who can take part, and what can remove you, is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/). You also have to meet TikTok's [LIVE requirements](/blog/tiktok-live-requirements/) to go LIVE at all. For tactics inside each round, read [how to get more points in TikTok LIVE Fest 2026](/blog/how-to-get-more-points-live-fest/).

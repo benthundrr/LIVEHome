@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Talent League Prep Checklist | THUNDRR"
 description: "A prep checklist for TikTok LIVE Fest 2026 Talent League: check your track and audition line, plan Music, Dancing or Gaming LIVEs and stay eligible."
 summary: "Check your track, plan your Music, Dancing or Gaming LIVEs, get supporters ready and stay eligible."
 date: 2026-12-02
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 icon: schedule
 image: "/assets/img/og/live-fest-talent-league-checklist.jpg"
 cover_title: "Talent League checklist"
@@ -129,7 +129,7 @@ Share [how fans vote and support a creator in LIVE Fest 2026](/blog/live-fest-vo
 4. **Wait for final totals** TikTok's Event Rules say leaderboard points may contain errors, and TikTok settles final totals after each module ends.
 {: .steps}
 
-Talent League is a separate path to the global finals. TikTok's rules say one creator can be listed on up to three global finals boards, one track from each of Power League, Fandom League and Talent League, so missing out in Power League doesn't end your LIVE Fest.
+Talent League is a separate path to the global finals. TikTok's rules say one creator can be listed on up to three global finals boards, one track from each of Power League, Fandom League and Talent League, so missing out in Power League doesn't end your LIVE Fest. What to do once you reach a finals board is in the [global finals prep checklist](/blog/live-fest-global-finals-checklist/).
 
 > Pick the talent you already go LIVE with, then make every LIVE in your track look like it.
 {: .pull}
