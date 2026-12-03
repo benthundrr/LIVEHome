@@ -128,7 +128,7 @@ The Event Rules cover viewers as well as creators. Breaking them can cost the cr
 - **Your supporter region** The rules set it from the device location of your first Gift after the regional competition begins. It stays fixed for the rest of LIVE Fest 2026.
 - **Opting out** A viewer who opts out in the campaign page settings disappears from supporter lists. Rejoining restores the earlier record.
 
-> **Heads up** Nobody outside TikTok can sell you Votes or a shortcut to the top of a board. TikTok runs the leaderboards, and fake engagement can get a creator removed.
+> **Heads up** Nobody outside TikTok can sell you Votes or a shortcut to the top of a board. TikTok runs the leaderboards, and fake engagement can get a creator removed. How to tell real LIVE Fest messages from scams is in [is TikTok LIVE Fest legit?](/blog/is-tiktok-live-fest-legit/).
 {: .callout .warn}
 
 ## For creators: share this with your viewers

@@ -5,7 +5,7 @@ seo_title: "Are TikTok LIVE Agencies Legit? How to Spot a Scam | THUNDRR"
 description: "Yes, real TikTok LIVE agencies and creator networks exist, and so do scams. Spot red flags, see how a real invite works in the app, and verify any agency."
 summary: "Red flags, how a real invitation works, and how to check any agency in a few minutes."
 date: 2026-11-10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-03
 icon: safety
 image: "/assets/img/og/are-tiktok-live-agencies-legit.jpg"
 quick_answer: "Yes. Real TikTok LIVE agencies, which TikTok calls Creator Networks, exist and are independent of TikTok, and so do scams. A real invitation arrives inside the TikTok app, and you accept it in Agency Center. Fees, password requests, off-app links and promises of income or viewers are the main red flags, and TikTok says it does not endorse, sponsor or take responsibility for these networks."
@@ -46,7 +46,7 @@ The worry comes from the messages creators get. Anyone can send a DM that says "
 - **Guaranteed income or viewers** No network controls TikTok's rewards or recommendations, so a promise like that is a warning sign.
 {: .cards}
 
-TikTok's Help Center also warns against third-party sites that promise free likes, fans, Coins or other incentives, because they may be able to get your login information.
+TikTok's Help Center also warns against third-party sites that promise free likes, fans, Coins or other incentives, because they may be able to get your login information. For LIVE Fest specifically, see [is TikTok LIVE Fest legit? How to spot LIVE Fest scams](/blog/is-tiktok-live-fest-legit/).
 
 ## How a real invitation works
 
