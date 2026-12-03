@@ -5,7 +5,7 @@ seo_title: "How to Vote in TikTok LIVE Fest 2026: A Fan Guide | THUNDRR"
 description: "How to vote in TikTok LIVE Fest 2026: how fans collect Votes from missions, send them by hand, and when FEST Gifts and Vault Gifts count for more."
 summary: "A guide creators can share: how to collect Votes, send them, and support a creator with Gifts."
 date: 2026-11-24
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-03
 icon: gift
 image: "/assets/img/og/live-fest-vote-how-fans-support-creators.jpg"
 cover_title: "Vote in LIVE Fest 2026"
@@ -66,7 +66,7 @@ Collecting Votes isn't enough. TikTok's Event Rules say Votes must be sent manua
 2. **Open the campaign page** Find LIVE Fest in the TikTok app and check the viewer missions for today.
 3. **Do the missions** Finish the ones you want and watch your Vote balance go up.
 4. **Send to your creator** Send your Votes to the creator you're supporting. Each Vote you send is 1 point for them. Confirm on your campaign page.
-5. **Don't sit on them** Unused Votes expire at the end of the global finals, at the time shown on the campaign page.
+5. **Don't sit on them** Unused Votes expire at the end of the global finals, at the time shown on the campaign page. Creators getting ready for the finals can use the [global finals prep checklist](/blog/live-fest-global-finals-checklist/).
 {: .steps}
 
 Votes can't be moved between accounts, so collect them on the account you'll use to send them.
