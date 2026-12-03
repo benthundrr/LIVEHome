@@ -1,11 +1,11 @@
 ---
 title: "How to get the TikTok LIVE Pro badge"
 accent: "LIVE Pro badge"
-seo_title: "TikTok LIVE Pro Badge: Requirements and Status | THUNDRR"
-description: "What TikTok LIVE Pro is, what TikTok has published about its requirements, whether you can apply, and how to tell if you have the LIVE Pro badge."
+seo_title: "What Is TikTok LIVE Pro? Badge and Requirements | THUNDRR"
+description: "What LIVE Pro means on TikTok, what the LIVE Pro badge shows, what TikTok has published about requirements, and whether you can apply in 2026."
 summary: "What LIVE Pro is, what TikTok says about its requirements, and how to check whether you have it."
 date: 2026-11-27
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-03
 icon: growth
 image: "/assets/img/og/tiktok-live-pro-badge.jpg"
 cover_title: "Get the TikTok LIVE Pro badge"
@@ -16,6 +16,8 @@ takeaways:
   - "We found no public LIVE Pro application form. TikTok's own announcements describe TikTok choosing and reviewing LIVE Pro creators."
   - "No agency can get you LIVE Pro, THUNDRR included. TikTok decides who gets the badge."
 faq:
+  - q: "What is LIVE Pro on TikTok?"
+    a: "LIVE Pro is a recognition TikTok gives to LIVE creators. TikTok Japan's launch announcement describes it as certifying creators who consistently stream creative LIVE content, and TikTok says certified creators get a badge on their profile."
   - q: "What are the TikTok LIVE Pro requirements?"
     a: "TikTok hasn't published a full requirements list on its public pages. Its LIVE Pro launch announcement in Japan describes the program as recognizing creators who consistently stream creative LIVE content. If your app shows a LIVE Pro page, treat that as the current word."
   - q: "Do you have to be 18 for TikTok LIVE Pro?"
