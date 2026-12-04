@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026: How It Works and Every League | THUNDRR"
 description: "How TikTok LIVE Fest 2026 works: the dates TikTok has published, how to sign up, what each league scores and how the Global Finals fit in."
 summary: "When LIVE Fest 2026 is, how to join, and what each league covers."
 date: 2026-11-12
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-04
 icon: schedule
 cover_frame: f07
 image: "/assets/img/og/tiktok-live-fest-2026.jpg"
@@ -49,6 +49,8 @@ The same page splits the wider FEST series into three ideas. LIVE Fest is "endin
 - **Community Fest** Grow and celebrate a community. TikTok calls this side inclusive and interactive.
 - **Regional Fest** Try something new with a local audience. TikTok calls this side relevant and authentic.
 {: .cards}
+
+How LIVE Fest differs from TikTok's summer Community Fest is in [LIVE Fest vs Community Fest](/blog/live-fest-vs-community-fest/).
 
 ## The dates TikTok has published
 

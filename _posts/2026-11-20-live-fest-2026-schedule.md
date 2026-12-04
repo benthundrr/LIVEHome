@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Schedule and Dates | THUNDRR"
 description: "Every TikTok LIVE Fest 2026 date TikTok has published, from sign-up to Power League, Fandom League and global finals, plus the dates still unannounced."
 summary: "Every LIVE Fest 2026 date TikTok has published so far, and the ones it hasn't announced yet."
 date: 2026-11-20
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 icon: schedule
 image: "/assets/img/og/live-fest-2026-schedule.jpg"
 quick_answer: "TikTok's LIVE Fest page dates Power League from November 20 to December 6, 2026, Fandom League from December 9 to 15, and the global finals from December 17 to 21. TikTok's newsroom says the campaign began November 9, and TikTok's Japan announcement says the in-app ranking event opened November 6. Regional events start in January 2027, ahead of a global gala in Tokyo, and the gala date is not announced."
@@ -30,7 +30,7 @@ faq:
 
 ## LIVE Fest 2026 at a glance
 
-TikTok LIVE Fest 2026 is TikTok's year-end LIVE campaign. TikTok's November 11 announcement, [The Journey to the Global Stage Begins](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en), calls it TikTok LIVE's flagship annual celebration.
+TikTok LIVE Fest 2026 is TikTok's year-end LIVE campaign. TikTok's November 11 announcement, [The Journey to the Global Stage Begins](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en), calls it TikTok LIVE's flagship annual celebration. Community Fest is a separate summer campaign; see [LIVE Fest vs Community Fest](/blog/live-fest-vs-community-fest/).
 
 These are the dates TikTok has published so far, and where each one comes from. What each stage and term means is in the [LIVE Fest 2026 glossary](/blog/live-fest-2026-glossary/).
 
