@@ -1,11 +1,11 @@
 ---
 title: "TikTok LIVE requirements 2026: age, followers and access"
 accent: "followers and access"
-seo_title: "How Many Followers Do You Need to Go LIVE on TikTok? (2026) | THUNDRR"
-description: "The follower and age rules to go LIVE on TikTok in 2026, why they differ by region, how to unlock LIVE Gifts, and what to do if the LIVE button is missing."
+seo_title: "Can Anyone Go LIVE on TikTok? 2026 Follower and Age Rules | THUNDRR"
+description: "Not everyone can go LIVE on TikTok. See the 2026 follower and age rules, if 50 or 100 followers is enough, regional differences, and fixes for a missing LIVE button."
 summary: "What TikTok requires to go LIVE, what LIVE Gifts add, and why the LIVE button might be missing."
 date: 2026-11-17
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-04
 icon: safety
 image: "/assets/img/og/tiktok-live-requirements.jpg"
 quick_answer: "TikTok's Help Center lists 1,000 followers and a minimum age of 18 to go LIVE, and notes that the follower number may vary across regions. LIVE also has to be available where you live, and your account needs to follow TikTok's Community Guidelines. To turn on LIVE Gifts, TikTok also asks for an account in good standing in a supported location, and an age of 18 or older, or 19 in South Korea."
@@ -16,6 +16,8 @@ takeaways:
   - "A missing LIVE button usually comes down to age, followers, location or account standing."
   - "No agency can grant LIVE access or skip TikTok's requirements, THUNDRR included."
 faq:
+  - q: "Can anyone go LIVE on TikTok?"
+    a: "Not everyone. TikTok's Help Center says you must be at least 18 and have 1,000 followers, a number that may vary across regions, and LIVE has to be available where you are. If you have fewer followers than your region requires, such as 50 or 100, check what your own app shows; only TikTok decides who can go LIVE."
   - q: "What are the requirements to go LIVE on TikTok?"
     a: "TikTok's Help Center says you must be at least 18 and have 1,000 followers, a number that may vary across regions. LIVE also has to be available where you are, and TikTok asks you to follow its Community Guidelines and Terms of Service."
   - q: "How many followers do you need to go LIVE on TikTok in 2026?"
