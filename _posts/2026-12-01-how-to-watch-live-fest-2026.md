@@ -33,7 +33,7 @@ faq:
 
 LIVE Fest 2026 is a TikTok LIVE campaign, so most of it happens inside the TikTok app. You watch it by watching the creators who are competing when they go LIVE.
 
-TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. Both say the in-app competitions run through the end of December.
+TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. Both say the in-app competitions run through the end of December.
 
 - **The leagues** On TikTok LIVE, in the app, through December
 - **The global finals** December 17 to 21, in the app

@@ -32,7 +32,7 @@ faq:
 
 Talent League is the LIVE Fest 2026 league where, in TikTok's words, creators showcase their unique talents. It has three tracks, Music, Dancing and Gaming, and runs across two rounds.
 
-Talent League sits inside a longer campaign. TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok's Japan announcement says the in-app ranking event opened November 6. TikTok's Event Rules say the Talent League audition also started November 6.
+Talent League sits inside a longer campaign. TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok's Japan announcement says the in-app ranking event opened November 6. TikTok's Event Rules say the Talent League audition also started November 6.
 
 - **Tracks** Music, Dancing and Gaming
 - **Rounds** Two, with the day-by-day calendar in the app

@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Points Not Counting? Why and What to Do | THUNDRR"
 description: "LIVE Fest 2026 points missing or lower than expected? The reasons in TikTok's Event Rules, from unsent Votes to Double Blast timing, and what to check."
 summary: "The reasons TikTok's own rules give for points that don't show up, and what to check on your campaign page."
 date: 2026-11-25
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-05
 icon: safety
 image: "/assets/img/og/live-fest-points-not-counting.jpg"
 cover_title: "LIVE Fest points not counting?"
@@ -86,7 +86,7 @@ TikTok's rules say that once you confirm a Talent League track, your LIVE has to
 
 ## What can cost you every point
 
-Some problems don't just lower a score. TikTok's rules let it block access to the campaign, which can wipe your points.
+Some problems don't just lower a score. TikTok's rules let it block access to the campaign, which can wipe your points. Can't join? See [why you can't join LIVE Fest](/blog/why-cant-i-join-live-fest/).
 
 - **Fake engagement** Bots, agents, third-party plugins or any method used to fake engagement or collect points
 - **More than one account** Taking part with a second account

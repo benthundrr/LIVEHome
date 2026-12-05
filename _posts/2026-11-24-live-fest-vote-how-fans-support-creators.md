@@ -42,7 +42,7 @@ Every rate here comes from TikTok's in-app Event Rules and league videos. Confir
 
 ## How fans collect Votes
 
-TikTok gives viewers their own missions on the LIVE Fest campaign page. Finishing a mission earns Votes. TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) points fans to TikTok LIVE and [tiktok.com/livefest](https://www.tiktok.com/livefest) to find out how to support their favorite creators.
+TikTok gives viewers their own missions on the LIVE Fest campaign page. Finishing a mission earns Votes. TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) points fans to TikTok LIVE and [tiktok.com/livefest](https://www.tiktok.com/livefest) to find out how to support their favorite creators.
 
 During the main competition, TikTok's Event Rules name these viewer missions:
 

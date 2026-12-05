@@ -40,7 +40,7 @@ TikTok's [@tiktok_livefest](https://www.tiktok.com/@tiktok_livefest) account sum
 - **Top prize named by TikTok** A Top 10 spot and the Crossover Icon title
 {: .cards}
 
-Crossover League runs inside the wider LIVE Fest 2026 campaign. TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok's Japan announcement says the in-app ranking event opened November 6. Both say in-app competitions run through the end of December.
+Crossover League runs inside the wider LIVE Fest 2026 campaign. TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok's Japan announcement says the in-app ranking event opened November 6. Both say in-app competitions run through the end of December.
 
 ## How Crossover points add up
 

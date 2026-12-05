@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Rules and Eligibility | THUNDRR"
 description: "Who can enter LIVE Fest 2026, how fans send Votes, which rewards TikTok describes, and what can remove you from the campaign."
 summary: "Eligibility, fan Votes, rewards, and the conduct rules TikTok published."
 date: 2026-11-12
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 icon: safety
 cover_frame: f06
 image: "/assets/img/og/live-fest-2026-rules.jpg"
@@ -44,7 +44,7 @@ You are eligible only if all of these are true:
 
 The region list is long, and it is grouped. It includes the United States, including Puerto Rico, Canada, a Spanish Latin America group, Brazil, the United Kingdom, much of Europe, Japan, South Korea, Indonesia, Vietnam, and an Oceania group that includes Australia and New Zealand. Read the full list on the campaign page before you assume a country is in. Your supporter region is separate: the rules set it from the device location of your first Gift after the regional competition begins, and it stays fixed for the rest of LIVE Fest 2026.
 
-[What TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/) has the dates and the I'm in button. Update the app before you rely on points. The rules say an older version may miss features or may not collect points at all. If you're signing up now, see [LIVE Fest 2026 registration: how to join late](/blog/live-fest-2026-registration/).
+[What TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/) has the dates and the I'm in button. Update the app before you rely on points. The rules say an older version may miss features or may not collect points at all. If you're signing up now, see [LIVE Fest 2026 registration: how to join late](/blog/live-fest-2026-registration/). Can't join? See [why you can't join LIVE Fest](/blog/why-cant-i-join-live-fest/).
 
 ## How fans send support
 
@@ -88,7 +88,7 @@ Virtual rewards, including special FEST effects, badges, profile frames, and in-
 
 Offline events are limited. Every creator can win only one invitation to an offline ceremony or event. If the same creator wins another, TikTok can give that extra invitation to the next creator on the board. Travel is on you where the invitation does not cover it: passport, visa, and any other cost the message does not include. TikTok can also require a signed waiver, and it can refuse entry if it reasonably believes you broke the rules.
 
-The Power League one-pager names a Diamond pool, trophies, the title Regional Creator of 2026, and a Tokyo victory trip. TikTok's November 11, 2026 announcement says the global gala is in Tokyo next year, after regional events begin in January 2027. None of that text promises a specific creator the trip. The sign-up video's early milestones are separate: 500 points for Promote coupons, 1,000 for Double Blast, and 5,000 for the Diamond pool. The coupon in the rules is 50% off, up to $10, on a single Promote order.
+The Power League one-pager names a Diamond pool, trophies, the title Regional Creator of 2026, and a Tokyo victory trip. TikTok's November 13, 2026 announcement says the global gala is in Tokyo next year, after regional events begin in January 2027. None of that text promises a specific creator the trip. The sign-up video's early milestones are separate: 500 points for Promote coupons, 1,000 for Double Blast, and 5,000 for the Diamond pool. The coupon in the rules is 50% off, up to $10, on a single Promote order.
 
 ## Agencies and creator networks
 
@@ -119,7 +119,7 @@ For 2024, TikTok's later recap said LIVE Fest gathered almost 6 million creators
 
 LIVE Fest 2025 sign-up opened November 7, according to TikTok's [2025 kickoff post](https://newsroom.tiktok.com/tiktok-live-fest-2025-celebrating-growth-community-and-authenticity?lang=en-PH). The global celebration was February 12, 2026, at Planet Hollywood in Las Vegas. TikTok's [recap](https://newsroom.tiktok.com/tiktok-live-celebrates-creators-at-global-live-fest-event-in-las-vegas?lang=en) counts over 10 million creators in that competition, more than 800 creators in Las Vegas, and over four million viewers of the show, after nine regional events. The tracks honored there were Power League, Power League Rising Track, Crossover League, Fandom League, and Talent League for gaming, dancing, and music.
 
-LIVE Fest 2026 keeps Power, Fandom, Talent, and Crossover, and it adds the public schedule above: sign-up in November, Power League from November 20 to December 6, Fandom League from December 9 to 15, and global finals from December 17 to 21. Power League's later rounds use Legend, Crown, and Rising, assigned from recent Diamonds. The November 11 announcement puts the next in-person global gala in Tokyo, after regional events in 2027, and brings the Creator Academy back in the United States, Vietnam, Indonesia, and Latin America.
+LIVE Fest 2026 keeps Power, Fandom, Talent, and Crossover, and it adds the public schedule above: sign-up in November, Power League from November 20 to December 6, Fandom League from December 9 to 15, and global finals from December 17 to 21. Power League's later rounds use Legend, Crown, and Rising, assigned from recent Diamonds. The November 13 announcement puts the next in-person global gala in Tokyo, after regional events in 2027, and brings the Creator Academy back in the United States, Vietnam, Indonesia, and Latin America.
 
 > **Tip** Treat older blog posts carefully. A Diamond Track cutoff or a 2025 round date is a different campaign. The 2026 campaign page is the one to follow.
 {: .callout .tip}

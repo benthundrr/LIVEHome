@@ -33,7 +33,7 @@ faq:
 
 Talent League is the LIVE Fest 2026 league where creators show a talent: Music, Dancing or Gaming. It runs across two rounds, and top creators can reach the global finals, December 17 to 21.
 
-TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) lists Talent League beside Fandom League, December 9 to 15, but leaves the Talent League date line empty. TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, and TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. TikTok's Event Rules say the Talent League audition started November 6. Doing both leagues the same week? See [Fandom League vs Talent League](/blog/live-fest-fandom-vs-talent-league/).
+TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) lists Talent League beside Fandom League, December 9 to 15, but leaves the Talent League date line empty. TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, and TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. TikTok's Event Rules say the Talent League audition started November 6. Doing both leagues the same week? See [Fandom League vs Talent League](/blog/live-fest-fandom-vs-talent-league/).
 
 - **Tracks** Music, Dancing and Gaming
 - **Rounds** Two, with the day-by-day calendar in the app

@@ -53,7 +53,7 @@ Living in the US is the first box to tick. TikTok's in-app Event Rules list ever
 | Location | No VPN or other tool that hides where you are |
 | Conduct | You follow TikTok's User Terms and the Event Code of Conduct the whole time |
 
-Meeting the list doesn't guarantee a place. TikTok can deny or end access if it believes you broke the rules.
+Meeting the list doesn't guarantee a place. TikTok can deny or end access if it believes you broke the rules. Can't join? See [why you can't join LIVE Fest](/blog/why-cant-i-join-live-fest/).
 
 If you can't go LIVE yet, start with [TikTok LIVE requirements](/blog/tiktok-live-requirements/). If your LIVE access is restricted, read [TikTok LIVE bans and restrictions](/blog/tiktok-live-ban-restriction/) before the campaign moves on without you.
 
@@ -72,7 +72,7 @@ You sign up for LIVE Fest in the TikTok app, on the LIVE Fest campaign page. The
 4. **Sign up** Tap the sign-up button on the campaign page, then go LIVE on the schedule you've planned.
 {: .steps}
 
-TikTok's [November 11 announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9. TikTok Japan's [announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. TikTok's LIVE Fest page lists these stages:
+TikTok's [November 13 announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9. TikTok Japan's [announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. TikTok's LIVE Fest page lists these stages:
 
 | Stage | Dates on TikTok's LIVE Fest page |
 |---|---|
@@ -87,7 +87,7 @@ The US spans several time zones, so read every time on your campaign page as it 
 
 ## The LIVE Fest Creator Academy in the US
 
-TikTok's November 11 announcement says it is bringing back the LIVE Fest Creator Academy in participating markets across the United States, Vietnam, Indonesia and Latin America. The goal is to help creators prepare for the competition.
+TikTok's November 13 announcement says it is bringing back the LIVE Fest Creator Academy in participating markets across the United States, Vietnam, Indonesia and Latin America. The goal is to help creators prepare for the competition.
 
 TikTok describes the Academy as creator-led LIVE sessions. Creators share practical tips, their own experiences and advice on building engaging LIVE content and stronger connections with an audience.
 
