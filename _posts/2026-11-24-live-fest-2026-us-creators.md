@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 USA: Who Can Join and the US Event | THUNDRR"
 description: "Can US creators join TikTok LIVE Fest 2026? Who is eligible, including Puerto Rico, plus the Creator Academy and what TikTok said about the US event."
 summary: "Eligibility in the US, the LIVE Fest Creator Academy, and what we know about the 2027 US regional event."
 date: 2026-11-24
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-05
 icon: schedule
 image: "/assets/img/og/live-fest-2026-us-creators.jpg"
 cover_title: "LIVE Fest for US creators"
@@ -93,7 +93,7 @@ TikTok describes the Academy as creator-led LIVE sessions. Creators share practi
 
 TikTok hasn't published a 2026 session schedule. Watch TikTok LIVE in the app and the [@tiktok_livefest](https://www.tiktok.com/@tiktok_livefest) account for sessions.
 
-> **Tip** This summer's Community Fest Academy gives a sense of the format. TikTok's [June 8 post](https://newsroom.tiktok.com/community-fest-2026-celebrates-connection-and-discovery-on-tiktok-live?lang=en) says its sessions streamed on @tiktok_livefest and @tiktoklive_us, with featured US TikTok LIVE creators leading them.
+> **Tip** This summer's Community Fest Academy gives a sense of the format. TikTok's [June 8 post](https://newsroom.tiktok.com/community-fest-2026-celebrates-connection-and-discovery-on-tiktok-live?lang=en) says its sessions streamed on @tiktok_livefest and @tiktoklive_us, with featured US TikTok LIVE creators leading them. How Community Fest and LIVE Fest differ is in [LIVE Fest vs Community Fest](/blog/live-fest-vs-community-fest/).
 {: .callout .tip}
 
 ## The US regional event in 2027

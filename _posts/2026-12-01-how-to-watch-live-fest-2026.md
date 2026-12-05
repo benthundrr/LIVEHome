@@ -5,7 +5,7 @@ seo_title: "How to Watch TikTok LIVE Fest 2026 and the Gala | THUNDRR"
 description: "Where to watch TikTok LIVE Fest 2026: the in-app leagues and finals, the accounts TikTok posts updates on, and what's known about the Tokyo gala stream."
 summary: "Where to follow the leagues, the finals and the Tokyo gala, and which TikTok accounts carry the updates."
 date: 2026-12-01
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 icon: schedule
 image: "/assets/img/og/how-to-watch-live-fest-2026.jpg"
 cover_title: "How to watch LIVE Fest"
@@ -89,7 +89,7 @@ TikTok uses a few places for LIVE Fest news. These are the ones it names on its 
 | @TikTokLIVE and #TikTokLIVEFest | Where TikTok told fans to relive LIVE Fest 2024 moments |
 | [TikTok Newsroom](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) | Launch news and, in past years, the winners recap |
 
-TikTok is also bringing back the LIVE Fest Creator Academy in the United States, Vietnam, Indonesia and Latin America, with creator-led LIVE sessions. TikTok hasn't published a 2026 session schedule or said which accounts will stream it. This summer's Community Fest Academy streamed on @tiktok_livefest and TikTok's global LIVE accounts, including @tiktoklive_us, per TikTok's [June 8 post](https://newsroom.tiktok.com/community-fest-2026-celebrates-connection-and-discovery-on-tiktok-live?lang=en). More on the Academy is in the [LIVE Fest 2026 guide for US creators](/blog/live-fest-2026-us-creators/).
+TikTok is also bringing back the LIVE Fest Creator Academy in the United States, Vietnam, Indonesia and Latin America, with creator-led LIVE sessions. TikTok hasn't published a 2026 session schedule or said which accounts will stream it. This summer's Community Fest Academy streamed on @tiktok_livefest and TikTok's global LIVE accounts, including @tiktoklive_us, per TikTok's [June 8 post](https://newsroom.tiktok.com/community-fest-2026-celebrates-connection-and-discovery-on-tiktok-live?lang=en). How Community Fest differs from LIVE Fest is in [LIVE Fest vs Community Fest](/blog/live-fest-vs-community-fest/). More on the Academy is in the [LIVE Fest 2026 guide for US creators](/blog/live-fest-2026-us-creators/). Who TikTok is featuring in its story videos is in [LIVE Fest 2026 creator stories](/blog/live-fest-2026-creator-stories/).
 
 > **Heads up** Winners are announced by TikTok. If an account you don't recognize posts LIVE Fest results before TikTok does, wait for TikTok's newsroom or your campaign page.
 {: .callout .warn}

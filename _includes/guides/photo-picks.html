@@ -24,6 +24,8 @@
 {%- assign gp_l = -1 -%}
 {%- assign gp_f = -1 -%}
 {%- assign gp_t = -1 -%}
+{%- assign gp_cs = -1 -%}
+{%- assign gp_au = -1 -%}
 {%- assign gp_i = -1 -%}
 {%- for gp_post in gp_ordered -%}
   {%- if gp_post.slug == "live-fest-2026-us-creators" -%}
@@ -49,6 +51,12 @@
   {%- endif -%}
   {%- if gp_post.slug == "tiktok-awards-us-2027-tiktok-live" -%}
     {%- assign gp_t = forloop.index0 -%}
+  {%- endif -%}
+  {%- if gp_post.slug == "live-fest-2026-creator-stories" -%}
+    {%- assign gp_cs = forloop.index0 -%}
+  {%- endif -%}
+  {%- if gp_post.slug == "tiktok-shop-australia-2027" -%}
+    {%- assign gp_au = forloop.index0 -%}
   {%- endif -%}
   {%- if gp_post.url == page.url -%}
     {%- assign gp_i = forloop.index0 -%}
@@ -96,6 +104,19 @@
   {%- if gp_i == gp_f -%}
     {%- assign gp_rank = gp_t -%}
   {%- elsif gp_i > gp_f and gp_i <= gp_t -%}
+    {%- assign gp_rank = gp_i | minus: 1 -%}
+  {%- endif -%}
+{%- endif -%}
+{%- comment -%}
+  live-fest-2026-creator-stories sorts before live-fest-vs-community-fest
+  and tiktok-shop-australia-2027, both already published on 2026-12-04.
+  Move this guide to just after the TikTok Shop Australia post so those
+  pages keep the photos they already have.
+{%- endcomment -%}
+{%- if gp_cs >= 0 and gp_au > gp_cs -%}
+  {%- if gp_i == gp_cs -%}
+    {%- assign gp_rank = gp_au -%}
+  {%- elsif gp_i > gp_cs and gp_i <= gp_au -%}
     {%- assign gp_rank = gp_i | minus: 1 -%}
   {%- endif -%}
 {%- endif -%}

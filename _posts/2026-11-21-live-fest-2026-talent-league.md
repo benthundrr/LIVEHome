@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Talent League Audition Requirements | THUNDRR"
 description: "LIVE Fest 2026 Talent League audition requirements for the Music, Dancing and Gaming tracks, plus Take the Stage, scoring and the dates TikTok has shown."
 summary: "Audition lines for Music, Dancing and Gaming, how Talent League scores, and what TikTok hasn't confirmed."
 date: 2026-11-21
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 icon: growth
 image: "/assets/img/og/live-fest-2026-talent-league.jpg"
 cover_title: "Talent League auditions"
@@ -40,7 +40,7 @@ Talent League sits inside a longer campaign. TikTok's November 11 [newsroom anno
 - **What comes next** Global finals, December 17 to 21
 {: .cards}
 
-TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) lists Talent League beside Fandom League, December 9 to 15, but leaves the Talent League date line empty. TikTok hasn't published exact Talent League dates on that page, so treat your campaign page as the source. Every other date is in the [TikTok LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/).
+TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) lists Talent League beside Fandom League, December 9 to 15, but leaves the Talent League date line empty. TikTok hasn't published exact Talent League dates on that page, so treat your campaign page as the source. Every other date is in the [TikTok LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/). How Talent League differs from Fandom League is in [Fandom League vs Talent League](/blog/live-fest-fandom-vs-talent-league/).
 
 ## Audition requirements for each track
 
