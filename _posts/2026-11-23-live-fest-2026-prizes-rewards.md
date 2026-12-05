@@ -44,7 +44,7 @@ TikTok hasn't published any prize amounts. Confirm on your campaign page what ap
 
 TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) tells creators to join the world's best creators and compete for the highest honors and red carpet fame. It describes the global finals, December 17 to 21, as the ultimate stage where creators compete to be crowned Creator of 2026.
 
-TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, with in-app competitions through the end of December. TikTok Japan's November 13 [announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. Both say the campaign builds to a global gala in Tokyo in 2027.
+TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, with in-app competitions through the end of December. TikTok Japan's November 13 [announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. Both say the campaign builds to a global gala in Tokyo in 2027.
 
 Regional events come first. TikTok says they begin in January 2027 across Southeast Asia, Latin America, Europe and the United States.
 

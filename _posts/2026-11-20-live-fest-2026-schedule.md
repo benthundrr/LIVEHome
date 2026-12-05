@@ -17,7 +17,7 @@ takeaways:
   - "The day-by-day round calendar and the Bonus Hour time are on the campaign page in the TikTok app."
 faq:
   - q: "When is TikTok LIVE Fest 2026?"
-    a: "TikTok's November 11 announcement says the campaign began November 9, with in-app competitions through the end of December. TikTok's LIVE Fest page dates Power League November 20 to December 6, Fandom League December 9 to 15 and global finals December 17 to 21."
+    a: "TikTok's November 13 announcement says the campaign began November 9, with in-app competitions through the end of December. TikTok's LIVE Fest page dates Power League November 20 to December 6, Fandom League December 9 to 15 and global finals December 17 to 21."
   - q: "When does the LIVE Fest 2026 Power League end?"
     a: "TikTok's LIVE Fest page lists Power League from November 20 to December 6, 2026. The dates for each round inside it are on the campaign page in the app."
   - q: "When are the LIVE Fest 2026 global finals?"
@@ -30,21 +30,21 @@ faq:
 
 ## LIVE Fest 2026 at a glance
 
-TikTok LIVE Fest 2026 is TikTok's year-end LIVE campaign. TikTok's November 11 announcement, [The Journey to the Global Stage Begins](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en), calls it TikTok LIVE's flagship annual celebration. Community Fest is a separate summer campaign; see [LIVE Fest vs Community Fest](/blog/live-fest-vs-community-fest/).
+TikTok LIVE Fest 2026 is TikTok's year-end LIVE campaign. TikTok's November 13 announcement, [The Journey to the Global Stage Begins](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en), calls it TikTok LIVE's flagship annual celebration. Community Fest is a separate summer campaign; see [LIVE Fest vs Community Fest](/blog/live-fest-vs-community-fest/).
 
 These are the dates TikTok has published so far, and where each one comes from. What each stage and term means is in the [LIVE Fest 2026 glossary](/blog/live-fest-2026-glossary/).
 
 | Stage | Dates | Source |
 |---|---|---|
 | Sign-up round | November 6 to 19, 2026 | TikTok's in-app sign-up video |
-| Campaign start | November 9, 2026 | TikTok's November 11 newsroom announcement |
+| Campaign start | November 9, 2026 | TikTok's November 13 newsroom announcement |
 | Power League | November 20 to December 6, 2026 | [tiktok.com/livefest](https://www.tiktok.com/livefest) |
 | Fandom League | December 9 to 15, 2026 | tiktok.com/livefest |
 | Talent League | Listed in the December 9 to 15 block, with no date line of its own | tiktok.com/livefest |
 | Global finals | December 17 to 21, 2026 | tiktok.com/livefest |
-| In-app competitions end | End of December 2026 | TikTok's November 11 newsroom announcement |
-| Regional events | From January 2027 | TikTok's November 11 newsroom announcement |
-| Global gala | Tokyo, Japan, in 2027 | TikTok's November 11 newsroom announcement |
+| In-app competitions end | End of December 2026 | TikTok's November 13 newsroom announcement |
+| Regional events | From January 2027 | TikTok's November 13 newsroom announcement |
+| Global gala | Tokyo, Japan, in 2027 | TikTok's November 13 newsroom announcement |
 
 > **Tip** The public page is the overview. The campaign page in your TikTok app shows your track, your rounds and the Event Rules for your region, so check it before you plan a week.
 {: .callout .tip}
@@ -67,7 +67,7 @@ How scoring works in each league is covered in [how LIVE Fest 2026 points and ra
 
 ## November 6 or November 9?
 
-You'll see two start dates, and both come from TikTok. TikTok's November 11 newsroom announcement says this year's campaign begins on November 9. TikTok's Japan press announcement, issued November 13, says the in-app ranking event opened on November 6.
+You'll see two start dates, and both come from TikTok. TikTok's November 13 newsroom announcement says this year's campaign begins on November 9. TikTok's Japan press announcement, issued November 13, says the in-app ranking event opened on November 6.
 
 The in-app sign-up video lines up with November 6. It says the sign-up round ran from November 6 to 19 and that the leagues open on November 20. TikTok's Event Rules also say the Talent League audition started on November 6.
 

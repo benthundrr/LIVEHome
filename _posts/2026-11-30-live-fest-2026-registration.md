@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Registration: Join Late | THUNDRR"
 description: "How to register for TikTok LIVE Fest 2026 after the sign-up round, what a late sign-up still lets you enter in December, and what TikTok hasn't confirmed."
 summary: "Where to sign up now, what you can still enter in December, and what a late sign-up gives up."
 date: 2026-11-30
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 icon: schedule
 image: "/assets/img/og/live-fest-2026-registration.jpg"
 cover_title: "Join LIVE Fest late"
@@ -47,7 +47,7 @@ What LIVE Fest is, and how the whole campaign fits together, is in the [TikTok L
 The steps are the same as on day one. TikTok's Event Rules say eligible creators sign up by tapping I'm in on the campaign page, and they tell everyone to use the latest app version, because an older version may miss Event features, effects or points.
 
 1. **Update TikTok** Install the latest version of the app before you sign up.
-2. **Check that you're eligible** You need to be 18 or older (19 in South Korea), meet TikTok's [LIVE requirements](/blog/tiktok-live-requirements/), live in a listed region and use a personal account.
+2. **Check that you're eligible** You need to be 18 or older (19 in South Korea), meet TikTok's [LIVE requirements](/blog/tiktok-live-requirements/), live in a listed region and use a personal account. Can't join? See [why you can't join LIVE Fest](/blog/why-cant-i-join-live-fest/).
 3. **Open the campaign page** Find LIVE Fest in the app. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) shows the public dates.
 4. **Tap I'm in** This is your registration. There's no separate form or fee.
 5. **Read your page** Your league, track and round dates are on the campaign page, along with the point rates. Confirm every rate there.
@@ -60,7 +60,7 @@ TikTok's rules leave out business, organization, e-commerce promotion and govern
 
 ## What a late sign-up gives up
 
-The sign-up round is over. TikTok's in-app sign-up video dates it November 6 to 19, 2026, with the leagues opening November 20. TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
+The sign-up round is over. TikTok's in-app sign-up video dates it November 6 to 19, 2026, with the leagues opening November 20. TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
 
 During that round, sign-up missions awarded early points. TikTok's Event Rules say those points carry into the overall Power League leaderboard one-to-one, and that creators who skip sign-up don't receive them. Confirm on your campaign page.
 

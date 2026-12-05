@@ -33,7 +33,7 @@ faq:
 
 Your LIVE Fest 2026 rank is on the campaign page in the TikTok app. That page shows the track TikTok placed you in, the day-by-day dates for each round, and the leaderboards you're on.
 
-Power League runs November 20 to December 6, 2026, on TikTok's [LIVE Fest page](https://www.tiktok.com/livefest). TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
+Power League runs November 20 to December 6, 2026, on TikTok's [LIVE Fest page](https://www.tiktok.com/livefest). TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
 
 - **Where** The LIVE Fest campaign page in the TikTok app
 - **Which board** Your own round 1 track first, then the overall Power League board

@@ -40,7 +40,7 @@ When Power League closes, four things happen, based on what TikTok has published
 - **The next leagues open** Fandom League and Talent League sit in the December 9 to 15 block
 {: .cards}
 
-The campaign itself keeps going. TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says LIVE Fest 2026 began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. Both say in-app competitions run through the end of December.
+The campaign itself keeps going. TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says LIVE Fest 2026 began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. Both say in-app competitions run through the end of December.
 
 ## Final totals and the path to the global finals
 

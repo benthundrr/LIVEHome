@@ -5,7 +5,7 @@ seo_title: "How to Opt Out of TikTok LIVE Fest 2026 | THUNDRR"
 description: "How to opt out of TikTok LIVE Fest 2026, what happens to your points, rank and rewards when you do, and how rejoining works, per TikTok's own rules."
 summary: "Where the Opt Out link is, what leaves the boards when you use it, and what changes when you come back."
 date: 2026-11-29
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-05
 icon: safety
 image: "/assets/img/og/live-fest-opt-out.jpg"
 cover_title: "Opt out of LIVE Fest"
@@ -32,7 +32,7 @@ faq:
 
 You opt out of LIVE Fest on the campaign page in the TikTok app. TikTok's [Campaign Terms for US users](https://www.tiktok.com/legal/page/global/campaign-terms-conditions-us/en), last updated January 2026, say you can opt out of any campaign with the Opt Out link on its campaign page once the campaign has started.
 
-LIVE Fest 2026 has started. TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
+LIVE Fest 2026 has started. TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
 
 - **Where** The LIVE Fest campaign page in the TikTok app
 - **What leaves** Your points and rankings come off the boards until you rejoin
@@ -80,7 +80,7 @@ TikTok also hasn't said what happens if you're opted out when a round closes. Ti
 
 ## How to rejoin LIVE Fest
 
-TikTok's Event Rules describe rejoining for both creators and viewers. They don't name the button, so look on the same campaign page where you opted out.
+TikTok's Event Rules describe rejoining for both creators and viewers. They don't name the button, so look on the same campaign page where you opted out. Can't join? See [why you can't join LIVE Fest](/blog/why-cant-i-join-live-fest/).
 
 1. **Open the campaign page again** Start from LIVE Fest in the TikTok app.
 2. **Rejoin from the page** Use the option the page shows for coming back into the campaign.

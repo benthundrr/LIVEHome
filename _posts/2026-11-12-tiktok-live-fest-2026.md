@@ -22,7 +22,7 @@ faq:
   - q: "What is TikTok LIVE Fest 2026?"
     a: "It is TikTok LIVE's year-end celebration. Creators and viewers take part in in-app competitions through December, with regional events planned from January 2027 and a global gala in Tokyo after that."
   - q: "When is TikTok LIVE Fest 2026?"
-    a: "TikTok's sign-up video says the sign-up round runs November 6 to 19, and leagues open November 20. The public page dates Power League November 20 to December 6 and global finals December 17 to 21. A November 11 announcement says the campaign begins November 9. Use the dates on your campaign page."
+    a: "TikTok's sign-up video says the sign-up round runs November 6 to 19, and leagues open November 20. The public page dates Power League November 20 to December 6 and global finals December 17 to 21. A November 13 announcement says the campaign begins November 9. Use the dates on your campaign page."
   - q: "How do I sign up for LIVE Fest 2026?"
     a: "Update the TikTok app, open the LIVE Fest campaign page, and tap I'm in. Missions on that page can add early points that carry into the Power League leaderboard."
   - q: "Do I have to sign up to take part?"
@@ -43,7 +43,7 @@ TikTok LIVE Fest 2026 is TikTok's year-end celebration for LIVE creators and vie
 - [LIVE Fest rules](/blog/live-fest-2026-rules/)
 - [How rankings and scoring work](/blog/live-fest-2026-rankings/)
 
-TikTok's November 11, 2026 announcement describes it as the flagship celebration of the creativity, passion, and connections in the LIVE community. In-app competitions run through the end of December. Regional events begin in January 2027 across Southeast Asia, Latin America, Europe, and the United States, ahead of a global gala in Tokyo. Who TikTok is featuring in its launch videos is in [LIVE Fest 2026 creator stories](/blog/live-fest-2026-creator-stories/).
+TikTok's November 13, 2026 announcement describes it as the flagship celebration of the creativity, passion, and connections in the LIVE community. In-app competitions run through the end of December. Regional events begin in January 2027 across Southeast Asia, Latin America, Europe, and the United States, ahead of a global gala in Tokyo. Who TikTok is featuring in its launch videos is in [LIVE Fest 2026 creator stories](/blog/live-fest-2026-creator-stories/).
 
 The same page splits the wider FEST series into three ideas. LIVE Fest is "ending the year on a high," where creators compete for the highest honors. Community Fest is the stage for support and growth. Regional Fest is the local stage. Community Fest 2026 already ran as its own summer campaign: TikTok's [June newsroom post](https://newsroom.tiktok.com/community-fest-2026-celebrates-connection-and-discovery-on-tiktok-live?lang=en) set that in-app competition from June 11, wrapping in August.
 
@@ -56,20 +56,20 @@ How LIVE Fest differs from TikTok's summer Community Fest is in [LIVE Fest vs Co
 
 ## The dates TikTok has published
 
-Two TikTok sources give the calendar, and they do not use the same start date. The in-app sign-up video says the sign-up round runs from November 6 to 19, and that five leagues open on November 20. TikTok's November 11 announcement says this year's campaign begins on November 9, with in-app competitions through the end of December.
+Two TikTok sources give the calendar, and they do not use the same start date. The in-app sign-up video says the sign-up round runs from November 6 to 19, and that five leagues open on November 20. TikTok's November 13 announcement says this year's campaign begins on November 9, with in-app competitions through the end of December.
 
 The dates hard-coded on the public [LIVE Fest page](https://www.tiktok.com/livefest) are below. Talent League sits in the same schedule block as Fandom League and has no date line of its own. Crossover League appears in the in-app campaign and is not on that public schedule. If your campaign page shows a different window, follow the page.
 
 | Stage | Dates TikTok has published | Where it appears |
 |---|---|---|
 | Sign-up round | November 6 to 19, 2026 | In-app sign-up video |
-| Campaign start in the announcement | November 9, 2026 | TikTok's November 11 announcement |
+| Campaign start in the announcement | November 9, 2026 | TikTok's November 13 announcement |
 | Power League | November 20 to December 6, 2026 | tiktok.com/livefest |
 | Fandom League | December 9 to 15, 2026 | tiktok.com/livefest, and the Fandom video |
 | Talent League | Listed with the December 9 to 15 block | tiktok.com/livefest, with no separate date line |
 | Global finals | December 17 to 21, 2026 | tiktok.com/livefest |
-| Regional events | From January 2027 | TikTok's November 11 announcement |
-| Global gala | Tokyo, next year | TikTok's November 11 announcement |
+| Regional events | From January 2027 | TikTok's November 13 announcement |
+| Global gala | Tokyo, next year | TikTok's November 13 announcement |
 
 > **Tip** Open the campaign page in the TikTok app before you plan a week. That page has your track, your missions, and the Event Rules for your region.
 {: .callout .tip}
@@ -113,7 +113,7 @@ The public page is the overview. The campaign page is the rulebook for your acco
 
 Watching the leagues and the finals from that page is covered in [how to watch TikTok LIVE Fest 2026](/blog/how-to-watch-live-fest-2026/).
 
-TikTok is also bringing back the LIVE Fest Creator Academy in the United States, Vietnam, Indonesia, and Latin America. The November 11 announcement says those are creator-led LIVE sessions on going LIVE and building a community. Watch for them on TikTok LIVE and on [@tiktok_livefest](https://www.tiktok.com/@tiktok_livefest).
+TikTok is also bringing back the LIVE Fest Creator Academy in the United States, Vietnam, Indonesia, and Latin America. The November 13 announcement says those are creator-led LIVE sessions on going LIVE and building a community. Watch for them on TikTok LIVE and on [@tiktok_livefest](https://www.tiktok.com/@tiktok_livefest).
 
 > The campaign page in your app is the copy that applies to your account. The public site is the map.
 {: .pull}

@@ -32,7 +32,7 @@ faq:
 
 The final round of Power League is round 3. Creators who advanced from round 1 compete in the Legend, Crown and Rising tracks, and TikTok's Power League one-pager in the app says top creators from round 3 advance to the global finals.
 
-Power League runs November 20 to December 6, 2026, on TikTok's [LIVE Fest page](https://www.tiktok.com/livefest). TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
+Power League runs November 20 to December 6, 2026, on TikTok's [LIVE Fest page](https://www.tiktok.com/livefest). TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
 
 - **Which round** Round 3, the last of Power League's three rounds
 - **Who's in it** Creators in the Legend, Crown and Rising tracks

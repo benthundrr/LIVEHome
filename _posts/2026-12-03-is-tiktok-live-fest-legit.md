@@ -5,20 +5,20 @@ seo_title: "Is TikTok LIVE Fest Legit? How to Spot Scams | THUNDRR"
 description: "Yes, LIVE Fest is TikTok's own annual LIVE campaign. Here is how to tell real LIVE Fest messages from scams selling Votes, ranks or prize claims."
 summary: "LIVE Fest is run by TikTok. How to check a LIVE Fest message, what no one can sell you and how to report it."
 date: 2026-12-03
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 icon: safety
 image: "/assets/img/og/is-tiktok-live-fest-legit.jpg"
 cover_title: "Is LIVE Fest legit?"
 quick_answer: "Yes. TikTok LIVE Fest is TikTok's own annual LIVE campaign, announced in TikTok's newsroom, with in-app competitions running through the end of December 2026 and a global gala in Tokyo in 2027. You sign up by tapping I'm in on the campaign page in the TikTok app, and TikTok's rules say Votes can't be moved between accounts and TikTok settles the points. Treat any message that sells Votes, points or a rank, asks for your password or code, or sends you to a link to claim a prize as a likely scam, and check your campaign page and TikTok inbox instead."
 takeaways:
-  - "LIVE Fest is TikTok's own annual LIVE campaign. TikTok's newsroom announced the 2026 edition on November 11, and TikTok's LIVE Fest page lists the league dates."
+  - "LIVE Fest is TikTok's own annual LIVE campaign. TikTok's newsroom announced the 2026 edition on November 13, and TikTok's LIVE Fest page lists the league dates."
   - "Signing up happens on your own campaign page in the TikTok app, where you tap I'm in."
   - "TikTok's rules say Votes can't be moved between accounts and TikTok settles final points after each module ends, so nobody can sell you Votes, points or a rank."
   - "TikTok says scammers create a false sense of urgency, and its phishing help page says TikTok will never ask for your password or multifactor code."
   - "To report a scam, press and hold on the content, tap Report and choose fraud and scams."
 faq:
   - q: "Is TikTok LIVE Fest real?"
-    a: "Yes. TikTok calls LIVE Fest TikTok LIVE's flagship annual celebration. Its November 11, 2026 newsroom post says the campaign began November 9, with in-app competitions through the end of December and a global gala in Tokyo, Japan in 2027."
+    a: "Yes. TikTok calls LIVE Fest TikTok LIVE's flagship annual celebration. Its November 13, 2026 newsroom post says the campaign began November 9, with in-app competitions through the end of December and a global gala in Tokyo, Japan in 2027."
   - q: "Can I buy LIVE Fest Votes?"
     a: "Viewers collect Votes from missions on the campaign page, and some missions involve sending a Gift or a Coin recharge in the TikTok app. TikTok's rules say Votes can't be moved between accounts, so a person offering to sell or send you Votes from their account isn't something the rules allow for."
   - q: "Can someone promise me a LIVE Fest rank or a spot in Tokyo?"
@@ -31,7 +31,7 @@ faq:
 
 ## The short answer
 
-Yes. TikTok LIVE Fest is TikTok's own campaign. TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) calls it TikTok LIVE's flagship annual celebration and says the 2026 campaign began November 9, with in-app competitions through the end of December.
+Yes. TikTok LIVE Fest is TikTok's own campaign. TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) calls it TikTok LIVE's flagship annual celebration and says the 2026 campaign began November 9, with in-app competitions through the end of December.
 
 TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) gives November 6 as the date the in-app ranking event opened. Both say the campaign ends in a global gala in Tokyo, Japan in 2027, after regional events from January 2027.
 
@@ -55,7 +55,7 @@ TikTok's newsroom tells creators and fans to keep an eye on TikTok LIVE and [tik
 | [TikTok Newsroom](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) | Launch news and, in past years, the winners recap |
 | Your TikTok inbox | Notices about your account, such as an eligibility warning with a way to appeal |
 
-TikTok's [Safety Center](https://www.tiktok.com/safety/en/scams) gives the same advice for anything that looks off: check with the original source, and reach a website by searching for it rather than tapping an unknown link.
+TikTok's [Safety Center](https://www.tiktok.com/safety/en/scams) gives the same advice for anything that looks off: check with the original source, and reach a website by searching for it rather than tapping an unknown link. Can't join? See [why you can't join LIVE Fest](/blog/why-cant-i-join-live-fest/).
 
 > **Tip** If a message about LIVE Fest arrives anywhere else, open the campaign page in the TikTok app and look for the same thing there before you act on it.
 {: .callout .tip}

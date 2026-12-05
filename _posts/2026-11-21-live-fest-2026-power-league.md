@@ -39,7 +39,7 @@ It's built on points. Your viewers' Gifts and Votes turn into points, and TikTok
 - **What comes next** Global finals, December 17 to 21
 {: .cards}
 
-Power League sits inside a longer campaign. TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok's Japan announcement says the in-app ranking event opened November 6. Every date is in the [TikTok LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/).
+Power League sits inside a longer campaign. TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok's Japan announcement says the in-app ranking event opened November 6. Every date is in the [TikTok LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/).
 
 ## How TikTok places you in a round 1 track
 

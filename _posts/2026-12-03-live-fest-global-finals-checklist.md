@@ -33,7 +33,7 @@ faq:
 
 The global finals are the last in-app stage of TikTok LIVE Fest 2026. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) dates them from December 17 to 21, 2026, and calls them the ultimate stage where creators compete to be crowned Creator of 2026.
 
-TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, and TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. Both say in-app competitions run through the end of December.
+TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, and TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. Both say in-app competitions run through the end of December.
 
 - **Dates** December 17 to 21, 2026, in the app
 - **Who's there** Top creators from Power League, Fandom League and Talent League

@@ -38,7 +38,7 @@ LIVE Fest 2026 ends in two stages. First come the global finals inside the TikTo
 - **Gala date and venue** Not announced yet
 {: .cards}
 
-TikTok's November 11 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9. TikTok Japan's November 13 announcement says the in-app ranking event opened November 6. Both say in-app competitions run through the end of December.
+TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9. TikTok Japan's November 13 announcement says the in-app ranking event opened November 6. Both say in-app competitions run through the end of December.
 
 ## The global finals, December 17 to 21
 
