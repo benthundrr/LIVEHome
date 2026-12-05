@@ -5,7 +5,7 @@ seo_title: "Is TikTok LIVE Fest Worth It for Small Creators? (2026) | THUNDRR"
 description: "Is TikTok LIVE Fest 2026 worth joining with a small audience? How TikTok groups creators, which leagues fit smaller accounts, and what you can realistically get."
 summary: "How TikTok groups creators by size, which leagues suit a smaller account, and what joining can and can't do for you."
 date: 2026-11-25
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-05
 icon: growth
 image: "/assets/img/og/live-fest-2026-small-creators.jpg"
 cover_title: "LIVE Fest for small creators"
@@ -88,7 +88,7 @@ Be honest with yourself about the goal. For most small creators, the real wins c
 
 The bigger honors are for the top of each board. TikTok's LIVE Fest page says the global finals, December 17 to 21, crown the Creator of 2026, and TikTok says the campaign ends with a gala in Tokyo in 2027. The in-app rules say nobody is guaranteed an invitation. What each reward means is in [LIVE Fest 2026 prizes and rewards](/blog/live-fest-2026-prizes-rewards/).
 
-TikTok is also bringing back the LIVE Fest Creator Academy in the United States, Vietnam, Indonesia and Latin America, with creator-led LIVE sessions to help creators prepare. That's useful at any size.
+TikTok is also bringing back the LIVE Fest Creator Academy in the United States, Vietnam, Indonesia and Latin America, with creator-led LIVE sessions to help creators prepare. That's useful at any size. Who TikTok is featuring, and how their LIVEs started small, is in [LIVE Fest 2026 creator stories](/blog/live-fest-2026-creator-stories/).
 
 ## When LIVE Fest isn't worth it
 

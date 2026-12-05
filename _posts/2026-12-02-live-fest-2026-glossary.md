@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Glossary: Every Term Explained | THUNDRR"
 description: "What tracks, rounds, modules, Votes, FEST Gifts, Double Blast, Bonus Hour and Take the Stage mean in TikTok LIVE Fest 2026, in plain words."
 summary: "Plain definitions for the leagues, tracks, points, bonuses and boards you see on the LIVE Fest campaign page."
 date: 2026-12-02
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-05
 icon: schedule
 image: "/assets/img/og/live-fest-2026-glossary.jpg"
 cover_title: "LIVE Fest glossary"
@@ -26,7 +26,7 @@ faq:
   - q: "What is Creator of 2026?"
     a: "TikTok's LIVE Fest page says the global finals, December 17 to 21, crown the Creator of 2026. TikTok hasn't published more detail about the title outside the app."
   - q: "What is the difference between LIVE Fest and Community Fest?"
-    a: "They are separate TikTok LIVE campaigns. Community Fest 2026 was TikTok's summer LIVE campaign, and LIVE Fest 2026 is the year-end campaign that leads to a global gala in Tokyo in 2027."
+    a: "They are separate TikTok LIVE campaigns. Community Fest 2026 was TikTok's summer LIVE campaign, and LIVE Fest 2026 is the year-end campaign that leads to a global gala in Tokyo in 2027. See [LIVE Fest vs Community Fest](/blog/live-fest-vs-community-fest/)."
 ---
 
 ## The short answer

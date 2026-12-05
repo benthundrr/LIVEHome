@@ -43,7 +43,7 @@ TikTok LIVE Fest 2026 is TikTok's year-end celebration for LIVE creators and vie
 - [LIVE Fest rules](/blog/live-fest-2026-rules/)
 - [How rankings and scoring work](/blog/live-fest-2026-rankings/)
 
-TikTok's November 11, 2026 announcement describes it as the flagship celebration of the creativity, passion, and connections in the LIVE community. In-app competitions run through the end of December. Regional events begin in January 2027 across Southeast Asia, Latin America, Europe, and the United States, ahead of a global gala in Tokyo.
+TikTok's November 11, 2026 announcement describes it as the flagship celebration of the creativity, passion, and connections in the LIVE community. In-app competitions run through the end of December. Regional events begin in January 2027 across Southeast Asia, Latin America, Europe, and the United States, ahead of a global gala in Tokyo. Who TikTok is featuring in its launch videos is in [LIVE Fest 2026 creator stories](/blog/live-fest-2026-creator-stories/).
 
 The same page splits the wider FEST series into three ideas. LIVE Fest is "ending the year on a high," where creators compete for the highest honors. Community Fest is the stage for support and growth. Regional Fest is the local stage. Community Fest 2026 already ran as its own summer campaign: TikTok's [June newsroom post](https://newsroom.tiktok.com/community-fest-2026-celebrates-connection-and-discovery-on-tiktok-live?lang=en) set that in-app competition from June 11, wrapping in August.
 
