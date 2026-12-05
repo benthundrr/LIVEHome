@@ -1,11 +1,11 @@
 ---
 title: "What TikTok LIVE Fest 2026 is and how to join"
 accent: "how to join"
-seo_title: "TikTok LIVE Fest 2026: How It Works and Every League | THUNDRR"
-description: "How TikTok LIVE Fest 2026 works: the dates TikTok has published, how to sign up, what each league scores and how the Global Finals fit in."
+seo_title: "How Does TikTok LIVE Fest Work? 2026 Guide to Every League | THUNDRR"
+description: "How TikTok LIVE Fest 2026 works, step by step: the dates TikTok has published, how to sign up, how each league scores and how the Global Finals fit in."
 summary: "When LIVE Fest 2026 is, how to join, and what each league covers."
 date: 2026-11-12
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 icon: schedule
 cover_frame: f07
 image: "/assets/img/og/tiktok-live-fest-2026.jpg"
@@ -17,6 +17,8 @@ takeaways:
   - "Point values, your track, and the full Event Rules are on the campaign page in the TikTok app."
   - "No agency can promise a LIVE Fest rank. TikTok runs the leaderboards."
 faq:
+  - q: "How does TikTok LIVE Fest work?"
+    a: "Eligible creators sign up by tapping I'm in on the campaign page, and signing up awards early points that carry into the Power League leaderboard, while creators who miss sign-up can still take part without those early points. Leagues then open, each with its own path: Power League is where creators race to climb the rankings, Fandom League is where creators connect with their viewers, Talent League is where creators showcase their talents, and Crossover League counts posts, LIVEs, followers, likes, Gifts, and Fan Club members toward points. Top-ranking creators from Power League, Fandom League, and Talent League can compete in the Global Finals, and TikTok scores the campaign using the point values and Event Rules on the campaign page."
   - q: "What is TikTok LIVE Fest 2026?"
     a: "It is TikTok LIVE's year-end celebration. Creators and viewers take part in in-app competitions through December, with regional events planned from January 2027 and a global gala in Tokyo after that."
   - q: "When is TikTok LIVE Fest 2026?"
