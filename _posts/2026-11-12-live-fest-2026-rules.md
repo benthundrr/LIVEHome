@@ -1,14 +1,15 @@
 ---
 title: "LIVE Fest 2026 eligibility, prizes, and rules"
 accent: "and rules"
-seo_title: "LIVE Fest 2026 Rules and Eligibility | THUNDRR"
-description: "Who can enter LIVE Fest 2026, how fans send Votes, which rewards TikTok describes, and what can remove you from the campaign."
+seo_title: "TikTok LIVE Fest 2026 Rules: Who Can Enter | THUNDRR"
+description: "LIVE Fest 2026 rules: 18+ (19 in Korea), the regions on TikTok's list, accounts that can't enter, how Votes and Gifts score and what gets you removed."
 summary: "Eligibility, fan Votes, rewards, and the conduct rules TikTok published."
 date: 2026-11-12
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 icon: safety
 cover_frame: f06
 image: "/assets/img/og/live-fest-2026-rules.jpg"
+quick_answer: "To enter TikTok LIVE Fest 2026 you must be at least 18, or 19 in Korea, already meet TikTok's requirements to go LIVE, live in a region on the Event Rules list and use a personal account, not a Business, Organizational or government account. TikTok can remove you for breaking the Event Rules, faking engagement with bots or plugins, or taking part with more than one account."
 takeaways:
   - "You must be 18, or 19 in Korea, live in a listed region, and keep an eligible personal account."
   - "Fans collect Votes from missions and send them manually. One Vote equals one point."
@@ -31,6 +32,8 @@ faq:
 ## Who can take part
 
 TikTok's Event Rules say LIVE Fest 2026 is a celebration for LIVE creators and viewers, and that taking part means you agree to those rules. Eligibility is a checklist. Meeting it still does not guarantee a place: TikTok can deny or end access if it reasonably believes you broke the rules.
+
+For LIVE Fest 2026 Gifts, see [how FEST Gifts and Vault Gifts count](/blog/live-fest-2026-gifts/).
 
 You are eligible only if all of these are true:
 

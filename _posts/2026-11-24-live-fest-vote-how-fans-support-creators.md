@@ -1,14 +1,15 @@
 ---
 title: "How fans vote and support a creator in LIVE Fest 2026"
 accent: "in LIVE Fest 2026"
-seo_title: "How to Vote in TikTok LIVE Fest 2026: A Fan Guide | THUNDRR"
-description: "How to vote in TikTok LIVE Fest 2026: how fans collect Votes from missions, send them by hand, and when FEST Gifts and Vault Gifts count for more."
+seo_title: "What Are Fest Votes on TikTok? How to Vote in LIVE Fest"
+description: "Fest Votes are points fans collect from missions in the TikTok app and send to a LIVE Fest 2026 creator by hand. 1 Vote = 1 point. How to send them."
 summary: "A guide creators can share: how to collect Votes, send them, and support a creator with Gifts."
 date: 2026-11-24
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 icon: gift
 image: "/assets/img/og/live-fest-vote-how-fans-support-creators.jpg"
 cover_title: "Vote in LIVE Fest 2026"
+quick_answer: "Fest Votes are what fans collect by completing missions on the LIVE Fest campaign page in the TikTok app and then send by hand to the creator they support; TikTok's Event Rules count 1 Vote as 1 point, and a Vote that isn't sent adds nothing. Gifts also count, and FEST Gifts and Vault Gifts score double in TikTok's Power League video."
 takeaways:
   - "Fans collect Votes by completing missions in the TikTok app, then send them to a creator by hand. A Vote that isn't sent adds nothing."
   - "TikTok's Event Rules say 1 Vote = 1 point for the creator you send it to. Confirm on your campaign page."
@@ -31,6 +32,8 @@ faq:
 ## The short answer
 
 Fans support a creator in LIVE Fest 2026 in two ways: Votes and Gifts. Votes come from missions in the TikTok app. Gifts come from Coins. Both turn into points for the creator, and TikTok ranks creators on those points.
+
+Still signing up? See [LIVE Fest 2026 registration: how to join late](/blog/live-fest-2026-registration/).
 
 - **Votes** Collected from in-app missions and sent by hand. 1 Vote = 1 point, per TikTok's Event Rules
 - **Gifts** Regular Gifts are 1 Coin = 1 point in TikTok's Power League video

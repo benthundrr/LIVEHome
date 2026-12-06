@@ -1,15 +1,15 @@
 ---
 title: "What TikTok LIVE Fest 2026 is and how to join"
 accent: "how to join"
-seo_title: "How Does TikTok LIVE Fest Work? 2026 Guide to Every League | THUNDRR"
-description: "How TikTok LIVE Fest 2026 works, step by step: the dates TikTok has published, how to sign up, how each league scores and how the Global Finals fit in."
+seo_title: "What Is TikTok LIVE Fest 2026? Dates and How to Join"
+description: "What TikTok LIVE Fest 2026 is, when it ends (global finals Dec 17-21), how to sign up with I'm in, even late, and how each league scores points."
 summary: "When LIVE Fest 2026 is, how to join, and what each league covers."
 date: 2026-11-12
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 icon: schedule
 cover_frame: f07
 image: "/assets/img/og/tiktok-live-fest-2026.jpg"
-quick_answer: "TikTok LIVE Fest 2026 is TikTok's flagship year-end celebration of LIVE creators and their communities, with in-app competitions through the end of December. The public LIVE Fest page dates Power League from November 20 to December 6 and the global finals from December 17 to December 21. Creators sign up with I'm in on the campaign page, and missing that window still allows entry, without the early points."
+quick_answer: "TikTok LIVE Fest 2026 is TikTok's flagship year-end celebration of LIVE creators and their communities, with in-app competitions through the end of December. It ends with the global finals, which TikTok's LIVE Fest page dates December 17 to 21. The public LIVE Fest page dates Power League from November 20 to December 6 and the global finals from December 17 to December 21. Creators sign up with I'm in on the campaign page, and missing that window still allows entry, without the early points."
 takeaways:
   - "TikTok calls LIVE Fest 2026 its flagship year-end celebration of LIVE creators and their communities."
   - "The public LIVE Fest page dates Power League from November 20 to December 6, and global finals from December 17 to December 21."
@@ -37,6 +37,7 @@ TikTok LIVE Fest 2026 is TikTok's year-end celebration for LIVE creators and vie
 
 ### More LIVE Fest 2026 guides
 
+- [LIVE Fest 2026 registration: how to join late](/blog/live-fest-2026-registration/)
 - [LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/)
 - [How to get more points in LIVE Fest](/blog/how-to-get-more-points-live-fest/)
 - [Power League tracks and rounds](/blog/live-fest-2026-power-league/)

@@ -1,14 +1,14 @@
 ---
 title: "TikTok LIVE requirements 2026: age, followers and access"
 accent: "followers and access"
-seo_title: "Can Anyone Go LIVE on TikTok? 2026 Follower and Age Rules | THUNDRR"
-description: "Not everyone can go LIVE on TikTok. See the 2026 follower and age rules, if 50 or 100 followers is enough, regional differences, and fixes for a missing LIVE button."
+seo_title: "How Many Followers to Go LIVE on TikTok in 2026? | THUNDRR"
+description: "TikTok lists 1,000 followers and age 18 to go LIVE, but the count varies by region. How to check yours, get LIVE Studio access and fix a missing button."
 summary: "What TikTok requires to go LIVE, what LIVE Gifts add, and why the LIVE button might be missing."
 date: 2026-11-17
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 icon: safety
 image: "/assets/img/og/tiktok-live-requirements.jpg"
-quick_answer: "TikTok's Help Center lists 1,000 followers and a minimum age of 18 to go LIVE, and notes that the follower number may vary across regions. LIVE also has to be available where you live, and your account needs to follow TikTok's Community Guidelines. To turn on LIVE Gifts, TikTok also asks for an account in good standing in a supported location, and an age of 18 or older, or 19 in South Korea."
+quick_answer: "You need 1,000 followers to go LIVE on TikTok, according to TikTok's Help Center, and you must be at least 18; TikTok notes the follower number may vary across regions. LIVE also has to be available where you live, and your account needs to follow TikTok's Community Guidelines. To turn on LIVE Gifts, TikTok also asks for an account in good standing in a supported location, and an age of 18 or older, or 19 in South Korea."
 takeaways:
   - "TikTok says you must be at least 18 to go LIVE, and it may ask you to confirm your age first."
   - "TikTok's Help Center lists 1,000 followers to go LIVE, and says that number may vary across regions."

@@ -1,14 +1,15 @@
 ---
 title: "LIVE Fest points not counting? What TikTok's rules say"
 accent: "TikTok's rules say"
-seo_title: "LIVE Fest Points Not Counting? Why and What to Do | THUNDRR"
-description: "LIVE Fest 2026 points missing or lower than expected? The reasons in TikTok's Event Rules, from unsent Votes to Double Blast timing, and what to check."
+seo_title: "LIVE Fest Points Not Counting or Missing? What to Check"
+description: "LIVE Fest 2026 points missing or low? Totals aren't final until TikTok confirms them. Check for unsent Votes, Double Blast timing and the Fandom Gift cap."
 summary: "The reasons TikTok's own rules give for points that don't show up, and what to check on your campaign page."
 date: 2026-11-25
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 icon: safety
 image: "/assets/img/og/live-fest-points-not-counting.jpg"
 cover_title: "LIVE Fest points not counting?"
+quick_answer: "LIVE Fest points that look missing often aren't final yet: TikTok's Event Rules say leaderboard points may contain errors and TikTok confirms final totals after each module ends. The common causes on TikTok's own pages are Votes that were never sent, Double Blast overlapping Bonus Hour, and the Fandom League Gift cap."
 takeaways:
   - "TikTok's rules say leaderboard points can contain errors, and TikTok confirms the final totals after each module ends. A number that looks off mid-round may still change."
   - "Votes only count when a viewer sends them by hand, at 1 Vote = 1 point. Votes sitting unused add nothing."
