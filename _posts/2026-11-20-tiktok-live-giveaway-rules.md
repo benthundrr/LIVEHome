@@ -11,15 +11,15 @@ image: "/assets/img/og/tiktok-live-giveaway-rules.jpg"
 quick_answer: "Yes, you can run a giveaway on a US TikTok Shop LIVE if it uses TikTok Shop's LIVE Giveaway feature, is free to enter and states its terms clearly. TikTok's creator guide, published November 17, 2026, says a free giveaway has to use TikTok Shop's LIVE Giveaway feature, be free to enter, offer an item under the value limit in that guide and state the terms clearly. Cash, gift cards, and a wheel, lucky draw, dice game or other randomizer to pick a winner, gift or product are not allowed. TikTok says content that breaks these rules may face content removal or account restrictions."
 takeaways:
   - "On November 17, 2026, TikTok Shop US published a creator guide on giveaways and promotional claims in TikTok Shop LIVEs and short videos."
-  - "Free giveaways must use TikTok Shop's official LIVE Giveaway feature, be free to enter, offer an item valued below $500 and have clearly stated terms."
-  - "No cash, no gift cards, and no wheel, lucky draw, dice game or unofficial randomizer to pick a winner, gift or product."
-  - "A free gift with purchase must go to every qualifying customer, appear in the product listing and stay below $500 in total value."
+  - "Free giveaways must use TikTok Shop's LIVE Giveaway feature, be free to enter, offer an item under the value limit in TikTok's guide and have clearly stated terms."
+  - "No cash, no gift cards, and no wheel, lucky draw, dice game or other randomizer to pick a winner, gift or product."
+  - "A free gift with purchase must go to every qualifying customer, appear in the product listing and stay under the value limit in TikTok's guide."
   - "TikTok says content that breaks these rules may face content removal or account restrictions."
 faq:
   - q: "Can you do a giveaway on TikTok LIVE?"
     a: "Yes, on US TikTok Shop LIVEs. TikTok's guide says to keep it free to enter, use TikTok Shop's LIVE Giveaway feature, offer an item under the value limit in TikTok's guide and state the terms clearly. Cash and gift cards aren't allowed."
   - q: "Can I use a spin wheel or lucky draw on TikTok LIVE?"
-    a: "No. TikTok's guide says not to add a separate wheel, lucky draw, game or unofficial randomizer to select a winner, gift or product, and not to use gambling-style setups even when viewers don't pay or win anything."
+    a: "No. TikTok's guide says not to add a separate wheel, lucky draw, game or other randomizer to select a winner, gift or product, and not to use gambling-style setups even when viewers don't pay or win anything."
   - q: "Can viewers buy something for a chance to win?"
     a: "No. TikTok says not to connect a purchase or payment to a raffle, lucky draw, wheel or mystery prize. A purchase-based gift has to go to every qualifying customer."
   - q: "Can I say a buyer 'wins' a free gift?"
@@ -34,7 +34,7 @@ TikTok Shop US has published a new guide for creators, [Giveaways and Promotiona
 
 TikTok says the guide helps creators tell permitted giveaways apart from prohibited games of chance in US TikTok Shop LIVEs and short videos. It also covers purchase-based incentives, randomized rewards and unsupported claims.
 
-The headline for LIVE creators is simple. Giveaways go through TikTok Shop's official LIVE Giveaway feature, and anything that looks like gambling stays off your LIVE.
+The headline for LIVE creators is simple. Giveaways go through TikTok Shop's LIVE Giveaway feature, and anything that looks like gambling stays off your LIVE.
 
 ## Who it affects
 
@@ -54,8 +54,8 @@ TikTok says content that breaks these rules may be subject to enforcement action
 
 | Format | What TikTok says |
 |---|---|
-| Free giveaway | Free to enter, official LIVE Giveaway feature, item valued below $500, clear terms |
-| Free gift with purchase | Guaranteed for every qualifying customer, shown in the product listing, total value below $500 |
+| Free giveaway | Free to enter, TikTok Shop's LIVE Giveaway feature, item under the value limit in TikTok's guide, clear terms |
+| Free gift with purchase | For every qualifying customer, shown in the product listing, total value under the value limit in TikTok's guide |
 | Cash or gift cards | Not allowed in either format |
 | Wheels, lucky draws, dice, randomizers | Not allowed to pick a winner, gift or product |
 | Pay or buy for a chance to win | Not allowed |
@@ -80,7 +80,7 @@ TikTok also says creators should check with the seller that the listing and prom
 ## What LIVE creators should do now
 
 1. **Drop the wheel** Retire any spin wheel, lucky draw, dice game or randomizer app you use to pick winners or gifts.
-2. **Use the official feature** Run free giveaways only through TikTok Shop's LIVE Giveaway feature, free to enter and under $500.
+2. **Use TikTok Shop's LIVE Giveaway feature** Run free giveaways only through TikTok Shop's LIVE Giveaway feature, free to enter and under the value limit in TikTok's guide.
 3. **Rewrite your scripts** Swap "win" and "chance" wording for plain, guaranteed wording that matches the listed offer.
 4. **Add on-screen terms** For gifts with purchase, show the timing, limits, eligibility and start and end time on screen.
 5. **Confirm with the seller** Check the listing and promotion setup before you go LIVE.
