@@ -1,16 +1,16 @@
 ---
 title: "TikTok LIVE Fest 2026 schedule and key dates"
 accent: "and key dates"
-seo_title: "TikTok LIVE Fest 2026 Schedule and Dates | THUNDRR"
-description: "Every TikTok LIVE Fest 2026 date TikTok has published, from sign-up to Power League, Fandom League and global finals, plus the dates still unannounced."
+seo_title: "TikTok LIVE Fest 2026 Schedule: Dates, Finals, Tokyo Gala"
+description: "When TikTok LIVE Fest 2026 ends: Fandom League Dec 9-15, global finals Dec 17-21, then regional events from January 2027 and a global gala in Tokyo."
 summary: "Every LIVE Fest 2026 date TikTok has published so far, and the ones it hasn't announced yet."
 date: 2026-11-20
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 icon: schedule
 image: "/assets/img/og/live-fest-2026-schedule.jpg"
-quick_answer: "TikTok's LIVE Fest page dates Power League from November 20 to December 6, 2026, Fandom League from December 9 to 15, and the global finals from December 17 to 21. TikTok's newsroom says the campaign began November 9, and TikTok's Japan announcement says the in-app ranking event opened November 6. Regional events start in January 2027, ahead of a global gala in Tokyo, and the gala date is not announced."
+quick_answer: "TikTok LIVE Fest 2026 ends with the global finals on December 17 to 21, after Fandom League on December 9 to 15. Power League ran from November 20 to December 6. TikTok's newsroom says the campaign began November 9, and TikTok's Japan announcement says the in-app ranking event opened November 6. Regional events start in January 2027, ahead of a global gala in Tokyo, and the gala date is not announced."
 takeaways:
-  - "TikTok's LIVE Fest page dates Power League from November 20 to December 6, 2026. It is running now."
+  - "TikTok's LIVE Fest page dates Power League from November 20 to December 6, 2026. It has ended."
   - "Fandom League runs December 9 to 15, and the global finals run December 17 to 21, according to the same page."
   - "TikTok's newsroom says the campaign began November 9. TikTok's Japan announcement says the in-app ranking event opened November 6."
   - "Regional events start in January 2027, ahead of a global gala in Tokyo. TikTok hasn't announced the gala date."
@@ -19,7 +19,9 @@ faq:
   - q: "When is TikTok LIVE Fest 2026?"
     a: "TikTok's November 13 announcement says the campaign began November 9, with in-app competitions through the end of December. TikTok's LIVE Fest page dates Power League November 20 to December 6, Fandom League December 9 to 15 and global finals December 17 to 21."
   - q: "When does the LIVE Fest 2026 Power League end?"
-    a: "TikTok's LIVE Fest page lists Power League from November 20 to December 6, 2026. The dates for each round inside it are on the campaign page in the app."
+    a: "Power League ran from November 20 to December 6, 2026, and has ended. The dates for each round inside it are on the campaign page in the app."
+  - q: "Where is TikTok LIVE Fest 2026?"
+    a: "LIVE Fest happens on TikTok LIVE in the app. TikTok says the global gala is in Tokyo in 2027. The details are in [LIVE Fest 2026 global finals and the Tokyo gala](/blog/live-fest-2026-global-finals-tokyo/)."
   - q: "When are the LIVE Fest 2026 global finals?"
     a: "TikTok's LIVE Fest page lists the global finals from December 17 to 21, 2026. TikTok calls them the stage where creators compete to be crowned Creator of 2026."
   - q: "Where is the LIVE Fest 2026 gala?"
@@ -51,13 +53,13 @@ These are the dates TikTok has published so far, and where each one comes from. 
 
 ## Where LIVE Fest is right now
 
-Power League opened on November 20 and runs to December 6, according to TikTok's [LIVE Fest page](https://www.tiktok.com/livefest). TikTok describes it as the league where creators race to climb up the rankings.
+Power League ran from November 20 to December 6, according to TikTok's [LIVE Fest page](https://www.tiktok.com/livefest). TikTok describes it as the league where creators race to climb up the rankings.
 
 Fandom League comes next, from December 9 to 15. TikTok's page describes it as the league where creators connect with their viewers and celebrate community. Talent League, where creators showcase their unique talents, sits in the same block on the page.
 
 The global finals follow from December 17 to 21. TikTok's page calls them the ultimate stage where creators compete to be crowned Creator of 2026.
 
-- **Now** Power League, November 20 to December 6
+- **Ended** Power League, November 20 to December 6
 - **Next** Fandom League and Talent League, from December 9
 - **Then** Global finals, December 17 to 21
 - **After** Regional events from January 2027, then the Tokyo gala
@@ -110,8 +112,8 @@ TikTok's [Las Vegas recap](https://newsroom.tiktok.com/tiktok-live-celebrates-cr
 
 The dates above only help if you plan your LIVEs around them. These steps use what TikTok has published. Confirm each one on your campaign page.
 
-1. **Now, in Power League** Check your track and round dates on your campaign page, and find your Bonus Hour time before you tell viewers a clock time.
-2. **Before December 6** TikTok's Event Rules say creators carry 5% of their points from one round to the next, up to a cap that varies by track. Confirm the cap on your campaign page.
+1. **Power League has ended** It ran November 20 to December 6. Check your final totals on your campaign page.
+2. **Before Power League ended** TikTok's Event Rules say creators carry 5% of their points from one round to the next, up to a cap that varies by track. Confirm the cap on your campaign page.
 3. **Before December 9** Read your Fandom League track. TikTok's Event Rules assign it from your number of active fans as of a date on the campaign page. For Talent League, use the [Talent League prep checklist](/blog/live-fest-talent-league-checklist/).
 4. **Before the global finals** Remind viewers that Votes have to be sent manually. TikTok's rules say unused Votes expire at the end of the global finals. For the finals, use the [global finals prep checklist](/blog/live-fest-global-finals-checklist/).
 {: .steps}

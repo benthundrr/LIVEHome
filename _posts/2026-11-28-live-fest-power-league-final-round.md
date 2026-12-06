@@ -3,9 +3,9 @@ title: "LIVE Fest Power League final round: a prep checklist"
 accent: "a prep checklist"
 seo_title: "LIVE Fest Power League Final Round Checklist | THUNDRR"
 description: "A prep checklist for the final round of TikTok LIVE Fest 2026 Power League: what changes in round 3, how to plan each day, and the December 6 close."
-summary: "What changes in round 3, how to plan each day, and what to do before Power League closes on December 6."
+summary: "What changes in round 3, how to plan each day, and what to do before Power League closed on December 6."
 date: 2026-11-28
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-06
 icon: schedule
 image: "/assets/img/og/live-fest-power-league-final-round.jpg"
 cover_title: "Power League final round"
@@ -17,7 +17,7 @@ takeaways:
   - "The board isn't final on December 6. TikTok settles final totals after each module ends."
 faq:
   - q: "When is the final round of LIVE Fest Power League?"
-    a: "Round 3 is the last of Power League's three rounds, and Power League ends December 6, 2026, per TikTok's LIVE Fest page. The day-by-day round dates are in the app only, so check your campaign page."
+    a: "Round 3 was the last of Power League's three rounds, and Power League ended December 6, 2026, per TikTok's LIVE Fest page. The day-by-day round dates are in the app only, so check your campaign page."
   - q: "Who makes the LIVE Fest global finals from Power League?"
     a: "TikTok's Power League one-pager says top creators from the Legend, Crown and Rising tracks in round 3 advance to the global finals. TikTok hasn't published one cutoff for every track."
   - q: "Do my round 2 points count in round 3?"
@@ -32,15 +32,15 @@ faq:
 
 The final round of Power League is round 3. Creators who advanced from round 1 compete in the Legend, Crown and Rising tracks, and TikTok's Power League one-pager in the app says top creators from round 3 advance to the global finals.
 
-Power League runs November 20 to December 6, 2026, on TikTok's [LIVE Fest page](https://www.tiktok.com/livefest). TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
+Power League ran November 20 to December 6, 2026, and has ended. Those dates are on TikTok's [LIVE Fest page](https://www.tiktok.com/livefest). TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
 
 - **Which round** Round 3, the last of Power League's three rounds
 - **Who's in it** Creators in the Legend, Crown and Rising tracks
-- **When it ends** Power League closes December 6, 2026
+- **When it ended** Power League closed December 6, 2026
 - **What's at stake** Top creators advance to the global finals
 {: .cards}
 
-This checklist is for the final days. How the whole league works is in the [LIVE Fest 2026 Power League](/blog/live-fest-2026-power-league/) guide, and every date is in the [LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/).
+This checklist covers the final days of Power League, which has ended. How the whole league worked is in the [LIVE Fest 2026 Power League](/blog/live-fest-2026-power-league/) guide, and every date is in the [LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/).
 
 ## What changes in the final round
 
@@ -62,7 +62,7 @@ TikTok hasn't published how many creators advance from round 3 to the global fin
 
 ## Before round 3 starts
 
-Do these before the round opens, so the first day isn't spent catching up.
+These were the steps before the round opened.
 
 1. **Update the TikTok app** TikTok's Event Rules say an older app version may not collect points.
 2. **Check your track and dates** Open the LIVE Fest campaign page and note your round 3 track and its start and end times.
@@ -106,7 +106,7 @@ Share [how fans vote and support a creator in LIVE Fest 2026](/blog/live-fest-vo
 
 ## The last day of Power League
 
-Power League ends December 6, 2026. The exact closing time is on your campaign page, so check it before your last LIVE.
+Power League ended December 6, 2026. The closing time was on your campaign page.
 
 1. **Check the closing time** Plan your last Bonus Hour and Double Blast inside the round, not after it ends.
 2. **Stay inside the rules** TikTok's rules say a VPN, a second account, bots or fake engagement can get you removed, and removed points are gone.
