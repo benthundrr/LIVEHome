@@ -69,7 +69,7 @@ If you aren't eligible to go LIVE yet, start with [TikTok LIVE requirements](/bl
 
 ## How it works at THUNDRR
 
-Every THUNDRR creator gets a dedicated creator manager. Applications are reviewed by hand, and joining works in four steps.
+Every THUNDRR creator gets a dedicated creator manager, and joining works in four steps.
 
 1. **Apply** Send your handle through the join page.
 2. **Intro call** A short call about your goals and your schedule.
