@@ -1,14 +1,14 @@
 ---
 title: "TikTok LIVE bans and restrictions: how to get access back"
 accent: "get access back"
-seo_title: "Banned From TikTok LIVE? How to Get Unbanned (2026) | THUNDRR"
-description: "Banned from going LIVE on TikTok? How to read your notice, appeal in the app, how long a LIVE ban lasts and how to avoid getting banned again."
+seo_title: "Banned From TikTok LIVE? How Long It Lasts and How to Appeal"
+description: "Got a TikTok LIVE ban or restriction? Find how long it lasts in your inbox notice, appeal once from system notifications, and avoid getting banned again."
 summary: "How to get unbanned on TikTok LIVE, the types of restriction, how appeals work and how to prevent it."
 date: 2026-11-20
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-06
 icon: safety
 image: "/assets/img/og/tiktok-live-ban-restriction.jpg"
-quick_answer: "TikTok can stop a LIVE, restrict specific LIVE features, temporarily block you from going LIVE, revoke LIVE access or ban an account. Your inbox notice describes which feature was restricted, the reason and the period of time. If you think a LIVE restriction was a mistake, TikTok says you can appeal from your system notifications, and only TikTok can lift a restriction or ban."
+quick_answer: "To get unbanned from TikTok LIVE, read the notice in Inbox under System notifications, which names the restricted feature, the reason and how long it lasts, then appeal from there if you think it was a mistake. TikTok can stop a LIVE, restrict specific LIVE features, temporarily block you from going LIVE, revoke LIVE access or ban an account. If you think a LIVE restriction was a mistake, TikTok says you can appeal from your system notifications, and only TikTok can lift a restriction or ban."
 takeaways:
   - "TikTok can stop a LIVE, restrict specific LIVE features, temporarily block you from going LIVE, revoke LIVE access or ban an account."
   - "TikTok says your inbox notice describes which feature was restricted, the reason and the period of time."

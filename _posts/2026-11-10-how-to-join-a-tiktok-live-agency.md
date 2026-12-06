@@ -1,11 +1,11 @@
 ---
 title: "How to join a TikTok LIVE agency"
 accent: "TikTok LIVE agency"
-seo_title: "How to Join a TikTok LIVE Agency, Step by Step | THUNDRR"
-description: "How to join a TikTok LIVE agency: check your eligibility, find your invitation code in Agency Center, and accept the invitation in the TikTok app."
+seo_title: "How to Join an Agency on TikTok: Invite Code Steps"
+description: "How to join an agency on TikTok: find your invitation code in Agency Center, an agent sends the invite, you accept it in the app. 18+ (19 in South Korea)."
 summary: "Eligibility, your invitation code, and accepting an agency invitation in the TikTok app."
 date: 2026-11-10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-06
 icon: manager
 cover_frame: f04
 image: "/assets/img/og/how-to-join-a-tiktok-live-agency.jpg"

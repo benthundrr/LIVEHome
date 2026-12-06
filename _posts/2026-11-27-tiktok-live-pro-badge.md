@@ -2,13 +2,14 @@
 title: "How to get the TikTok LIVE Pro badge"
 accent: "LIVE Pro badge"
 seo_title: "What Is TikTok LIVE Pro? Badge and Requirements | THUNDRR"
-description: "What LIVE Pro means on TikTok, what the LIVE Pro badge shows, what TikTok has published about requirements, and whether you can apply in 2026."
+description: "LIVE Pro is a TikTok badge for creators who consistently stream creative LIVE content. What it shows, Gaming LIVE Pro, what TikTok says on requirements."
 summary: "What LIVE Pro is, what TikTok says about its requirements, and how to check whether you have it."
 date: 2026-11-27
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 icon: growth
 image: "/assets/img/og/tiktok-live-pro-badge.jpg"
 cover_title: "Get the TikTok LIVE Pro badge"
+quick_answer: "TikTok LIVE Pro is a recognition TikTok gives LIVE creators who consistently stream creative LIVE content, shown as a badge on their profile, according to TikTok Japan's June 2023 launch announcement. TikTok hasn't published a full list of requirements, and TikTok Japan says the list is reviewed every few months, so the badge isn't permanent."
 takeaways:
   - "LIVE Pro is a TikTok recognition for LIVE creators. TikTok says certified creators get a badge on their profile."
   - "TikTok hasn't published a full list of LIVE Pro requirements on its public pages. Exact Diamond or follower numbers you see online are unverified."

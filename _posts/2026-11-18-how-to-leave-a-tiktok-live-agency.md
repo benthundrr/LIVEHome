@@ -1,15 +1,15 @@
 ---
 title: "How to leave a TikTok LIVE agency or switch networks"
 accent: "or switch networks"
-seo_title: "How to Leave a TikTok LIVE Agency in 2026 | THUNDRR"
-description: "What TikTok's own pages say about leaving a TikTok LIVE agency in 2026, switching to a new creator network, cooling-down periods and second accounts."
+seo_title: "How to Leave a TikTok Agency or Creator Network (2026)"
+description: "How to leave a TikTok agency: find it in Agency Center, check your agreement, and know the cooling-down period before a new creator network can invite you."
 summary: "What to check before you request to leave, how switching works, and the mistakes that can cost you."
 date: 2026-11-18
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-06
 icon: agency
 cover_frame: f09
 image: "/assets/img/og/how-to-leave-a-tiktok-live-agency.jpg"
-quick_answer: "Start with your agreement and with Agency Center in the TikTok app, under Settings and privacy, Creator tools, LIVE Center, then follow the options your own app gives you and talk to your agency. TikTok's policy says you can be in only one Creator Network at a time, and after you leave, other networks can't invite you during a cooling-down period. We couldn't find a public TikTok page that gives the length of that period, so go by what your app shows, and never use a second account to join another network."
+quick_answer: "To leave a TikTok agency, check your agreement, then open Agency Center in the TikTok app (Settings and privacy, Creator tools, LIVE Center), follow the options your app gives you and talk to your agency. TikTok's policy says you can be in only one Creator Network at a time, and after you leave, other networks can't invite you during a cooling-down period. We couldn't find a public TikTok page that gives the length of that period, so go by what your app shows, and never use a second account to join another network."
 takeaways:
   - "TikTok calls agencies Creator Networks, and you join one through Agency Center in the TikTok app."
   - "TikTok's policy says you can be in only one Creator Network at a time."
