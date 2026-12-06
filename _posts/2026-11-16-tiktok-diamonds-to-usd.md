@@ -5,7 +5,7 @@ seo_title: "TikTok Diamonds to USD: How LIVE Gifts Pay | THUNDRR"
 description: "How TikTok LIVE Gifts become Diamonds and then US dollars, what TikTok's own policy says about the rate, and where to check your balance."
 summary: "How Coins, Gifts and Diamonds connect, what TikTok publishes about the rate, and where to see your balance."
 date: 2026-11-16
-last_modified_at: 2026-11-16
+last_modified_at: 2026-12-06
 icon: diamond
 cover_frame: f02
 image: "/assets/img/og/tiktok-diamonds-to-usd.jpg"
@@ -80,7 +80,7 @@ Your own balance is the only number that matters. The policy says you can see yo
 3. **Tap LIVE rewards** Your Diamonds balance is here. For questions about it, tap Help & feedback.
 {: .steps}
 
-That's also where the withdrawal options live. The policy says you withdraw by selecting the relevant options in your account, and the rate and any daily limits are displayed at the point of withdrawal.
+That's also where the withdrawal options live. The policy says you withdraw by selecting the relevant options in your account, and the rate and any daily limits are displayed at the point of withdrawal. How to withdraw, step by step, is in [how to withdraw TikTok LIVE earnings](/blog/how-to-withdraw-tiktok-live-earnings/).
 
 ## Why your payout can differ
 

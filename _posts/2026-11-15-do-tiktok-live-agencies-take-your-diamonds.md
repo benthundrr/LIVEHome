@@ -5,7 +5,7 @@ seo_title: "Do TikTok LIVE Agencies Take Your Diamonds? | THUNDRR"
 description: "How TikTok LIVE agencies get paid: how Coins, Gifts and Diamonds flow, where TikTok's agency bonuses fit, and the questions to ask before you join."
 summary: "How Coins, Gifts and Diamonds flow, how agencies get paid, and what to ask before you join."
 date: 2026-11-15
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-06
 icon: diamond
 image: "/assets/img/og/do-tiktok-live-agencies-take-your-diamonds.jpg"
 takeaways:
@@ -43,6 +43,8 @@ TikTok's [guide to LIVE Gifts](https://www.tiktok.com/live/creator-networks/en/b
 
 > **Tip** TikTok sets the Gift-to-Diamond conversion and calculates your payout. Be wary of anyone who quotes you a fixed rate that TikTok itself doesn't publish.
 {: .callout .tip}
+
+The steps to cash out are in [how to withdraw TikTok LIVE earnings](/blog/how-to-withdraw-tiktok-live-earnings/).
 
 ## Where the agency fits
 
