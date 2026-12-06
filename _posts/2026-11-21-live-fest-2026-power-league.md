@@ -2,21 +2,21 @@
 title: "LIVE Fest 2026 Power League: Legend, Crown and Rising"
 accent: "Crown and Rising"
 seo_title: "LIVE Fest Power League 2026: Tracks and Rounds | THUNDRR"
-description: "How TikTok LIVE Fest 2026 Power League works: track placement, three rounds, the Legend, Crown and Rising tracks, scoring and the path to global finals."
+description: "How TikTok LIVE Fest 2026 Power League worked: track placement, three rounds, the Legend, Crown and Rising tracks, scoring and the path to global finals."
 summary: "How Power League places creators, how its three rounds run, and what TikTok hasn't confirmed yet."
 date: 2026-11-21
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-06
 icon: battle
 image: "/assets/img/og/live-fest-2026-power-league.jpg"
 takeaways:
-  - "TikTok's LIVE Fest page dates Power League from November 20 to December 6, 2026. It is running now."
+  - "TikTok's LIVE Fest page dates Power League from November 20 to December 6, 2026. It has ended."
   - "TikTok's Event Rules place creators into round 1 tracks by their highest single-month Diamonds over a six-month window. Confirm on your campaign page."
   - "Creators who advance from round 1 merge into three tracks, Legend, Crown and Rising, for rounds 2 and 3."
   - "How many creators advance from each round 1 track isn't public. TikTok says it depends on the track, and the app shows it."
   - "Top creators from round 3 advance to the global finals, December 17 to 21."
 faq:
   - q: "What is the LIVE Fest 2026 Power League?"
-    a: "Power League is the first league of TikTok LIVE Fest 2026, running November 20 to December 6 on TikTok's LIVE Fest page. Creators collect points from Gifts and Votes across three rounds, and top creators advance to the global finals."
+    a: "Power League was the first league of TikTok LIVE Fest 2026. It ran November 20 to December 6 and has ended. Creators collected points from Gifts and Votes across three rounds, and top creators advance to the global finals."
   - q: "What are the Legend, Crown and Rising tracks?"
     a: "They are the three tracks TikTok's Power League one-pager names for rounds 2 and 3. Creators who advance from round 1 merge into them. TikTok hasn't published which round 1 tracks feed which later track, so check your campaign page."
   - q: "How many creators advance from Power League round 1?"
@@ -29,14 +29,14 @@ faq:
 
 ## What Power League is
 
-Power League is the first league of TikTok LIVE Fest 2026. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) dates it from November 20 to December 6, 2026, and describes it as the league where creators compete to climb the rankings.
+Power League was the first league of TikTok LIVE Fest 2026. It ran from November 20 to December 6, 2026, and has ended. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) describes it as the league where creators compete to climb the rankings. Fandom League and Talent League run December 9 to 15, and the global finals run December 17 to 21.
 
 It's built on points. Your viewers' Gifts and Votes turn into points, and TikTok ranks creators on leaderboards inside each track. TikTok's Event Rules say top creators receive rewards and honor titles.
 
-- **Dates** November 20 to December 6, 2026
+- **Dates** Ran November 20 to December 6, 2026, and has ended
 - **Rounds** Three, with the day-by-day calendar in the app
 - **Later tracks** Legend, Crown and Rising
-- **What comes next** Global finals, December 17 to 21
+- **What comes next** Fandom and Talent Leagues, December 9 to 15, then global finals December 17 to 21
 {: .cards}
 
 Power League sits inside a longer campaign. TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok's Japan announcement says the in-app ranking event opened November 6. Every date is in the [TikTok LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/).
@@ -99,7 +99,7 @@ Scoring shifts slightly at the finals. The rules add a line for the global final
 
 Votes matter all the way through. TikTok's rules say Votes have to be sent manually, and unused Votes expire at the end of the global finals. Who can take part, and what can remove you, is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/).
 
-What happens once Power League closes on December 6 is in [what happens after LIVE Fest Power League ends](/blog/after-live-fest-power-league/).
+What happens now that Power League has ended is in [what happens after LIVE Fest Power League ends](/blog/after-live-fest-power-league/). Fandom League and Talent League run December 9 to 15, and the global finals run December 17 to 21.
 
 ## What TikTok hasn't confirmed
 

@@ -48,7 +48,7 @@ The steps to cash out are in [how to withdraw TikTok LIVE earnings](/blog/how-to
 
 ## Where the agency fits
 
-TikTok describes [Creator Networks](https://www.tiktok.com/live/creator-networks/en/blog/tiktok-live-creator-networks-guide), often called TikTok LIVE agencies, as third parties independent from TikTok. They support creators through livestream operations, educational resources and development guidance.
+TikTok describes [Creator Networks](https://www.tiktok.com/live/creator-networks/en/blog/tiktok-live-creator-networks-guide), often called TikTok LIVE agencies, as third parties independent from TikTok. They support creators through livestream operations, educational resources and development guidance. What creators should know about it is in [what is TikTok LIVE Backstage?](/blog/what-is-tiktok-live-backstage/).
 
 - **Creator development** Onboarding support, education and guidance to improve LIVE quality and consistency.
 - **LIVE operations** Planning, scheduling and moderation guidance for your LIVEs.

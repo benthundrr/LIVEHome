@@ -5,7 +5,7 @@ seo_title: "How to Find Your Agency on TikTok (2026) | THUNDRR"
 description: "How to find which TikTok LIVE agency you're in: where Agency Center is, what else to check, and what to do if you don't recognize your network."
 summary: "Where to look in the TikTok app, what else shows your agency, and what to do if something looks wrong."
 date: 2026-11-30
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-06
 icon: agency
 image: "/assets/img/og/how-to-find-your-agency-on-tiktok.jpg"
 cover_title: "Find your agency on TikTok"
@@ -43,7 +43,7 @@ TikTok calls LIVE agencies Creator Networks. Its [Creator Networks guide](https:
 
 ## Check Agency Center in the TikTok app
 
-TikTok's [agency invite page](https://www.tiktok.com/tcn/agency_invite) puts Agency Center at TikTok, Settings and privacy, Creator tools, LIVE Center, Agency Center. The same page has a button that opens Agency Center for you on your phone.
+TikTok's [agency invite page](https://www.tiktok.com/tcn/agency_invite) puts Agency Center at TikTok, Settings and privacy, Creator tools, LIVE Center, Agency Center. The same page has a button that opens Agency Center for you on your phone. Agencies work from a separate tool, explained in [what is TikTok LIVE Backstage?](/blog/what-is-tiktok-live-backstage/).
 
 1. **Open your profile** In the TikTok app, tap Profile, then the Menu button at the top.
 2. **Go to Settings and privacy** Then tap Creator tools.

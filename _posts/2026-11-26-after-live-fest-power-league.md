@@ -1,11 +1,11 @@
 ---
 title: "What happens after LIVE Fest Power League ends?"
 accent: "Power League ends"
-seo_title: "What Happens After LIVE Fest Power League Ends? | THUNDRR"
-description: "What happens when TikTok LIVE Fest 2026 Power League ends on December 6: final totals, rewards, Votes, the global finals path and Fandom League next."
+seo_title: "Power League Is Over: What's Next in LIVE Fest 2026"
+description: "TikTok LIVE Fest 2026 Power League ended December 6. What happens to final totals, rewards and Votes, and what comes next: Fandom League and global finals."
 summary: "Final totals, rewards, Votes and the leagues that come next, based on what TikTok has published."
 date: 2026-11-26
-last_modified_at: 2026-11-27
+last_modified_at: 2026-12-06
 icon: schedule
 image: "/assets/img/og/after-live-fest-power-league.jpg"
 cover_title: "After Power League ends"
@@ -25,14 +25,14 @@ faq:
   - q: "When do I get my Power League rewards?"
     a: "TikTok's Event Rules say virtual rewards, such as FEST effects, badges and profile frames, go to your account after the module ends. Physical rewards are claimed through in-app instructions, and missing the claim deadline loses that reward."
   - q: "What happens on December 7 and 8 in LIVE Fest?"
-    a: "TikTok's public LIVE Fest page doesn't list any league on December 7 or 8. Power League ends December 6 and Fandom League starts December 9. TikTok hasn't said what, if anything, runs in between, so check your campaign page."
+    a: "TikTok's public LIVE Fest page doesn't list any league on December 7 or 8. Power League ended December 6 and Fandom League starts December 9. TikTok hasn't said what, if anything, runs in between, so check your campaign page."
 ---
 
 ## The short answer
 
-Power League is the first league of TikTok LIVE Fest 2026, and it ends on December 6. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) dates it from November 20 to December 6, 2026, then lists Fandom League from December 9 to 15 and the global finals from December 17 to 21.
+Power League is the first league of TikTok LIVE Fest 2026, and it ended on December 6. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) dates it from November 20 to December 6, 2026, then lists Fandom League from December 9 to 15 and the global finals from December 17 to 21.
 
-When Power League closes, four things happen, based on what TikTok has published. Confirm each one on your campaign page in the TikTok app.
+Now that Power League has ended, four things happen, based on what TikTok has published. Confirm each one on your campaign page in the TikTok app.
 
 - **Totals are confirmed** TikTok's Event Rules say board points can contain errors, and TikTok confirms final totals after each module ends
 - **Top creators advance** Top creators from the Legend, Crown and Rising tracks move on to the global finals
@@ -94,7 +94,7 @@ Eligibility doesn't end with Power League either. TikTok's rules say a VPN, a se
 
 ## December 7 and 8, then Fandom and Talent League
 
-TikTok's public LIVE Fest page doesn't list any league on December 7 or 8. Power League ends December 6 and Fandom League starts December 9. TikTok hasn't said what, if anything, runs in between, so check your campaign page before you plan those two days.
+TikTok's public LIVE Fest page doesn't list any league on December 7 or 8. Power League ended December 6 and Fandom League starts December 9. TikTok hasn't said what, if anything, runs in between, so check your campaign page before you plan those two days.
 
 Fandom League runs December 9 to 15, and TikTok's page lists Talent League in the same block, with no date line of its own. Each league places you differently.
 
