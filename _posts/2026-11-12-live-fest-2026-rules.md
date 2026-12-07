@@ -1,11 +1,11 @@
 ---
 title: "LIVE Fest 2026 eligibility, prizes, and rules"
 accent: "and rules"
-seo_title: "TikTok LIVE Fest 2026 Rules: Who Can Enter | THUNDRR"
-description: "LIVE Fest 2026 rules: 18+ (19 in Korea), the regions on TikTok's list, accounts that can't enter, how Votes and Gifts score and what gets you removed."
+seo_title: "TikTok LIVE Fest 2026 Rules: Who Can Enter, Gifts and Votes | THUNDRR"
+description: "LIVE Fest 2026 rules on one page: 18+ (19 in Korea), which regions can enter, how Gifts and Votes score, how to take part and what gets a creator removed."
 summary: "Eligibility, fan Votes, rewards, and the conduct rules TikTok published."
 date: 2026-11-12
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 icon: safety
 cover_frame: f06
 image: "/assets/img/og/live-fest-2026-rules.jpg"
