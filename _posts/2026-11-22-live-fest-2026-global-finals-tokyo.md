@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Global Finals and the Tokyo Gala | THUNDRR"
 description: "What TikTok has said about the LIVE Fest 2026 global finals, the 2027 Tokyo gala and regional events, plus past hosts and what's still unconfirmed."
 summary: "The December finals window, the 2027 Tokyo gala, regional events and what TikTok hasn't announced yet."
 date: 2026-11-22
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-07
 icon: schedule
 image: "/assets/img/og/live-fest-2026-global-finals-tokyo.jpg"
 cover_title: "Global finals and Tokyo"
@@ -53,7 +53,7 @@ How the leagues feed into that window is in the [Power League](/blog/live-fest-2
 
 ## The Tokyo gala in 2027
 
-TikTok's newsroom says LIVE Fest 2026 builds to a global gala in Tokyo, Japan next year, and calls it the Global LIVE Fest final. TikTok Japan's announcement adds that this is the fourth global ceremony, and that it will bring LIVE creators from around the world to Tokyo to honor what they achieved this year.
+TikTok's newsroom says LIVE Fest 2026 builds to a global gala in Tokyo, Japan next year, and calls it the Global LIVE Fest final. TikTok Japan's announcement adds that this is the fourth global ceremony, and that it will bring LIVE creators from around the world to Tokyo to honor what they achieved this year. What TikTok has said about tickets is in [TikTok LIVE Fest tickets and how fans can attend](/blog/tiktok-live-fest-tickets/).
 
 It's also a first for the region. TikTok Japan says earlier global ceremonies were held in Miami, London and Las Vegas, and Tokyo is the first host in Asia.
 
