@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Prizes, Rewards and the Tokyo Gala | THUNDRR"
 description: "What LIVE Fest 2026 winners can get: the Creator of 2026 title, in-app rewards, swag, trophies and a possible Tokyo gala invite, plus what's unconfirmed."
 summary: "The honors, in-app rewards and gala invite TikTok describes for LIVE Fest 2026, and what is unconfirmed."
 date: 2026-11-23
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-07
 icon: diamond
 image: "/assets/img/og/live-fest-2026-prizes-rewards.jpg"
 cover_title: "LIVE Fest 2026 prizes"
@@ -89,6 +89,8 @@ TikTok Japan says details of the global ceremony will be announced later. There'
 
 > **Heads up** Nobody outside TikTok can sell you a seat at the gala or guarantee a Tokyo invitation. A real invitation arrives through TikTok, never through someone asking for a fee.
 {: .callout .warn}
+
+Fans asking about tickets can read [TikTok LIVE Fest tickets and how fans can attend](/blog/tiktok-live-fest-tickets/).
 
 ## What's still unconfirmed
 

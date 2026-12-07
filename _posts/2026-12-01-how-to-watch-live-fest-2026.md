@@ -5,7 +5,7 @@ seo_title: "How to Watch TikTok LIVE Fest 2026 and the Gala | THUNDRR"
 description: "Where to watch TikTok LIVE Fest 2026: the in-app leagues and finals, the accounts TikTok posts updates on, and what's known about the Tokyo gala stream."
 summary: "Where to follow the leagues, the finals and the Tokyo gala, and which TikTok accounts carry the updates."
 date: 2026-12-01
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-07
 icon: schedule
 image: "/assets/img/og/how-to-watch-live-fest-2026.jpg"
 cover_title: "How to watch LIVE Fest"
@@ -115,7 +115,7 @@ The Las Vegas week also had a US event. TikTok says Regional LIVE Fest was held 
 
 ## The Tokyo gala and regional events in 2027
 
-TikTok's newsroom says LIVE Fest 2026 builds to a global gala in Tokyo, Japan next year. TikTok Japan says it is the fourth global ceremony, after Miami, London and Las Vegas, and the first in Asia.
+TikTok's newsroom says LIVE Fest 2026 builds to a global gala in Tokyo, Japan next year. TikTok Japan says it is the fourth global ceremony, after Miami, London and Las Vegas, and the first in Asia. Whether fans can get tickets is covered in [TikTok LIVE Fest tickets and how fans can attend](/blog/tiktok-live-fest-tickets/).
 
 Before Tokyo, TikTok plans regional events from January 2027 across Southeast Asia, Latin America, Europe and the United States.
 
