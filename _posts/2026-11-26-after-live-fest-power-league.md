@@ -5,7 +5,7 @@ seo_title: "Power League Is Over: What's Next in LIVE Fest 2026"
 description: "TikTok LIVE Fest 2026 Power League ended December 6. What happens to final totals, rewards and Votes, and what comes next: Fandom League and global finals."
 summary: "Final totals, rewards, Votes and the leagues that come next, based on what TikTok has published."
 date: 2026-11-26
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 icon: schedule
 image: "/assets/img/og/after-live-fest-power-league.jpg"
 cover_title: "After Power League ends"
@@ -44,7 +44,7 @@ The campaign itself keeps going. TikTok's November 13 [newsroom announcement](ht
 
 ## Final totals and the path to the global finals
 
-Don't treat the number on the board at the end of December 6 as final. TikTok's Event Rules say the points shown on a leaderboard may contain errors, and TikTok confirms the final totals after each module ends. Confirm on your campaign page. To see where you stand, read [how to check your LIVE Fest rank and if you advanced](/blog/how-to-check-live-fest-rank/).
+Don't treat the number on the board at the end of December 6 as final. TikTok's Event Rules say the points shown on a leaderboard may contain errors, and TikTok confirms the final totals after each module ends. Confirm on your campaign page. To see where you stand, read [how to check your LIVE Fest rank and if you advanced](/blog/how-to-check-live-fest-rank/). When TikTok may announce winners is in [When are LIVE Fest 2026 winners announced?](/blog/when-are-live-fest-winners-announced/).
 
 TikTok's Power League one-pager in the app describes three rounds. The day-by-day dates for each round are on your campaign page.
 

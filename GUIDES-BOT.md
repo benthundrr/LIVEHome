@@ -176,6 +176,7 @@ Every guide uses at least three different blocks, one Apply panel, and ends with
 - Never claim @thundrr.co is the only THUNDRR handle, THUNDRR's only TikTok LIVE handle, or THUNDRR's only TikTok LIVE account. THUNDRR recruits from many handles. Never write that another account recruiting for THUNDRR isn't us.
 - Say "LIVE Battles" or "Battles". Never "PK".
 - Never write "X, not Y" contrast sentences (for example "An agency, not a middleman"). Say the thing directly.
+- Never describe how THUNDRR reviews sign-ups or applications (internal).
 - No emojis. No mention of Discord.
 - Write LIVE in capitals when it means TikTok LIVE.
 - Plain, direct sentences. Sentence case headings. American English.
@@ -191,7 +192,6 @@ percentages, follower minimums, rankings, quotes or creator names. If you can't 
 - THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators, headquartered in Los Angeles.
 - No agency fees. THUNDRR doesn't take a percentage of creator earnings.
 - Every creator gets a dedicated creator manager.
-- Applications are reviewed by hand.
 - Joining works in four steps: Apply, Intro call, Join and get onboarded, Go LIVE with a plan.
 - Creators can usually switch from another agency once their current agreement allows it. THUNDRR won't ask anyone to break a contract.
 
