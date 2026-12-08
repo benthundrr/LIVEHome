@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Schedule: Dates, Finals, Tokyo Gala"
 description: "When TikTok LIVE Fest 2026 ends: Fandom League Dec 9-15, global finals Dec 17-21, then regional events from January 2027 and a global gala in Tokyo."
 summary: "Every LIVE Fest 2026 date TikTok has published so far, and the ones it hasn't announced yet."
 date: 2026-11-20
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 icon: schedule
 image: "/assets/img/og/live-fest-2026-schedule.jpg"
 quick_answer: "TikTok LIVE Fest 2026 ends with the global finals on December 17 to 21, after Fandom League on December 9 to 15. Power League ran from November 20 to December 6. TikTok's newsroom says the campaign began November 9, and TikTok's Japan announcement says the in-app ranking event opened November 6. Regional events start in January 2027, ahead of a global gala in Tokyo, and the gala date is not announced."
@@ -18,6 +18,10 @@ takeaways:
 faq:
   - q: "When is TikTok LIVE Fest 2026?"
     a: "TikTok's November 13 announcement says the campaign began November 9, with in-app competitions through the end of December. TikTok's LIVE Fest page dates Power League November 20 to December 6, Fandom League December 9 to 15 and global finals December 17 to 21."
+  - q: "When does TikTok LIVE Fest 2026 end?"
+    a: "TikTok's LIVE Fest page lists the global finals from December 17 to 21, 2026, and TikTok's November 13 announcement says the in-app competitions run through the end of December. Regional events follow from January 2027, then a global gala in Tokyo."
+  - q: "When does my LIVE Fest round end?"
+    a: "TikTok's public page dates the leagues, not each round: Power League ran November 20 to December 6 and Fandom League runs December 9 to 15. The start and end of each round in your region is on the LIVE Fest campaign page in your TikTok app, along with the Event Rules."
   - q: "When does the LIVE Fest 2026 Power League end?"
     a: "Power League ran from November 20 to December 6, 2026, and has ended. The dates for each round inside it are on the campaign page in the app."
   - q: "Where is TikTok LIVE Fest 2026?"
