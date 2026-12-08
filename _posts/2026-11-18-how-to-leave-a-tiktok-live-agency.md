@@ -1,11 +1,11 @@
 ---
 title: "How to leave a TikTok LIVE agency or switch networks"
 accent: "or switch networks"
-seo_title: "How to Leave a TikTok Agency or Creator Network (2026)"
-description: "How to leave a TikTok agency: find it in Agency Center, check your agreement, and know the cooling-down period before a new creator network can invite you."
+seo_title: "How to Leave an Agency on TikTok: 2026 Step-by-Step | THUNDRR"
+description: "Leaving a TikTok agency or creator network? Find it in Agency Center, check your agreement, request to leave, and know the cooling-down period before a new network can invite you."
 summary: "What to check before you request to leave, how switching works, and the mistakes that can cost you."
 date: 2026-11-18
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 icon: agency
 cover_frame: f09
 image: "/assets/img/og/how-to-leave-a-tiktok-live-agency.jpg"
@@ -17,6 +17,8 @@ takeaways:
   - "Never use a second account to join another network. TikTok treats it as a multi-account violation."
   - "THUNDRR has no contract, so leaving THUNDRR involves no contract to break."
 faq:
+  - q: "How do I leave an agency on TikTok?"
+    a: "On TikTok, a LIVE agency is called a Creator Network. Before you request to leave, read any terms you accepted with your network, open Agency Center in the TikTok app under Settings and privacy, Creator tools, LIVE Center, and talk to your agency. While you're still in a network or in a cooling-down period, other networks can't invite you, and we couldn't find a public TikTok page that says how long the cooling-down period lasts."
   - q: "How do I leave a TikTok LIVE agency?"
     a: "Start with your agreement with the agency and what Agency Center shows in your TikTok app, under Settings and privacy, Creator tools, LIVE Center. Follow the options your own app gives you, and talk to your agency."
   - q: "Is there a waiting period before I can join another agency?"
