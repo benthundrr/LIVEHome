@@ -5,7 +5,7 @@ seo_title: "What Are Fest Votes on TikTok? How to Vote in LIVE Fest"
 description: "Fest Votes are points fans collect from missions in the TikTok app and send to a LIVE Fest 2026 creator by hand. 1 Vote = 1 point. How to send them."
 summary: "A guide creators can share: how to collect Votes, send them, and support a creator with Gifts."
 date: 2026-11-24
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 icon: gift
 image: "/assets/img/og/live-fest-vote-how-fans-support-creators.jpg"
 cover_title: "Vote in LIVE Fest 2026"
@@ -31,7 +31,7 @@ faq:
 
 ## The short answer
 
-Fans support a creator in LIVE Fest 2026 in two ways: Votes and Gifts. Votes come from missions in the TikTok app. Gifts come from Coins. Both turn into points for the creator, and TikTok ranks creators on those points.
+Fans support a creator in LIVE Fest 2026 in two ways: Votes and Gifts. Votes come from missions in the TikTok app. Gifts come from Coins. Both turn into points for the creator, and TikTok ranks creators on those points. Joining a creator's Fan Club is another way to show up for them. How it works is in the [TikTok LIVE Fan Club guide](/blog/tiktok-live-fan-club/).
 
 Still signing up? See [LIVE Fest 2026 registration: how to join late](/blog/live-fest-2026-registration/).
 

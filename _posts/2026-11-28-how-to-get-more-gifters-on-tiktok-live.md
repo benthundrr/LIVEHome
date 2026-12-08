@@ -5,7 +5,7 @@ seo_title: "How to Get More Gifters on TikTok LIVE | THUNDRR"
 description: "How to get more gifters on TikTok LIVE: turn viewers into first-time gifters, recognize top supporters, grow your Fan Club and keep regulars coming back."
 summary: "Turn viewers into first-time gifters, recognize regulars, grow your Fan Club and keep supporters coming back."
 date: 2026-11-28
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-08
 icon: gift
 image: "/assets/img/og/how-to-get-more-gifters-on-tiktok-live.jpg"
 cover_title: "Get more gifters on TikTok LIVE"
@@ -85,7 +85,7 @@ Use those fan cards between LIVEs. TikTok's [Fan Club page](https://www.tiktok.c
 
 Fan Club is TikTok's built-in community for your LIVE. TikTok's older guides call it your [team](https://www.tiktok.com/live/creators/en-US/article/build-strong-team-LIVE), and the creator view in LIVE Center still shows a Team button.
 
-TikTok's [Help Center](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/live-fan-club) lays out how it works for fans.
+TikTok's [Help Center](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/live-fan-club) lays out how it works for fans. How viewers join and level up is in the [TikTok LIVE Fan Club guide](/blog/tiktok-live-fan-club/).
 
 - **Missions** Fans earn points by watching your LIVE, commenting and sending Gifts. Missions can vary by location.
 - **Levels** Fan Club levels run from 1 to 50, and each Fan Club has its own level progress.

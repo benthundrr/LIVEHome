@@ -5,7 +5,7 @@ seo_title: "Banned From TikTok LIVE? How Long It Lasts and How to Appeal"
 description: "Got a TikTok LIVE ban or restriction? Find how long it lasts in your inbox notice, appeal once from system notifications, and avoid getting banned again."
 summary: "How to get unbanned on TikTok LIVE, the types of restriction, how appeals work and how to prevent it."
 date: 2026-11-20
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 icon: safety
 image: "/assets/img/og/tiktok-live-ban-restriction.jpg"
 quick_answer: "To get unbanned from TikTok LIVE, read the notice in Inbox under System notifications, which names the restricted feature, the reason and how long it lasts, then appeal from there if you think it was a mistake. TikTok can stop a LIVE, restrict specific LIVE features, temporarily block you from going LIVE, revoke LIVE access or ban an account. If you think a LIVE restriction was a mistake, TikTok says you can appeal from your system notifications, and only TikTok can lift a restriction or ban."
@@ -124,7 +124,7 @@ For the warning signs to watch for, read [Are TikTok LIVE agencies legit?](/blog
 
 ## How to prevent it
 
-The best way to keep your LIVE access is to know the rules before you go LIVE. Along with the Community Guidelines, TikTok says that to use LIVE to its full extent you must follow the [LIVE Feature Guidelines](https://www.tiktok.com/live/creators/en-US/live-feature-guidelines) and the [LIVE Monetization Guidelines](https://www.tiktok.com/live/creators/en-US/rules_and_guidance/live_monetization_guidelines).
+The best way to keep your LIVE access is to know the rules before you go LIVE. Along with the Community Guidelines, TikTok says that to use LIVE to its full extent you must follow the [LIVE Feature Guidelines](https://www.tiktok.com/live/creators/en-US/live-feature-guidelines) and the [LIVE Monetization Guidelines](https://www.tiktok.com/live/creators/en-US/rules_and_guidance/live_monetization_guidelines). A trusted moderator can help keep your chat within the rules; see [how to add a moderator on TikTok LIVE](/blog/tiktok-live-moderators/).
 
 ### Behaviors TikTok names
 
