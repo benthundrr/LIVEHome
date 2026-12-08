@@ -69,7 +69,7 @@ One viewer's daily contribution through FEST Gifts or regular Gifts is capped at
 Two bonuses sit on top of that base. Confirm both on your campaign page.
 
 - **Match bonus** The highest-scoring match of the day that uses the 1-Coin FEST Gift counts as 5x points, and only that match counts.
-- **Double Blast** 2x points for 30 minutes. It ends if you end the LIVE. A Double Blast unlocked by advancing can be saved for the regional and global Fandom stages.
+- **Double Blast** 2x points for 30 minutes. It ends if you end the LIVE. A Double Blast earned by advancing can be saved for the regional and global Fandom stages.
 {: .cards}
 
 How Double Blast and Bonus Hour work, including the rule that they can't overlap, is in [Double Blast and Bonus Hour in LIVE Fest 2026](/blog/live-fest-2026-double-blast-bonus-hour/). The full scoring comparison across leagues is in [how LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/).
