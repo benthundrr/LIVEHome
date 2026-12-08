@@ -13,14 +13,14 @@ quick_answer: "To join a creator's TikTok LIVE Fan Club, send them a 1-Coin Hear
 takeaways:
   - "Viewers join a creator's Fan Club by sending a 1-Coin Heart Me Gift in their LIVE, which also makes them a follower."
   - "Fans earn fan points from daily missions: Heart Me and Popular Votes, Gifts, watching and commenting."
-  - "Fan Club levels run from 1 to 50, and higher levels unlock badges, entrance effects, exclusive Gifts and level-up announcements."
+  - "Fan Club levels run from 1 to 50, and higher levels add badges, entrance effects, exclusive Gifts and level-up announcements."
   - "If a fan earns no fan points for 7 days in a row on which the creator goes LIVE, their badge turns grey until they send another Heart Me."
   - "TikTok hasn't said that Fan Club members are the same as the active fans used for LIVE Fest Fandom League tracks, so check your campaign page."
 faq:
   - q: "How do I join someone's Fan Club on TikTok LIVE?"
     a: "Send the creator a 1-Coin Heart Me Gift during their LIVE. Tap the small heart icon next to their profile frame, or open the Gift panel's Exclusive tab and choose Heart Me. Joining also makes you follow them."
   - q: "How many levels does a TikTok Fan Club have?"
-    a: "TikTok's LIVE Studio Help Center says Fan Club levels run from 1 to 50, and all privileges unlock at level 50. Your Fan Club panel shows how many points you need for the next level."
+    a: "TikTok's LIVE Studio Help Center says Fan Club levels run from 1 to 50, and all privileges are available at level 50. Your Fan Club panel shows how many points you need for the next level."
   - q: "Why did my Fan Club badge turn grey?"
     a: "TikTok says a fan who claims no fan points for 7 consecutive days on which the creator goes LIVE goes dormant, and their Fan Club privileges are frozen. Sending a Heart Me reactivates the membership, and the level progress comes back."
   - q: "Can I join more than one Fan Club?"
@@ -66,16 +66,16 @@ Once you're in, you collect fan points by completing daily missions in that crea
 - **Commenting** Taking part in chat
 {: .cards}
 
-Fan points move you up Fan Club levels, which run from 1 to 50. TikTok says all privileges unlock at level 50. TikTok doesn't publish how many points each level needs, but your Fan Club panel shows the points left to your next level.
+Fan points move you up Fan Club levels, which run from 1 to 50. TikTok says all privileges are available at level 50. TikTok doesn't publish how many points each level needs, but your Fan Club panel shows the points left to your next level.
 
-| What you unlock | What TikTok describes |
+| What you get | What TikTok describes |
 |---|---|
 | Level badge | A badge that upgrades as you level up |
 | Entrance effect | A special effect when you enter the LIVE |
-| Exclusive Gifts | Gifts unlocked at certain levels, such as level 20 |
+| Exclusive Gifts | Gifts available at certain levels, such as level 20 |
 | Announcements | Level-up announcements in the LIVE |
 
-Tap **Your Rewards** in the Fan Club panel to see what unlocks at each level. Each Fan Club is separate, so you can be a high level with one creator and level 1 with another.
+Tap **Your Rewards** in the Fan Club panel to see what opens up at each level. Each Fan Club is separate, so you can be a high level with one creator and level 1 with another.
 
 TikTok also says each fan point adds to the creator's overall Fan Club popular points, at 1 fan point = 1 popular point. The 99 creators with the most popular points appear on the Popular LIVE ranking, which TikTok says helps more people see their LIVE.
 
