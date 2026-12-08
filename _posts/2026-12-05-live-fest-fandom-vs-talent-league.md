@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Fandom League vs Talent League | THUNDRR"
 description: "How LIVE Fest 2026 Fandom League and Talent League differ: dates, how tracks are set, what each league scores, the 5x bonuses and whether you can do both."
 summary: "Two leagues in the same December window. How they differ, side by side, and what to check before December 9."
 date: 2026-12-05
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 icon: schedule
 image: "/assets/img/og/live-fest-fandom-vs-talent-league.jpg"
 cover_title: "Fandom vs Talent League"
@@ -112,7 +112,7 @@ For Talent League you also need to meet a track's audition line. TikTok's public
 5. **Stay eligible** TikTok can remove you for a VPN, a second account, bots or fake engagement.
 {: .steps}
 
-Step-by-step prep for each league is in the [LIVE Fest Talent League checklist](/blog/live-fest-talent-league-checklist/) and the [LIVE Fest Fandom League guide](/blog/live-fest-2026-fandom-league/). The finals are covered in the [LIVE Fest 2026 global finals checklist](/blog/live-fest-global-finals-checklist/).
+Step-by-step prep for each league is in the [LIVE Fest Talent League checklist](/blog/live-fest-talent-league-checklist/) and the [LIVE Fest Fandom League guide](/blog/live-fest-2026-fandom-league/). If you're in Fandom League, the [Fandom League checklist](/blog/live-fest-fandom-league-checklist/) covers what to do before December 9. The finals are covered in the [LIVE Fest 2026 global finals checklist](/blog/live-fest-global-finals-checklist/).
 
 > **Heads up** A post that names the six Fandom tracks, gives exact Talent League dates or gives an advance cutoff is guessing unless it came from your campaign page.
 {: .callout .warn}
