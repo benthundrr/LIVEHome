@@ -5,7 +5,7 @@ seo_title: "When Are LIVE Fest 2026 Winners Announced? | THUNDRR"
 description: "When TikTok names LIVE Fest 2026 winners: what it has said about Power League results, the Creator of 2026 finals and how past winners were announced."
 summary: "What TikTok has said about results, the Creator of 2026 finals and how past winners were named."
 date: 2026-12-07
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 icon: schedule
 image: "/assets/img/og/when-are-live-fest-winners-announced.jpg"
 cover_title: "LIVE Fest winners"
@@ -52,7 +52,7 @@ TikTok's November 13 [newsroom post](https://newsroom.tiktok.com/tiktok-live-fes
 | Power League | November 20 to December 6 | No public recap yet |
 | Fandom League and Talent League | December 9 to 15 | Not announced |
 | Global finals | December 17 to 21 | Not announced |
-| Regional events | From January 2027 | Not announced |
+| Regional events | From January 2027 ([New Orleans](/blog/tiktok-live-fest-new-orleans/) for the US) | Not announced |
 | Global gala in Tokyo | 2027, date not announced | Not announced |
 
 None of TikTok's pages we checked give a date for a winners announcement. Every date TikTok has published is in the [LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/).

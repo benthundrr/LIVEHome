@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Global Finals and the Tokyo Gala | THUNDRR"
 description: "What TikTok has said about the LIVE Fest 2026 global finals, the 2027 Tokyo gala and regional events, plus past hosts and what's still unconfirmed."
 summary: "The December finals window, the 2027 Tokyo gala, regional events and what TikTok hasn't announced yet."
 date: 2026-11-22
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 icon: schedule
 image: "/assets/img/og/live-fest-2026-global-finals-tokyo.jpg"
 cover_title: "Global finals and Tokyo"
@@ -23,7 +23,7 @@ faq:
   - q: "What is the date of the LIVE Fest 2026 Tokyo gala?"
     a: "TikTok hasn't announced it. TikTok says the gala is in Tokyo in 2027, and TikTok Japan says details of the global ceremony will be announced later."
   - q: "Is there a LIVE Fest regional event in the US in 2027?"
-    a: "TikTok says regional events begin in January 2027 across Southeast Asia, Latin America, Europe and the United States. It hasn't published a US date or city yet."
+    a: "TikTok says regional events begin in January 2027 across Southeast Asia, Latin America, Europe and the United States. TikTok's US LIVE account says LIVE Fest Regionals will be in New Orleans in February 2027, with no exact date or venue yet; see [LIVE Fest New Orleans](/blog/tiktok-live-fest-new-orleans/)."
   - q: "Where were past LIVE Fest global events held?"
     a: "TikTok's newsroom places them in Miami for LIVE Fest 2023, London on January 16, 2025 for LIVE Fest 2024, and Las Vegas on February 12, 2026 for LIVE Fest 2025."
 ---
