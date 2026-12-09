@@ -49,7 +49,7 @@ These are the dates TikTok has published so far, and where each one comes from. 
 | Talent League | Listed in the December 9 to 15 block, with no date line of its own | tiktok.com/livefest |
 | Global finals | December 17 to 21, 2026 | tiktok.com/livefest |
 | In-app competitions end | End of December 2026 | TikTok's November 13 newsroom announcement |
-| Regional events | From January 2027 | TikTok's November 13 newsroom announcement |
+| Regional events | From January 2027 | TikTok's November 13 newsroom announcement. The US event is in [New Orleans](/blog/tiktok-live-fest-new-orleans/), per TikTok's US LIVE account. |
 | Global gala | Tokyo, Japan, in 2027 | TikTok's November 13 newsroom announcement |
 
 > **Tip** The public page is the overview. The campaign page in your TikTok app shows your track, your rounds and the Event Rules for your region, so check it before you plan a week.

@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 USA: Who Can Join and the US Event | THUNDRR"
 description: "Can US creators join TikTok LIVE Fest 2026? Who is eligible, including Puerto Rico, plus the Creator Academy and what TikTok said about the US event."
 summary: "Eligibility in the US, the LIVE Fest Creator Academy, and what we know about the 2027 US regional event."
 date: 2026-11-24
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 icon: schedule
 image: "/assets/img/og/live-fest-2026-us-creators.jpg"
 cover_title: "LIVE Fest for US creators"
@@ -13,7 +13,7 @@ takeaways:
   - "US creators can take part in LIVE Fest 2026. TikTok's in-app Event Rules list the United States, including Puerto Rico, as an eligible region."
   - "You also need to be 18 or older, meet TikTok's requirements to go LIVE, use an eligible personal account and skip the VPN."
   - "TikTok is bringing back the LIVE Fest Creator Academy in the United States, with creator-led LIVE sessions to help you prepare."
-  - "TikTok says regional events begin in January 2027 and include the United States. It hasn't announced a US date or city."
+  - "TikTok says regional events begin in January 2027 and include the United States. TikTok's US LIVE account names New Orleans in February 2027 for LIVE Fest Regionals, with no exact date or venue announced yet."
   - "Last cycle, TikTok held a US Regional LIVE Fest on February 9 at Area 15 in Las Vegas."
 faq:
   - q: "Can you join TikTok LIVE Fest 2026 in the USA?"
@@ -23,7 +23,7 @@ faq:
   - q: "What is the LIVE Fest Creator Academy?"
     a: "TikTok describes it as creator-led LIVE sessions with practical tips on building engaging LIVE content and connecting with your audience. For 2026 it returns in participating markets across the United States, Vietnam, Indonesia and Latin America. TikTok hasn't published a 2026 session schedule."
   - q: "Is there a US LIVE Fest event in 2027?"
-    a: "TikTok says regional events begin in January 2027 across Southeast Asia, Latin America, Europe and the United States, ahead of the global gala in Tokyo. It hasn't announced a US date, city or venue yet."
+    a: "TikTok says regional events begin in January 2027 across Southeast Asia, Latin America, Europe and the United States, ahead of the global gala in Tokyo. TikTok's US LIVE account names New Orleans in February 2027 for LIVE Fest Regionals, with no exact date or venue announced yet."
   - q: "Where was the last US LIVE Fest event?"
     a: "TikTok's recap says Regional LIVE Fest for US creators took place on February 9 at Area 15 in Las Vegas, three days before Global LIVE Fest at Planet Hollywood on February 12."
 ---
@@ -98,7 +98,7 @@ TikTok hasn't published a 2026 session schedule. Watch TikTok LIVE in the app an
 
 ## The US regional event in 2027
 
-TikTok says regional events begin in January 2027 across Southeast Asia, Latin America, Europe and the United States, ahead of the global gala in Tokyo, Japan. That's all TikTok has said about the US event so far.
+TikTok says regional events begin in January 2027 across Southeast Asia, Latin America, Europe and the United States, ahead of the global gala in Tokyo, Japan. TikTok's US LIVE account, @tiktoklive_us, has since said LIVE Fest Regionals will be in New Orleans in February 2027, with no exact date or venue yet. What's known is in [LIVE Fest New Orleans](/blog/tiktok-live-fest-new-orleans/).
 
 The in-app rules say each creator can win only one offline invitation, and nobody is guaranteed one. Costs the invitation doesn't cover are on the creator. More on that is in [LIVE Fest 2026 prizes and rewards](/blog/live-fest-2026-prizes-rewards/).
 
@@ -123,7 +123,7 @@ TikTok also says nine regional LIVE Fest events took place around the world ahea
 
 Treat anything on this list as unannounced until TikTok publishes it. We'll update this page when it does.
 
-- **US regional event** No date, city or venue yet
+- **US regional event** New Orleans in February 2027, per TikTok's US LIVE account. No exact date or venue yet
 - **Who gets invited** TikTok hasn't said how US creators are chosen for the regional event
 - **Creator Academy sessions** No 2026 dates or schedule yet
 - **Tokyo gala** No date or venue yet. The [global finals and Tokyo](/blog/live-fest-2026-global-finals-tokyo/) guide tracks it
