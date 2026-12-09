@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Schedule: Dates, Finals, Tokyo Gala"
 description: "When TikTok LIVE Fest 2026 ends: Fandom League Dec 9-15, global finals Dec 17-21, then regional events from January 2027 and a global gala in Tokyo."
 summary: "Every LIVE Fest 2026 date TikTok has published so far, and the ones it hasn't announced yet."
 date: 2026-11-20
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 icon: schedule
 image: "/assets/img/og/live-fest-2026-schedule.jpg"
 quick_answer: "TikTok LIVE Fest 2026 ends with the global finals on December 17 to 21, after Fandom League on December 9 to 15. Power League ran from November 20 to December 6. TikTok's newsroom says the campaign began November 9, and TikTok's Japan announcement says the in-app ranking event opened November 6. Regional events start in January 2027, ahead of a global gala in Tokyo, and the gala date is not announced."
@@ -59,12 +59,12 @@ These are the dates TikTok has published so far, and where each one comes from. 
 
 Power League ran from November 20 to December 6, according to TikTok's [LIVE Fest page](https://www.tiktok.com/livefest). TikTok describes it as the league where creators race to climb up the rankings.
 
-Fandom League comes next, from December 9 to 15. TikTok's page describes it as the league where creators connect with their viewers and celebrate community. Talent League, where creators showcase their unique talents, sits in the same block on the page.
+Fandom League is running now, from December 9 to 15. TikTok's page describes it as the league where creators connect with their viewers and celebrate community. Talent League, where creators showcase their unique talents, sits in the same block on the page. Tracks and scoring are in our [Fandom League guide](/blog/live-fest-2026-fandom-league/), and the [Fandom League checklist](/blog/live-fest-fandom-league-checklist/) covers what to check before each LIVE.
 
 The global finals follow from December 17 to 21. TikTok's page calls them the ultimate stage where creators compete to be crowned Creator of 2026.
 
 - **Ended** Power League, November 20 to December 6
-- **Next** Fandom League and Talent League, from December 9
+- **Now** Fandom League, December 9 to 15, with Talent League in the same block
 - **Then** Global finals, December 17 to 21
 - **After** Regional events from January 2027, then the Tokyo gala
 {: .cards}
@@ -118,7 +118,7 @@ The dates above only help if you plan your LIVEs around them. These steps use wh
 
 1. **Power League has ended** It ran November 20 to December 6. Check your final totals on your campaign page.
 2. **Before Power League ended** TikTok's Event Rules say creators carry 5% of their points from one round to the next, up to a cap that varies by track. Confirm the cap on your campaign page.
-3. **Before December 9** Read your Fandom League track. TikTok's Event Rules assign it from your number of active fans as of a date on the campaign page. For Talent League, use the [Talent League prep checklist](/blog/live-fest-talent-league-checklist/).
+3. **During Fandom League, December 9 to 15** Read your Fandom League track. TikTok's Event Rules assign it from your number of active fans as of a date on the campaign page. Then work through the [Fandom League checklist](/blog/live-fest-fandom-league-checklist/). For Talent League, use the [Talent League prep checklist](/blog/live-fest-talent-league-checklist/).
 4. **Before the global finals** Remind viewers that Votes have to be sent manually. TikTok's rules say unused Votes expire at the end of the global finals. For the finals, use the [global finals prep checklist](/blog/live-fest-global-finals-checklist/).
 {: .steps}
 
