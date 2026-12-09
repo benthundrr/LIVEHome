@@ -129,7 +129,7 @@ Treat anything on this list as unannounced until TikTok publishes it. We'll upda
 - **Tokyo gala** No date or venue yet. The [global finals and Tokyo](/blog/live-fest-2026-global-finals-tokyo/) guide tracks it
 {: .cards}
 
-> **Heads up** Any page that gives a US regional date right now is guessing. Check TikTok's newsroom and your campaign page.
+> **Heads up** TikTok's US LIVE account names New Orleans in February 2027, but no exact date or venue has been announced, so treat any page giving an exact day as a guess. Check TikTok's newsroom and your campaign page.
 {: .callout .warn}
 
 ## How THUNDRR helps US creators in LIVE Fest
