@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Fandom League 2026: How It Works | THUNDRR"
 description: "How TikTok LIVE Fest 2026 Fandom League works, December 9 to 15: six tracks, scoring, how fans help and a prep checklist before it starts."
 summary: "Dates, tracks, scoring and a prep checklist for Fandom League, December 9 to 15."
 date: 2026-11-21
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 icon: gift
 image: "/assets/img/og/live-fest-2026-fandom-league.jpg"
 takeaways:
@@ -71,6 +71,8 @@ Two bonuses sit on top of that base. Confirm both on your campaign page.
 - **Match bonus** The highest-scoring match of the day that uses the 1-Coin FEST Gift counts as 5x points, and only that match counts.
 - **Double Blast** 2x points for 30 minutes. It ends if you end the LIVE. A Double Blast earned by advancing can be saved for the regional and global Fandom stages.
 {: .cards}
+
+To line up a match ahead of time, see [Wish for Matches](/blog/live-fest-wish-for-matches/).
 
 How Double Blast and Bonus Hour work, including the rule that they can't overlap, is in [Double Blast and Bonus Hour in LIVE Fest 2026](/blog/live-fest-2026-double-blast-bonus-hour/). The full scoring comparison across leagues is in [how LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/).
 

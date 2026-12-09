@@ -5,7 +5,7 @@ seo_title: "How to Win TikTok LIVE Battles | THUNDRR"
 description: "How TikTok LIVE Battles work and how to win them: match points, how to pick opponents, Power-ups, the final 30 seconds, and getting gifters ready."
 summary: "Match points, opponents, Power-ups and timing, based on how TikTok says LIVE matches work."
 date: 2026-11-14
-last_modified_at: 2026-11-14
+last_modified_at: 2026-12-09
 icon: battle
 image: "/assets/img/og/how-to-win-tiktok-live-battles.jpg"
 takeaways:
@@ -52,6 +52,8 @@ TikTok's Creator Networks page adds that eligible interactions count "depending 
 3. **Pick the type** Choose Solo match or Team match when it's offered.
 4. **Send the invite** The match starts once the other creator accepts.
 {: .steps}
+
+During LIVE Fest you can also plan a match ahead of time with TikTok's new tool; see [Wish for Matches](/blog/live-fest-wish-for-matches/).
 
 In a multi-host match, you can co-host with up to three other creators. Each team's points are the combined points of its members.
 
