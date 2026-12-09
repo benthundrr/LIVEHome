@@ -100,7 +100,7 @@ TikTok's sign-up video says five leagues open on November 20, each with its own 
 
 Power League is where creators "race to climb up the rankings." TikTok's Power League video calls it three tracks, Legend, Crown, and Rising, across three rounds, with the Creator of 2026 title as the goal. [How LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/) covers scoring. Which Gifts count for more is in [LIVE Fest 2026 Gifts: FEST Gifts and Vault Gifts](/blog/live-fest-2026-gifts/).
 
-Fandom League is where creators "connect with their viewers and celebrate community." The Fandom video says creators compete from December 9 to 15 in one of six tracks, across two rounds, for a place in the global finals.
+Fandom League is where creators "connect with their viewers and celebrate community." The Fandom video says creators compete from December 9 to 15 in one of six tracks, across two rounds, for a place in the global finals. Tracks and scoring are in our [Fandom League guide](/blog/live-fest-2026-fandom-league/).
 
 Talent League is where creators "showcase their unique talents." The Talent video names Music, Dancing, and Gaming tracks and two rounds. Creators confirm a track and then have to keep showing that talent.
 
@@ -110,7 +110,7 @@ Global finals, December 17 to 21 on the public page, are "the ultimate stage whe
 
 ## What to check in the app
 
-The public page is the overview. The campaign page is the rulebook for your account. TikTok's Event Rules say you can take part only if you meet the eligibility list, including age, region, and account type. The full region list and the conduct rules are in [LIVE Fest 2026 eligibility, prizes, and rules](/blog/live-fest-2026-rules/). If a word on the campaign page is new to you, the [LIVE Fest 2026 glossary](/blog/live-fest-2026-glossary/) explains each one.
+The public page is the overview. The campaign page is the rulebook for your account. TikTok's Event Rules say you can take part only if you meet the eligibility list, including age, region, and account type. The full region list and the conduct rules are in [LIVE Fest 2026 eligibility, prizes, and rules](/blog/live-fest-2026-rules/). If the campaign page won't let you take part, see [why you can't join LIVE Fest](/blog/why-cant-i-join-live-fest/). If a word on the campaign page is new to you, the [LIVE Fest 2026 glossary](/blog/live-fest-2026-glossary/) explains each one.
 
 Watching the leagues and the finals from that page is covered in [how to watch TikTok LIVE Fest 2026](/blog/how-to-watch-live-fest-2026/).
 
