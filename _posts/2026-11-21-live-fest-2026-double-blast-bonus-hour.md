@@ -5,7 +5,7 @@ seo_title: "Double Blast and Bonus Hour in LIVE Fest 2026 | THUNDRR"
 description: "What Double Blast and Bonus Hour are in TikTok LIVE Fest 2026, how to time them and the rules TikTok has published. Confirm the hour in the app."
 summary: "How Double Blast, Bonus Hour and the match bonus work, and how to time them."
 date: 2026-11-21
-last_modified_at: 2026-11-21
+last_modified_at: 2026-12-10
 icon: diamond
 image: "/assets/img/og/live-fest-2026-double-blast-bonus-hour.jpg"
 cover_title: "Double Blast and Bonus Hour"
@@ -77,6 +77,8 @@ Because the two bonuses can't overlap, the useful move is to treat them as two s
 4. **Don't end the LIVE mid-blast** Ending the LIVE ends the 30 minutes, and TikTok says you can't resume it.
 5. **Tell the room** Read the bonus out when it starts, so viewers send Gifts and Votes while the 2x is actually running.
 {: .steps}
+
+To let fans know when you'll be LIVE for a bonus window, see [how to schedule your TikTok LIVEs for LIVE Fest](/blog/schedule-tiktok-live-for-live-fest/).
 
 > **Heads up** A clock time copied from a video or a blog can be wrong for your region. Confirm the local time in the app.
 {: .callout .warn}

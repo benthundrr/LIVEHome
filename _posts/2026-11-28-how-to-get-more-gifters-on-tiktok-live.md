@@ -5,7 +5,7 @@ seo_title: "How to Get More Gifters on TikTok LIVE | THUNDRR"
 description: "How to get more gifters on TikTok LIVE: turn viewers into first-time gifters, recognize top supporters, grow your Fan Club and keep regulars coming back."
 summary: "Turn viewers into first-time gifters, recognize regulars, grow your Fan Club and keep supporters coming back."
 date: 2026-11-28
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 icon: gift
 image: "/assets/img/og/how-to-get-more-gifters-on-tiktok-live.jpg"
 cover_title: "Get more gifters on TikTok LIVE"
@@ -128,7 +128,7 @@ The Fan Club level is the one you can help with. It grows from time spent in you
 Supporters can only come back if they know when you'll be LIVE. TikTok's LIVE Studio lesson on [reaching more viewers with a schedule](https://www.tiktok.com/live/studio/help/article/Before-you-go-LIVE/Learn-to-reach-more-viewers-with-a-schedule) calls consistent LIVE streams the secret weapon.
 
 - **Post your schedule** TikTok suggests adding your LIVE schedule to your profile.
-- **Create a LIVE Event** TikTok's [Help Center](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/tiktok-live-events) says viewers can register and get notified, and the time shows in their local time.
+- **Create a LIVE Event** TikTok's [Help Center](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/tiktok-live-events) says viewers can register and get notified, and the time shows in their local time. For LIVE Fest, see [how to schedule your TikTok LIVEs for LIVE Fest](/blog/schedule-tiktok-live-for-live-fest/).
 - **Tease it** Post a short video with the event details before you go LIVE.
 - **Lean on your Fan Club** TikTok says fans get reminders when you go LIVE, and your next LIVE can appear in their feed.
 {: .cards}
