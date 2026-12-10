@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Prizes, Rewards and the Tokyo Gala | THUNDRR"
 description: "What LIVE Fest 2026 winners can get: the Creator of 2026 title, in-app rewards, swag, trophies and a possible Tokyo gala invite, plus what's unconfirmed."
 summary: "The honors, in-app rewards and gala invite TikTok describes for LIVE Fest 2026, and what is unconfirmed."
 date: 2026-11-23
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 icon: diamond
 image: "/assets/img/og/live-fest-2026-prizes-rewards.jpg"
 cover_title: "LIVE Fest 2026 prizes"
@@ -59,7 +59,7 @@ The Event Rules appear inside the TikTok app on your campaign page, not on TikTo
 
 ### Rewards and Diamonds
 
-The rules say top creators on the points boards can claim rewards and Diamonds, and TikTok treats the two separately. Rewards are whatever your module lists, and the rules say that list isn't complete.
+The rules say top creators on the points boards can claim rewards and Diamonds, and TikTok treats the two separately. Rewards are whatever your module lists, and the rules say that list isn't complete. For how LIVE Fest points and Diamonds differ, see [LIVE Fest points vs Diamonds](/blog/live-fest-points-vs-diamonds/).
 
 ### Virtual rewards
 

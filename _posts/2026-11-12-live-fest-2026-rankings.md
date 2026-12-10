@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Points and Rankings | THUNDRR"
 description: "How TikTok scores LIVE Fest 2026: Gifts, Votes, Power League tracks, Double Blast, and what to confirm on your campaign page."
 summary: "How Gifts, Votes, tracks, and bonuses become LIVE Fest 2026 points."
 date: 2026-11-12
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-10
 icon: diamond
 cover_frame: f05
 image: "/assets/img/og/live-fest-2026-rankings.jpg"
@@ -31,7 +31,7 @@ faq:
 
 ## What points do in LIVE Fest
 
-LIVE Fest ranks creators with points. TikTok's Event Rules say points collected in each phase rank creators on leaderboards, and top creators receive rewards and honor titles. Diamonds are a separate measure. The rules say Diamonds reflect engagement and popularity, and Rewards are separate from any Diamonds TikTok allocates.
+LIVE Fest ranks creators with points. TikTok's Event Rules say points collected in each phase rank creators on leaderboards, and top creators receive rewards and honor titles. Diamonds are a separate measure. How the two differ is in [LIVE Fest points vs Diamonds](/blog/live-fest-points-vs-diamonds/). The rules say Diamonds reflect engagement and popularity, and Rewards are separate from any Diamonds TikTok allocates.
 
 Early points from the sign-up missions carry into the overall Power League leaderboard on a 1:1 basis. [What TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/) covers that sign-up window. After sign-up, each league has its own ways to add points. The amounts below are the ones TikTok printed in the campaign videos and Event Rules. The public overview is on the [LIVE Fest page](https://www.tiktok.com/livefest). If your campaign page shows another rate, use the page.
 
