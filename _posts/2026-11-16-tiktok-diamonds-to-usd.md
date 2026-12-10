@@ -5,7 +5,7 @@ seo_title: "TikTok Diamonds to USD: How LIVE Gifts Pay | THUNDRR"
 description: "How TikTok LIVE Gifts become Diamonds and then US dollars, what TikTok's own policy says about the rate, and where to check your balance."
 summary: "How Coins, Gifts and Diamonds connect, what TikTok publishes about the rate, and where to see your balance."
 date: 2026-11-16
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 icon: diamond
 cover_frame: f02
 image: "/assets/img/og/tiktok-diamonds-to-usd.jpg"
@@ -30,7 +30,7 @@ faq:
 
 ## Coins vs Gifts vs Diamonds
 
-Three virtual items sit between a viewer's wallet and your payout. TikTok's [Virtual Items Policy](https://www.tiktok.com/legal/page/global/virtual-items/en) defines each one.
+Three virtual items sit between a viewer's wallet and your payout. TikTok's [Virtual Items Policy](https://www.tiktok.com/legal/page/global/virtual-items/en) defines each one. During LIVE Fest, Gifts also add campaign points, which are separate from Diamonds; see [LIVE Fest points vs Diamonds](/blog/live-fest-points-vs-diamonds/).
 
 | Item | Who has it | What TikTok says about it |
 |---|---|---|
