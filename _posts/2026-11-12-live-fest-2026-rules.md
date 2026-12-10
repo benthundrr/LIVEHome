@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Rules: Who Can Enter, Gifts and Votes | THUNDR
 description: "LIVE Fest 2026 rules on one page: 18+ (19 in Korea), which regions can enter, how Gifts and Votes score, how to take part and what gets a creator removed."
 summary: "Eligibility, fan Votes, rewards, and the conduct rules TikTok published."
 date: 2026-11-12
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
 icon: safety
 cover_frame: f06
 image: "/assets/img/og/live-fest-2026-rules.jpg"
@@ -56,6 +56,8 @@ Viewers have their own missions. During sign-up they can invite creators, view t
 Votes only count when the viewer sends them. The rules say Votes must be sent manually during Power League, Fandom League, Talent League, and the global finals, and that 1 Vote = 1 point. Unused Votes expire at the end of the global finals, at the time shown on the page. Votes cannot be moved between accounts. If a video that earned Votes is removed or set to private before the campaign ends, those Votes are deducted. Plain definitions of Votes, FEST Gifts and the other campaign terms are in the [LIVE Fest 2026 glossary](/blog/live-fest-2026-glossary/).
 
 Gifts are the other half of support. [How LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/) has the Coin rates from TikTok's league videos. In Fandom League, one viewer's Gifts are capped at 300,000 points a day from FEST Gifts or regular Gifts.
+
+How Fandom League tracks, rounds and that daily cap work is in [LIVE Fest Fandom League 2026: how it works](/blog/live-fest-2026-fandom-league/). The [Fandom League checklist](/blog/live-fest-fandom-league-checklist/) covers what to check while the league runs December 9 to 15.
 
 > Tell viewers to send the Vote from the campaign screen. A Gift and a Vote are both support, and only the Vote that is sent becomes a point.
 {: .pull}

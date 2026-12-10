@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Points: Double Blast, Bonus Hour, Votes | THUNDRR"
 description: "How to get more TikTok LIVE Fest 2026 points: Double Blast is 2x for 30 minutes, Bonus Hour is a daily 2x window, and how Votes and FEST Gifts score."
 summary: "Tactics for every round, built only on the LIVE Fest scoring TikTok has published."
 date: 2026-11-20
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 icon: growth
 image: "/assets/img/og/how-to-get-more-points-live-fest.jpg"
 quick_answer: "Double Blast is a 2x points boost in TikTok LIVE Fest 2026 that lasts 30 minutes, unlocks once a day and can't run during Bonus Hour, TikTok's daily 2x window. To get more points, go LIVE for Bonus Hour, save Double Blast for a strong stretch, remind viewers to send their Votes and make your best match of the day count. Confirm every rate on your campaign page."
@@ -26,6 +26,8 @@ faq:
     a: "No. TikTok's Event Rules say Votes must be sent manually, and 1 Vote = 1 point. Unused Votes expire at the end of the global finals. Confirm on your campaign page."
   - q: "Can an agency get me more LIVE Fest points?"
     a: "No agency can add points or place you on a leaderboard. TikTok scores the campaign. A creator network can help you read your campaign page and plan your LIVEs. Wondering whether an agency can help? See [can a TikTok LIVE agency help in LIVE Fest?](/blog/tiktok-live-agency-live-fest/)."
+  - q: "How does TikTok LIVE Fest work?"
+    a: "TikTok LIVE Fest 2026 is TikTok's year-end celebration for LIVE creators and viewers, with in-app competitions through the end of December and global finals on December 17 to 21. Eligible creators sign up by tapping I'm in on the campaign page, then compete in leagues such as Power League, Fandom League and Talent League, scored with the point values and Event Rules on that page. Fandom League runs December 9 to 15, and viewers support creators with Gifts and with Votes they send manually, at 1 Vote = 1 point."
 ---
 
 ## What earns points
@@ -96,7 +98,7 @@ The December leagues reward different things, so plan for them before Power Leag
 
 Once your Talent track is confirmed, TikTok's rules say your LIVE has to keep showing that talent, or you may be removed from Talent League. Stay on the track you picked.
 
-Dates for each league are in the [TikTok LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/).
+Dates for each league are in the [TikTok LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/). How Fandom League tracks, the daily Gift cap and the 5x match work is in [LIVE Fest Fandom League 2026: how it works](/blog/live-fest-2026-fandom-league/). The [Fandom League checklist](/blog/live-fest-fandom-league-checklist/) covers what to check while the league runs December 9 to 15.
 
 ## Protect the points you earn
 
