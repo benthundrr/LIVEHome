@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Fandom League Day-Before Checklist | THUNDRR"
 description: "LIVE Fest 2026 Fandom League starts December 9. A day-before checklist: check your track and scoring, get viewers sending Votes and stay eligible."
 summary: "Fandom League opens December 9. What to check, plan and tell your viewers the day before."
 date: 2026-12-08
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 icon: schedule
 image: "/assets/img/og/live-fest-fandom-league-checklist.jpg"
 cover_title: "Fandom League checklist"
@@ -83,6 +83,8 @@ Fandom League is about your community, so the last LIVE before December 9 is the
 - **Spread the support** Because one viewer's Gift points stop at 300,000 a day, support from more viewers can count for more than one big gifter.
 - **Keep Vote videos up** Votes earned by a video are deducted if that video is removed or set to private before the campaign ends.
 {: .cards}
+
+To set up LIVE Events so fans get reminded, see [how to schedule your TikTok LIVEs for LIVE Fest](/blog/schedule-tiktok-live-for-live-fest/).
 
 Share [how fans vote and support a creator in LIVE Fest 2026](/blog/live-fest-vote-how-fans-support-creators/) with your viewers, so they know where to collect and send Votes. Votes can't be moved between accounts, and unused Votes expire at the end of the global finals, at the time shown on the campaign page.
 
