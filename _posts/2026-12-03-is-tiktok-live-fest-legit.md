@@ -5,7 +5,7 @@ seo_title: "Is TikTok LIVE Fest Legit? How to Spot Scams | THUNDRR"
 description: "Yes, LIVE Fest is TikTok's own annual LIVE campaign. Here is how to tell real LIVE Fest messages from scams selling Votes, ranks or prize claims."
 summary: "LIVE Fest is run by TikTok. How to check a LIVE Fest message, what no one can sell you and how to report it."
 date: 2026-12-03
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 icon: safety
 image: "/assets/img/og/is-tiktok-live-fest-legit.jpg"
 cover_title: "Is LIVE Fest legit?"
@@ -98,7 +98,7 @@ TikTok's Safety Center says TikTok doesn't allow attempts to defraud or scam its
 
 1. **Don't reply or tap the link** TikTok's advice is that when in doubt, don't engage.
 2. **Check the campaign page** Look for the same prize, warning or result inside the TikTok app.
-3. **Report it** Press and hold on the video, comment or message, tap Report and choose fraud and scams. TikTok's [reporting guide](https://www.tiktok.com/safety/en/tools-and-guides/reporting) covers accounts, comments, direct messages, LIVEs and posts.
+3. **Report it** Press and hold on the video, comment or message, tap Report and choose fraud and scams. TikTok's [reporting guide](https://www.tiktok.com/safety/en/tools-and-guides/reporting) covers accounts, comments, direct messages, LIVEs and posts. To report a LIVE or an account you think is cheating in the campaign, see [how to report cheating in TikTok LIVE Fest](/blog/report-cheating-live-fest/).
 4. **Lock down your account** TikTok's Security Checkup tool shows your security settings in one place, including two-step verification and the devices signed in to your account.
 {: .steps}
 

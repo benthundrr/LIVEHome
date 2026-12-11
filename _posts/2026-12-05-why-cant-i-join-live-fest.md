@@ -112,7 +112,7 @@ Viewers have rules too. Votes count only when a viewer sends them by hand, at 1 
 
 ## Warned or removed from LIVE Fest
 
-TikTok's campaign notices tell creators they can be removed for cheating, and that an eligibility warning can arrive in the TikTok inbox with a way to appeal if they believe it's wrong. Read that notice first, because it names the problem.
+TikTok's campaign notices tell creators they can be removed for cheating, and that an eligibility warning can arrive in the TikTok inbox with a way to appeal if they believe it's wrong. Read that notice first, because it names the problem. Fans who see a LIVE or an account they think broke the rules can follow [how to report cheating in TikTok LIVE Fest](/blog/report-cheating-live-fest/).
 
 The Event Code of Conduct lists examples such as bullying and harassment, dangerous acts, unoriginal or previously published LIVE content, hate, crime and fraud, spam, fake engagement, and asking for Gifts by inflaming a sensitive topic. Talent League adds a content rule: once your track is set, your LIVE has to keep showing that talent.
 

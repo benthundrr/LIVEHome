@@ -5,7 +5,7 @@ seo_title: "How to Add a Moderator on TikTok LIVE | THUNDRR"
 description: "How to add a moderator on TikTok LIVE, what moderators can do with the permissions you give them, and how to become a moderator for a creator you watch."
 summary: "Adding moderators in the app and LIVE Studio, what they can do, and how viewers become one."
 date: 2026-12-08
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 icon: safety
 image: "/assets/img/og/tiktok-live-moderators.jpg"
 cover_title: "TikTok LIVE moderators"
@@ -123,7 +123,7 @@ Once you're added, TikTok's Help Center says you can manage comments by tapping 
 
 Moderators are your first line in the chat, so agree on a few house rules before you go LIVE.
 
-- **Scam messages** If someone in chat offers to sell Votes, points or a LIVE Fest rank, mute or block them and report it. Warning signs are in [is TikTok LIVE Fest legit](/blog/is-tiktok-live-fest-legit/).
+- **Scam messages** If someone in chat offers to sell Votes, points or a LIVE Fest rank, mute or block them and report it. Warning signs are in [is TikTok LIVE Fest legit](/blog/is-tiktok-live-fest-legit/). The steps to report a LIVE or an account are in [how to report cheating in TikTok LIVE Fest](/blog/report-cheating-live-fest/).
 - **Guidelines** Filter or report comments that break TikTok's [Community Guidelines](https://www.tiktok.com/community-guidelines/en). What happens when a LIVE breaks the rules is in [TikTok LIVE bans and restrictions](/blog/tiktok-live-ban-restriction/).
 - **Younger viewers** TikTok's LIVE Safety Guide says Gifts are for viewers 18 and older, or 19 in South Korea. The Help Center says creators can use Audience controls to limit a LIVE to viewers who are at least 18.
 - **Replays** After a LIVE, TikTok's LIVE Safety Guide says you can review LIVE Replay for up to 30 days.
