@@ -5,7 +5,7 @@ seo_title: "What Are Fest Votes on TikTok? How to Vote in LIVE Fest"
 description: "Fest Votes are points fans collect from missions in the TikTok app and send to a LIVE Fest 2026 creator by hand. 1 Vote = 1 point. How to send them."
 summary: "A guide creators can share: how to collect Votes, send them, and support a creator with Gifts."
 date: 2026-11-24
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 icon: gift
 image: "/assets/img/og/live-fest-vote-how-fans-support-creators.jpg"
 cover_title: "Vote in LIVE Fest 2026"
@@ -122,7 +122,7 @@ Round days sit inside the app. The full calendar is in the [LIVE Fest 2026 sched
 
 ## Rules fans should know
 
-The Event Rules cover viewers as well as creators. Breaking them can cost the creator you're trying to help. The full list is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/).
+The Event Rules cover viewers as well as creators. Breaking them can cost the creator you're trying to help. The full list is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/). Age rules for fans, including what teen accounts can do, are in [LIVE Fest age requirement](/blog/live-fest-age-requirement/).
 
 - **Age and region** The eligibility list starts at 18, or 19 in Korea, and you have to be in a listed region. Check the campaign page before you take part.
 - **No fake engagement** Bots, agents, third-party plugins or any method used to fake engagement or collect points can get access blocked.

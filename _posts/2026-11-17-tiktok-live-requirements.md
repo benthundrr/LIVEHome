@@ -46,7 +46,7 @@ TikTok's Help Center page [What is TikTok LIVE?](https://support.tiktok.com/en/l
 
 ### The age rule
 
-TikTok's [age requirements page](https://support.tiktok.com/en/safety-hc/account-and-user-safety/age-requirements-for-tiktok-live) says you must be aged 18 or older to go LIVE. TikTok may ask you to confirm your age before you go LIVE, depending on factors such as your location or whether you've already done so.
+TikTok's [age requirements page](https://support.tiktok.com/en/safety-hc/account-and-user-safety/age-requirements-for-tiktok-live) says you must be aged 18 or older to go LIVE. TikTok may ask you to confirm your age before you go LIVE, depending on factors such as your location or whether you've already done so. For LIVE Fest specifically, see [the LIVE Fest age requirement](/blog/live-fest-age-requirement/).
 
 TikTok bases your LIVE eligibility on your confirmed age. If it can't confirm your age, you won't be able to go LIVE. TikTok's [Community Guidelines](https://www.tiktok.com/community-guidelines/en/accounts-features) repeat the rule: you must be 18 and older to go LIVE. For the badge TikTok gives some LIVE creators, read [how to get the TikTok LIVE Pro badge](/blog/tiktok-live-pro-badge/).
 

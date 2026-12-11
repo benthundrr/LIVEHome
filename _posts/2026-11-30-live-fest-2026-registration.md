@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Registration: Join Late | THUNDRR"
 description: "How to register for TikTok LIVE Fest 2026 after the sign-up round, what a late sign-up still lets you enter in December, and what TikTok hasn't confirmed."
 summary: "Where to sign up now, what you can still enter in December, and what a late sign-up gives up."
 date: 2026-11-30
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 icon: schedule
 image: "/assets/img/og/live-fest-2026-registration.jpg"
 cover_title: "Join LIVE Fest late"
@@ -105,7 +105,7 @@ Crossover League is for short-video creators who also go LIVE. TikTok's Crossove
 
 ## Joining late as a viewer
 
-Viewers can join at any point too. During the main competition, TikTok's rules name missions that earn Votes, including a daily visit to the campaign page, sending any Gift, a daily Coin recharge and posting with TikTok's LIVE Fest templates. The Vote count for each mission is on the campaign page.
+Viewers can join at any point too. Viewers under 18 should check [the LIVE Fest age requirement](/blog/live-fest-age-requirement/) first. During the main competition, TikTok's rules name missions that earn Votes, including a daily visit to the campaign page, sending any Gift, a daily Coin recharge and posting with TikTok's LIVE Fest templates. The Vote count for each mission is on the campaign page.
 
 Votes only count when a viewer sends them by hand, at 1 Vote = 1 point. Confirm on your campaign page. TikTok's rules say unused Votes expire at the end of the global finals and can't be moved between accounts. Share [how fans vote in LIVE Fest 2026](/blog/live-fest-vote-how-fans-support-creators/) with your viewers before Fandom League starts.
 
