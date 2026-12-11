@@ -5,7 +5,7 @@ seo_title: "Why Can't I Join TikTok LIVE Fest 2026? | THUNDRR"
 description: "Can't join TikTok LIVE Fest 2026? The eligibility rules that block creators, from age and region to account type, VPNs and second accounts."
 summary: "The rules that keep creators out of LIVE Fest 2026, and what to check before you try again."
 date: 2026-12-05
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-11
 icon: safety
 image: "/assets/img/og/why-cant-i-join-live-fest.jpg"
 cover_title: "Can't join LIVE Fest?"
@@ -55,6 +55,8 @@ TikTok's Event Rules list these eligibility lines. Find the one you miss before 
 | Account | Not a Business, Organizational, e-commerce promotion, government, politician or political party account | Your account type in settings |
 | Independence | Not a TikTok employee, officer or contractor, and no VPN or tool that hides your location | Any VPN on your phone |
 | Conduct | Follow TikTok's User Terms and the Event Code of Conduct | Any notice in your TikTok inbox |
+
+The full age rules for competing, gifting and watching are in [LIVE Fest age requirement: who can compete, watch and gift](/blog/live-fest-age-requirement/).
 
 TikTok's rules add that meeting every line doesn't guarantee a place. TikTok can deny or end access if it reasonably believes you broke the rules.
 

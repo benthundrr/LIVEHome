@@ -5,7 +5,7 @@ seo_title: "How to Watch TikTok LIVE Fest 2026 and the Gala | THUNDRR"
 description: "Where to watch TikTok LIVE Fest 2026: the in-app leagues and finals, the accounts TikTok posts updates on, and what's known about the Tokyo gala stream."
 summary: "Where to follow the leagues, the finals and the Tokyo gala, and which TikTok accounts carry the updates."
 date: 2026-12-01
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 icon: schedule
 image: "/assets/img/og/how-to-watch-live-fest-2026.jpg"
 cover_title: "How to watch LIVE Fest"
@@ -31,7 +31,7 @@ faq:
 
 ## The short answer
 
-LIVE Fest 2026 is a TikTok LIVE campaign, so most of it happens inside the TikTok app. You watch it by watching the creators who are competing when they go LIVE.
+LIVE Fest 2026 is a TikTok LIVE campaign, so most of it happens inside the TikTok app. You watch it by watching the creators who are competing when they go LIVE. Teen accounts can watch too; what they can and can't do is in [LIVE Fest age requirement](/blog/live-fest-age-requirement/).
 
 TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, while TikTok Japan's November 13 [press announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6. Both say the in-app competitions run through the end of December.
 

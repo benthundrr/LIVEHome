@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Rules: Who Can Enter, Gifts and Votes | THUNDR
 description: "LIVE Fest 2026 rules on one page: 18+ (19 in Korea), which regions can enter, how Gifts and Votes score, how to take part and what gets a creator removed."
 summary: "Eligibility, fan Votes, rewards, and the conduct rules TikTok published."
 date: 2026-11-12
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 icon: safety
 cover_frame: f06
 image: "/assets/img/og/live-fest-2026-rules.jpg"
@@ -44,6 +44,8 @@ You are eligible only if all of these are true:
 - **Independence** You are not an employee, officer, or contractor of TikTok, and you are not using a VPN or another tool that hides your location.
 - **Conduct** You follow TikTok's User Terms and the Event Code of Conduct the whole time.
 {: .cards}
+
+Every age rule, for creators, gifters and viewers, is in [LIVE Fest age requirement](/blog/live-fest-age-requirement/).
 
 The region list is long, and it is grouped. It includes the United States, including Puerto Rico, Canada, a Spanish Latin America group, Brazil, the United Kingdom, much of Europe, Japan, South Korea, Indonesia, Vietnam, and an Oceania group that includes Australia and New Zealand. Read the full list on the campaign page before you assume a country is in. Your supporter region is separate: the rules set it from the device location of your first Gift after the regional competition begins, and it stays fixed for the rest of LIVE Fest 2026.
 
