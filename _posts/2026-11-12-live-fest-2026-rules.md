@@ -80,6 +80,8 @@ TikTok can block or end your access to the Event and to rewards, at its discreti
 
 The Event Code of Conduct adds the behavior standard. TikTok's examples include bullying and harassment, dangerous acts, unoriginal or previously published LIVE content, hate, crime and fraud, spam, fake engagement, and asking for Gifts by inflaming a sensitive topic. Collusion, cheating, and unapproved tools sit in the same section. A notice in the campaign strings tells creators they can be removed for cheating, and that an eligibility warning can arrive in the inbox with a way to appeal if they believe it is wrong.
 
+Fans who see cheating on a LIVE or an account can follow [how to report cheating in TikTok LIVE Fest](/blog/report-cheating-live-fest/).
+
 Talent League has a content rule of its own. After you confirm a track, you have to keep showing that talent. Gaming creators also have a standard that at least 50% of the LIVE features gaming-related content. Music creators have to include music performance or audience interaction and have the rights to the music. Dancing creators have to keep dancing as the core of the LIVE. Missing those standards can revoke eligibility for the league.
 
 Rewards have a deadline too. If you do not follow the claim instructions on time, you are disqualified from that reward. If a winner cannot be confirmed, the reward can be forfeited and offered to the next person under the same criteria.

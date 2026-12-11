@@ -125,7 +125,7 @@ Round days sit inside the app. The full calendar is in the [LIVE Fest 2026 sched
 The Event Rules cover viewers as well as creators. Breaking them can cost the creator you're trying to help. The full list is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/). Age rules for fans, including what teen accounts can do, are in [LIVE Fest age requirement](/blog/live-fest-age-requirement/).
 
 - **Age and region** The eligibility list starts at 18, or 19 in Korea, and you have to be in a listed region. Check the campaign page before you take part.
-- **No fake engagement** Bots, agents, third-party plugins or any method used to fake engagement or collect points can get access blocked.
+- **No fake engagement** Bots, agents, third-party plugins or any method used to fake engagement or collect points can get access blocked. How to report a LIVE or an account is in [how to report cheating in TikTok LIVE Fest](/blog/report-cheating-live-fest/).
 - **One account** Taking part with more than one account is against the rules.
 - **No VPN** A VPN or other tool that hides your location fails the eligibility rules.
 - **Your supporter region** The rules set it from the device location of your first Gift after the regional competition begins. It stays fixed for the rest of LIVE Fest 2026.

@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Points Not Counting or Missing? What to Check"
 description: "LIVE Fest 2026 points missing or low? Totals aren't final until TikTok confirms them. Check for unsent Votes, Double Blast timing and the Fandom Gift cap."
 summary: "The reasons TikTok's own rules give for points that don't show up, and what to check on your campaign page."
 date: 2026-11-25
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 icon: safety
 image: "/assets/img/og/live-fest-points-not-counting.jpg"
 cover_title: "LIVE Fest points not counting?"
@@ -91,7 +91,7 @@ Some problems don't just lower a score. TikTok's rules let it block access to th
 
 - **Fake engagement** Bots, agents, third-party plugins or any method used to fake engagement or collect points
 - **More than one account** Taking part with a second account
-- **Hiding your location** A VPN or another tool that hides your location fails the eligibility rules
+- **Hiding your location** A VPN or another tool that hides your location fails the eligibility rules. Fans who see fake engagement or a VPN can follow [how to report cheating in TikTok LIVE Fest](/blog/report-cheating-live-fest/).
 - **Missing a reward deadline** Failing to claim a reward on time can forfeit that reward
 {: .cards}
 
