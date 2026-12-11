@@ -1,11 +1,11 @@
 ---
 title: "What is TikTok LIVE Backstage? What creators should know"
 accent: "creators should know"
-seo_title: "What Is TikTok LIVE Backstage? A Creator's Guide | THUNDRR"
-description: "What TikTok LIVE Backstage is, who can log in, what data your agency can see, and how flares, Promote coupons and campaigns work, from TikTok's own pages."
+seo_title: "TikTok LIVE Backstage: What It Is, Login and Who Can Use It | THUNDRR"
+description: "What TikTok LIVE Backstage is, who can log in (only registered Creator Networks), what your agency can see, and where creators fit in through Agency Center."
 summary: "Who can use TikTok's Creator Network platform, what your agency sees, and where you fit in as a creator."
 date: 2026-12-06
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-11
 icon: agency
 image: "/assets/img/og/what-is-tiktok-live-backstage.jpg"
 cover_title: "TikTok LIVE Backstage"
