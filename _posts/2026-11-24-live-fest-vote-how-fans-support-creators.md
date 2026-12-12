@@ -5,7 +5,7 @@ seo_title: "What Are Fest Votes on TikTok? How to Vote in LIVE Fest"
 description: "Fest Votes are points fans collect from missions in the TikTok app and send to a LIVE Fest 2026 creator by hand. 1 Vote = 1 point. How to send them."
 summary: "A guide creators can share: how to collect Votes, send them, and support a creator with Gifts."
 date: 2026-11-24
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 icon: gift
 image: "/assets/img/og/live-fest-vote-how-fans-support-creators.jpg"
 cover_title: "Vote in LIVE Fest 2026"
@@ -104,7 +104,7 @@ You don't have to spend to help. Votes from missions that need no Coins still ad
 Points can be worth double during two windows. Both are covered in [Double Blast and Bonus Hour in LIVE Fest 2026](/blog/live-fest-2026-double-blast-bonus-hour/).
 
 - **Bonus Hour** A daily window of 2x points on Gifts and Votes, according to TikTok's Power League materials. Confirm the local time in the app.
-- **Double Blast** A 30-minute 2x window the creator unlocks during their LIVE, once a day. It ends if the LIVE ends, and it can't be used during Bonus Hour.
+- **Double Blast** A 30-minute 2x window the creator starts during their LIVE, once a day. It ends if the LIVE ends, and it can't be used during Bonus Hour.
 {: .cards}
 
 If your creator announces Double Blast or Bonus Hour, that's the time to send. Points sent before or after the window don't get the 2x. Confirm on your campaign page.
@@ -133,6 +133,8 @@ The Event Rules cover viewers as well as creators. Breaking them can cost the cr
 
 > **Heads up** Nobody outside TikTok can sell you Votes or a shortcut to the top of a board. TikTok runs the leaderboards, and fake engagement can get a creator removed. How to tell real LIVE Fest messages from scams is in [is TikTok LIVE Fest legit?](/blog/is-tiktok-live-fest-legit/).
 {: .callout .warn}
+
+Muted or can't see your comments? The reasons TikTok gives are in [why you can't comment on a TikTok LIVE](/blog/why-cant-i-comment-on-tiktok-live/).
 
 ## For creators: share this with your viewers
 

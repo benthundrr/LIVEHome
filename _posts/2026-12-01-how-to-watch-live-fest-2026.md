@@ -79,6 +79,8 @@ Don't read a board in the last minute of a round as the result. TikTok's rules s
 
 Bonus Hour and Double Blast can double points while they run. Check your campaign page for the rules, and the Bonus Hour time in your area is something to check in the app. The full fan guide is [how fans vote and support a creator in LIVE Fest 2026](/blog/live-fest-vote-how-fans-support-creators/).
 
+If your comments don't show in a LIVE Fest chat, see [why you can't comment on a TikTok LIVE](/blog/why-cant-i-comment-on-tiktok-live/).
+
 {% include cta.html title="Competing in LIVE Fest?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Where TikTok posts LIVE Fest updates
