@@ -5,7 +5,7 @@ seo_title: "How to Schedule TikTok LIVEs for LIVE Fest | THUNDRR"
 description: "How to schedule a TikTok LIVE Event for LIVE Fest 2026, how fans register to get notified, and the dates and bonus windows to plan your LIVEs around."
 summary: "Set up LIVE Events, get fans registered and plan your LIVEs around the LIVE Fest dates."
 date: 2026-12-10
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 icon: schedule
 image: "/assets/img/og/schedule-tiktok-live-for-live-fest.jpg"
 cover_title: "Schedule your LIVEs for LIVE Fest"
@@ -82,6 +82,8 @@ Send this section to your viewers. TikTok's help page describes the same steps f
 {: .cards}
 
 When you post the time anywhere outside TikTok, write your time zone next to it so nobody shows up an hour late.
+
+If a fan misses your LIVE, what they can watch later is in [LIVE Fest replays](/blog/live-fest-replays/).
 
 Fans can also support you with Votes. TikTok's Event Rules say viewers collect Votes by completing missions, and 1 Vote = 1 point. Check your campaign page. More on that is in [how fans can vote in LIVE Fest](/blog/live-fest-vote-how-fans-support-creators/).
 

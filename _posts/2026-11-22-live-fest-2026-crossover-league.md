@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Crossover League and Crossover Icon | THUNDRR"
 description: "How the LIVE Fest 2026 Crossover League works for short-video creators: what earns points, the levels, the Crossover Icon board and what's unconfirmed."
 summary: "What earns Crossover points, how the levels work, and what it takes to chase a Crossover Icon spot."
 date: 2026-11-22
-last_modified_at: 2026-11-22
+last_modified_at: 2026-12-12
 icon: growth
 image: "/assets/img/og/live-fest-2026-crossover-league.jpg"
 cover_title: "Crossover League"
@@ -87,6 +87,8 @@ Crossover League rewards both halves of your account. These steps come straight 
 > Your videos bring people in and your LIVEs keep them, and Crossover League counts both.
 {: .pull}
 
+To turn a moment from your LIVE into a short video, clip it from your replay. The steps are in [LIVE Fest replays](/blog/live-fest-replays/).
+
 Tactics that work across all of LIVE Fest are in [how to get more points in TikTok LIVE Fest 2026](/blog/how-to-get-more-points-live-fest/). Double Blast and Bonus Hour are covered in [Double Blast and Bonus Hour in LIVE Fest 2026](/blog/live-fest-2026-double-blast-bonus-hour/). TikTok's Crossover post doesn't mention either one, so check your campaign page before you count on them, and confirm the Bonus Hour local time in the app.
 
 ## Last year's winner and what's unconfirmed
@@ -97,7 +99,7 @@ Some Crossover details aren't public. TikTok shows them in the app, or hasn't pu
 
 - **Dates** TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) lists Power League, Fandom League and the global finals, with no Crossover League date line.
 - **Point rates and thresholds** These are on your campaign page in the app.
-- **Level rewards** TikTok's video mentions level rewards, and the campaign page shows what each level unlocks.
+- **Level rewards** TikTok's video mentions level rewards, and the campaign page shows what you get at each level.
 - **Link to the global finals** The global finals run December 17 to 21 on TikTok's page. TikTok hasn't said how the Global Crossover Leaderboard fits with them.
 {: .cards}
 
