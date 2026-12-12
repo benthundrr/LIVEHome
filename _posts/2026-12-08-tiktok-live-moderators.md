@@ -101,6 +101,8 @@ In LIVE Studio, you get a notification when a moderator starts or stops a poll o
 
 TikTok's Help Center says a muted viewer is notified and can't comment until the mute ends or they're unmuted. A blocked viewer is notified and can't watch the creator's LIVE videos unless unblocked, and a block also stops them interacting through the creator's posts, profile or direct messages.
 
+What a muted or filtered viewer sees, and what they can do, is in [why you can't comment on a TikTok LIVE](/blog/why-cant-i-comment-on-tiktok-live/).
+
 > Pick moderators who know your community, then give them only the tools their job needs.
 {: .pull}
 

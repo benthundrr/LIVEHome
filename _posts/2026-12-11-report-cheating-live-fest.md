@@ -5,7 +5,7 @@ seo_title: "How to Report Cheating in TikTok LIVE Fest | THUNDRR"
 description: "How fans can report a LIVE or an account they think is cheating in TikTok LIVE Fest 2026, what the Event Rules ban, and what TikTok says it may do."
 summary: "How to report a LIVE or an account in LIVE Fest, what counts as rule-breaking and what happens next."
 date: 2026-12-11
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-12
 icon: safety
 image: "/assets/img/og/report-cheating-live-fest.jpg"
 cover_title: "Report cheating in LIVE Fest"
@@ -69,7 +69,7 @@ Report the LIVE while it's on, when you see the behavior. TikTok's [Help Center]
 4. **Submit** Follow the steps and tap Submit.
 {: .steps}
 
-If your app doesn't match these steps, update the TikTok app first. Comments in a LIVE are a separate case. Creators and their moderators can filter and report those, as covered in [TikTok LIVE moderators](/blog/tiktok-live-moderators/).
+If your app doesn't match these steps, update the TikTok app first. Comments in a LIVE are a separate case. Creators and their moderators can filter and report those, as covered in [TikTok LIVE moderators](/blog/tiktok-live-moderators/). If you were muted or blocked in a LIVE yourself, what that means is in [why you can't comment on a TikTok LIVE](/blog/why-cant-i-comment-on-tiktok-live/).
 
 {% include cta.html title="Competing in LIVE Fest?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
