@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Global Finals Prep Checklist | THUNDRR"
 description: "A prep checklist for the TikTok LIVE Fest 2026 global finals, December 17 to 21: check your boards, plan your LIVEs, get Votes sent and stay eligible."
 summary: "Check which finals boards you're on, block out December 17 to 21, get viewers' Votes sent and stay eligible to the end."
 date: 2026-12-03
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 icon: schedule
 image: "/assets/img/og/live-fest-global-finals-checklist.jpg"
 cover_title: "Global finals checklist"
@@ -121,6 +121,8 @@ If your points look wrong, start with [LIVE Fest points not counting?](/blog/liv
 ## After the finals
 
 The finals end the in-app competitions, not LIVE Fest. TikTok says regional events begin in January 2027 across Southeast Asia, Latin America, Europe and the United States, followed by a global gala in Tokyo, Japan in 2027.
+
+TikTok keeps each LIVE replay for 30 days, so download any finals LIVE you want to keep. The steps are in [LIVE Fest replays](/blog/live-fest-replays/).
 
 TikTok hasn't announced the gala date, the venue, regional event dates or how creators are chosen for them. What TikTok has published about winners in past years is in [who won TikTok LIVE Fest, 2023 to 2025](/blog/live-fest-winners-2023-2024-2025/), and where to follow the finals is in [how to watch TikTok LIVE Fest 2026](/blog/how-to-watch-live-fest-2026/).
 
