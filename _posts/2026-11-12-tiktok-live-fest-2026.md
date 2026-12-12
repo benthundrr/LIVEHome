@@ -1,11 +1,11 @@
 ---
 title: "What TikTok LIVE Fest 2026 is and how to join"
 accent: "how to join"
-seo_title: "What Is TikTok LIVE Fest 2026? Dates and How to Join"
-description: "What TikTok LIVE Fest 2026 is, when it ends (global finals Dec 17-21), how to sign up with I'm in, even late, and how each league scores points."
+seo_title: "TikTok LIVE Fest 2026: What It Is, When It Ends, How to Join | THUNDRR"
+description: "TikTok LIVE Fest 2026 explained: what it is, when it ends (global finals Dec 17-21), how to sign up with I'm in, even late, and how each league scores points."
 summary: "When LIVE Fest 2026 is, how to join, and what each league covers."
 date: 2026-11-12
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 icon: schedule
 cover_frame: f07
 image: "/assets/img/og/tiktok-live-fest-2026.jpg"
