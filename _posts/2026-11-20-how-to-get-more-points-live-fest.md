@@ -1,11 +1,11 @@
 ---
 title: "How to get more points in TikTok LIVE Fest 2026"
 accent: "LIVE Fest 2026"
-seo_title: "LIVE Fest Points: Double Blast, Bonus Hour, Votes | THUNDRR"
-description: "How to get more TikTok LIVE Fest 2026 points: Double Blast is 2x for 30 minutes, Bonus Hour is a daily 2x window, and how Votes and FEST Gifts score."
+seo_title: "What Is Double Blast on TikTok LIVE Fest? Points Guide | THUNDRR"
+description: "Double Blast on TikTok LIVE Fest is 2x points for 30 minutes. How it works, plus Bonus Hour, Fest Votes and FEST Gifts, and how to get more points in 2026."
 summary: "Tactics for every round, built only on the LIVE Fest scoring TikTok has published."
 date: 2026-11-20
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 icon: growth
 image: "/assets/img/og/how-to-get-more-points-live-fest.jpg"
 quick_answer: "Double Blast is a 2x points boost in TikTok LIVE Fest 2026 that lasts 30 minutes, unlocks once a day and can't run during Bonus Hour, TikTok's daily 2x window. To get more points, go LIVE for Bonus Hour, save Double Blast for a strong stretch, remind viewers to send their Votes and make your best match of the day count. Confirm every rate on your campaign page."
