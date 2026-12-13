@@ -5,7 +5,7 @@ seo_title: "Can You Rewatch a TikTok LIVE? LIVE Fest Replays | THUNDRR"
 description: "Can you rewatch a TikTok LIVE Fest stream? Where creators find LIVE replays, the 30-day window, how to clip highlights, and what fans can watch later."
 summary: "Where LIVE replays live, how long TikTok keeps them, and what fans can rewatch after a LIVE Fest stream."
 date: 2026-12-12
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 icon: growth
 image: "/assets/img/og/live-fest-replays.jpg"
 cover_title: "LIVE Fest replays"
@@ -95,6 +95,8 @@ Most LIVE Fest viewers want to catch a moment they missed. TikTok's Help Center 
 {: .cards}
 
 How fans register for a LIVE Event is in [how to schedule a TikTok LIVE for LIVE Fest](/blog/schedule-tiktok-live-for-live-fest/). Ways to follow the leagues and past celebrations are in [how to watch TikTok LIVE Fest 2026](/blog/how-to-watch-live-fest-2026/).
+
+If a LIVE froze while you were watching, the fixes TikTok lists are in [TikTok LIVE lagging or no sound](/blog/tiktok-live-lagging/).
 
 > **Tip** Saw something that breaks the rules? Report it in the TikTok app. [How to report cheating in LIVE Fest](/blog/report-cheating-live-fest/) walks through it.
 {: .callout .tip}

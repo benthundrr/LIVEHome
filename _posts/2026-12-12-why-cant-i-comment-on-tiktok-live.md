@@ -5,7 +5,7 @@ seo_title: "Why Can't I Comment on TikTok LIVE? LIVE Fest | THUNDRR"
 description: "Can't comment on a TikTok LIVE Fest stream? The reasons TikTok gives: comments off, filters, blocked keywords, a mute or block, or a short restriction."
 summary: "Why your comments vanish on a LIVE Fest stream, what TikTok says causes it, and what fans and creators can do."
 date: 2026-12-12
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 icon: safety
 image: "/assets/img/og/why-cant-i-comment-on-tiktok-live.jpg"
 cover_title: "Can't comment on a LIVE?"
@@ -84,6 +84,8 @@ You can't change another creator's comment settings, but you can work out which 
 {: .steps}
 
 TikTok's LIVE Safety Guide also reminds viewers that what you do in a LIVE is public to everyone who can see it. If you see something in a LIVE Fest chat that breaks the rules, report it in the app. [How to report cheating in LIVE Fest](/blog/report-cheating-live-fest/) walks through it.
+
+If the LIVE itself lags, freezes or has no sound, the fixes TikTok lists are in [TikTok LIVE lagging or no sound](/blog/tiktok-live-lagging/).
 
 > **Tip** Anyone in chat offering to sell Votes, points or a LIVE Fest rank is a red flag. Warning signs are in [is TikTok LIVE Fest legit](/blog/is-tiktok-live-fest-legit/).
 {: .callout .tip}
