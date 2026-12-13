@@ -5,7 +5,7 @@ seo_title: "Banned From TikTok LIVE? How Long It Lasts and How to Appeal"
 description: "Got a TikTok LIVE ban or restriction? Find how long it lasts in your inbox notice, appeal once from system notifications, and avoid getting banned again."
 summary: "How to get unbanned on TikTok LIVE, the types of restriction, how appeals work and how to prevent it."
 date: 2026-11-20
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 icon: safety
 image: "/assets/img/og/tiktok-live-ban-restriction.jpg"
 quick_answer: "To get unbanned from TikTok LIVE, read the notice in Inbox under System notifications, which names the restricted feature, the reason and how long it lasts, then appeal from there if you think it was a mistake. TikTok can stop a LIVE, restrict specific LIVE features, temporarily block you from going LIVE, revoke LIVE access or ban an account. If you think a LIVE restriction was a mistake, TikTok says you can appeal from your system notifications, and only TikTok can lift a restriction or ban."
@@ -139,7 +139,7 @@ TikTok's LIVE feature guidelines list behaviors that may affect your access to L
 ### Habits that protect your access
 
 - Stay authentic. TikTok says pretending to be someone else or streaming someone else's content without permission may lead to restrictions.
-- Watch your guests. In multi-guest LIVEs, TikTok says a guest who breaks the rules can cost you guest features for a while.
+- Watch your guests. In multi-guest LIVEs, TikTok says a guest who breaks the rules can cost you guest features for a while. How to manage and remove guests is in [TikTok LIVE multi-guest](/blog/tiktok-live-multi-guest/).
 - Manage your tools. TikTok says you're responsible for anything that happens on your LIVE, including through third-party tools like voice-to-text or on-screen comment displays.
 - Disclose commercial content. TikTok says commercial content on LIVE must be disclosed with the commercial disclosure toggle.
 - Check Account check regularly so a warning doesn't catch you by surprise.

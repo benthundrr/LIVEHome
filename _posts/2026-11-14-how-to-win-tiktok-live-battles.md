@@ -5,7 +5,7 @@ seo_title: "How to Win TikTok LIVE Battles | THUNDRR"
 description: "How TikTok LIVE Battles work and how to win them: match points, how to pick opponents, Power-ups, the final 30 seconds, and getting gifters ready."
 summary: "Match points, opponents, Power-ups and timing, based on how TikTok says LIVE matches work."
 date: 2026-11-14
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 icon: battle
 image: "/assets/img/og/how-to-win-tiktok-live-battles.jpg"
 takeaways:
@@ -113,6 +113,8 @@ Battles are competitive, and TikTok's rules still apply in full. Its [LIVE Monet
 - **Ignoring your guests** TikTok holds creators accountable for content from everyone in a multi-guest LIVE.
 - **Off-limits victory lap tasks** Keep any task within the Community Guidelines.
 {: .cards}
+
+Guests and co-hosts are different features. How multi-guest works, and the rules for guests, is in [TikTok LIVE multi-guest](/blog/tiktok-live-multi-guest/).
 
 For more ways to earn Gifts the right way, read [How to get more Gifts on TikTok LIVE without begging](/blog/how-to-get-more-gifts-on-tiktok-live/).
 
