@@ -5,7 +5,7 @@ seo_title: "TikTok Stream Key: How to Get It and Fix Errors | THUNDRR"
 description: "How to get a TikTok LIVE stream key and RTMP URL in 2026, LIVE Studio vs OBS, and fixes for a key that won't show or connect, from TikTok's own pages."
 summary: "Who gets a stream key, where TikTok shows it, LIVE Studio vs OBS, and what to do when the key won't work."
 date: 2026-11-25
-last_modified_at: 2026-11-29
+last_modified_at: 2026-12-13
 icon: growth
 image: "/assets/img/og/tiktok-live-stream-key.jpg"
 cover_title: "TikTok LIVE stream key"
@@ -127,6 +127,8 @@ Most failed desktop LIVEs trace back to a few lines on TikTok's own pages. Start
 To report a problem, tap Profile, the 3-line icon, Settings and privacy, then Report a problem. If the suggested steps don't fix it, answer No to whether your problem is resolved and you can contact TikTok with more detail.
 
 TikTok's pages don't cover a black screen in OBS, so we don't give fixes for it here. LIVE Studio's built-in speed test is TikTok's suggested way to pick a resolution your computer and connection can handle.
+
+If viewers say your LIVE lags while LIVE Studio shows no frame drops, what TikTok suggests for creators and viewers is in [TikTok LIVE lagging or no sound](/blog/tiktok-live-lagging/).
 
 > Copy a fresh key and server URL for every LIVE, and generate them within the hour before you start.
 {: .pull}
