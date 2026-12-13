@@ -1,8 +1,8 @@
 ---
 title: "TikTok LIVE bans and restrictions: how to get access back"
 accent: "get access back"
-seo_title: "Banned From TikTok LIVE? How Long It Lasts and How to Appeal"
-description: "Got a TikTok LIVE ban or restriction? Find how long it lasts in your inbox notice, appeal once from system notifications, and avoid getting banned again."
+seo_title: "TikTok LIVE Ban: Why It Happened, How Long It Lasts, How to Appeal"
+description: "Banned from going LIVE on TikTok, maybe for no clear reason? Check the notice in Inbox under System notifications for the reason and how long it lasts, then appeal there."
 summary: "How to get unbanned on TikTok LIVE, the types of restriction, how appeals work and how to prevent it."
 date: 2026-11-20
 last_modified_at: 2026-12-13

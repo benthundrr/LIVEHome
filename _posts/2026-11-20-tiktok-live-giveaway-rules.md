@@ -1,11 +1,11 @@
 ---
 title: "TikTok Shop LIVE giveaway rules (Nov 2026): what creators need to know"
 accent: "what creators need to know"
-seo_title: "TikTok Giveaway Rules 2026: What's Allowed on LIVE"
-description: "Can you do a giveaway on TikTok? On US Shop LIVEs, yes: use the LIVE Giveaway feature, keep it free to enter and skip cash, gift cards, wheels and raffles."
+seo_title: "TikTok Giveaway Rules 2026: Can You Do a Giveaway on LIVE?"
+description: "TikTok giveaway guidelines for US Shop LIVEs: use the LIVE Giveaway feature, keep it free to enter, and skip cash, gift cards, wheels and raffles."
 summary: "TikTok's new US creator guide on giveaways, free gifts and gambling-style mechanics on LIVE, and what to change before your next stream."
 date: 2026-11-20
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 icon: safety
 image: "/assets/img/og/tiktok-live-giveaway-rules.jpg"
 quick_answer: "Yes, you can run a giveaway on a US TikTok Shop LIVE if it uses TikTok Shop's LIVE Giveaway feature, is free to enter and states its terms clearly. TikTok's creator guide, published November 17, 2026, says a free giveaway has to use TikTok Shop's LIVE Giveaway feature, be free to enter, offer an item under the value limit in that guide and state the terms clearly. Cash, gift cards, and a wheel, lucky draw, dice game or other randomizer to pick a winner, gift or product are not allowed. TikTok says content that breaks these rules may face content removal or account restrictions."
