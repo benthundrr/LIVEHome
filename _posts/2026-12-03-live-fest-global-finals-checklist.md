@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Global Finals Prep Checklist | THUNDRR"
 description: "A prep checklist for the TikTok LIVE Fest 2026 global finals, December 17 to 21: check your boards, plan your LIVEs, get Votes sent and stay eligible."
 summary: "Check which finals boards you're on, block out December 17 to 21, get viewers' Votes sent and stay eligible to the end."
 date: 2026-12-03
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 icon: schedule
 image: "/assets/img/og/live-fest-global-finals-checklist.jpg"
 cover_title: "Global finals checklist"
@@ -59,6 +59,8 @@ TikTok's Event Rules list Power: Legend, Power: Crown and Power: Rising among th
 {: .callout .warn}
 
 How to read your board, and whether you advanced, is in [how to check your LIVE Fest rank](/blog/how-to-check-live-fest-rank/).
+
+If you're coming from Fandom League, see [what happens after LIVE Fest Fandom League ends](/blog/after-live-fest-fandom-league/).
 
 ## Before December 17
 

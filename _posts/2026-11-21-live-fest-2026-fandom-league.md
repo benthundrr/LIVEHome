@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Fandom League 2026: How It Works | THUNDRR"
 description: "How TikTok LIVE Fest 2026 Fandom League works, December 9 to 15: six tracks, scoring, how fans help and a prep checklist before it starts."
 summary: "Dates, tracks, scoring and a prep checklist for Fandom League, December 9 to 15."
 date: 2026-11-21
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 icon: gift
 image: "/assets/img/og/live-fest-2026-fandom-league.jpg"
 takeaways:
@@ -110,6 +110,8 @@ You also have to meet TikTok's [LIVE requirements](/blog/tiktok-live-requirement
 
 > **Heads up** A post that names the six Fandom tracks, or gives an advance cutoff, is guessing unless it came from your campaign page. TikTok hasn't published those details publicly.
 {: .callout .warn}
+
+When the league ends, see [what happens after LIVE Fest Fandom League ends](/blog/after-live-fest-fandom-league/).
 
 ## Where THUNDRR fits
 

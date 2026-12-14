@@ -5,7 +5,7 @@ seo_title: "Power League Is Over: What's Next in LIVE Fest 2026"
 description: "TikTok LIVE Fest 2026 Power League ended December 6. What happens to final totals, rewards and Votes, and what comes next: Fandom League and global finals."
 summary: "Final totals, rewards, Votes and the leagues that come next, based on what TikTok has published."
 date: 2026-11-26
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-14
 icon: schedule
 image: "/assets/img/og/after-live-fest-power-league.jpg"
 cover_title: "After Power League ends"
@@ -113,6 +113,8 @@ TikTok's rules say one creator can be listed on up to three global finals boards
 {: .steps}
 
 Crossover League isn't on TikTok's public schedule, so check your campaign page for its dates. It's covered in the [Crossover League guide](/blog/live-fest-2026-crossover-league/).
+
+What happens when Fandom League ends on December 15 is in [what happens after LIVE Fest Fandom League ends](/blog/after-live-fest-fandom-league/).
 
 ## What TikTok hasn't confirmed
 
