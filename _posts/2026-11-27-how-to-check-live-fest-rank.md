@@ -1,11 +1,11 @@
 ---
 title: "How to check your LIVE Fest rank and if you advanced"
 accent: "if you advanced"
-seo_title: "How to Check Your LIVE Fest Rank and Round | THUNDRR"
-description: "Where to see your TikTok LIVE Fest 2026 rank, how to tell if you advanced to the next Power League round, and what to do if you didn't."
+seo_title: "TikTok LIVE Fest 2026 Rankings: How to Check Your Rank | THUNDRR"
+description: "Where to see your TikTok LIVE Fest 2026 ranking in the app, how to read your league rank and round, and what to do if you didn't advance."
 summary: "Where your LIVE Fest rank lives, when it's final, and what to do whether you advanced or not."
 date: 2026-11-27
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-14
 icon: growth
 image: "/assets/img/og/how-to-check-live-fest-rank.jpg"
 cover_title: "Check your LIVE Fest rank"
