@@ -1,11 +1,11 @@
 ---
 title: "TikTok LIVE Fest 2026 schedule and key dates"
 accent: "and key dates"
-seo_title: "TikTok LIVE Fest 2026 Schedule: Dates, Finals, Tokyo Gala"
+seo_title: "When Does TikTok LIVE Fest 2026 End? Schedule and Finals Dates"
 description: "When TikTok LIVE Fest 2026 ends: Fandom League Dec 9-15, global finals Dec 17-21, then regional events from January 2027 and a global gala in Tokyo."
 summary: "Every LIVE Fest 2026 date TikTok has published so far, and the ones it hasn't announced yet."
 date: 2026-11-20
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-14
 icon: schedule
 image: "/assets/img/og/live-fest-2026-schedule.jpg"
 quick_answer: "TikTok LIVE Fest 2026 ends with the global finals on December 17 to 21, after Fandom League on December 9 to 15. Power League ran from November 20 to December 6. TikTok's newsroom says the campaign began November 9, and TikTok's Japan announcement says the in-app ranking event opened November 6. Regional events start in January 2027, ahead of a global gala in Tokyo, and the gala date is not announced."
