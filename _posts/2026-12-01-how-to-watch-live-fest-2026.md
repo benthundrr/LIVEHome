@@ -5,7 +5,7 @@ seo_title: "How to Watch TikTok LIVE Fest 2026 and the Gala | THUNDRR"
 description: "Where to watch TikTok LIVE Fest 2026: the in-app leagues and finals, the accounts TikTok posts updates on, and what's known about the Tokyo gala stream."
 summary: "Where to follow the leagues, the finals and the Tokyo gala, and which TikTok accounts carry the updates."
 date: 2026-12-01
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 icon: schedule
 image: "/assets/img/og/how-to-watch-live-fest-2026.jpg"
 cover_title: "How to watch LIVE Fest"
@@ -117,6 +117,8 @@ Each LIVE Fest so far has ended with a global celebration that viewers could fol
 | LIVE Fest 2025 | Las Vegas, Planet Hollywood, February 12, 2026, hosted by Keke Palmer, closed by Demi Lovato | Over four million viewers tuned in, with an audience at the venue and at home |
 
 Sources: TikTok's [LIVE Fest 2023 recap](https://newsroom.tiktok.com/en-us/live-fest-2023-recap), its [2024 LIVE review](https://newsroom.tiktok.com/en-us/celebrating-the-power-of-community-and-creativity-on-tiktok-live-in-2024) and its [Las Vegas recap](https://newsroom.tiktok.com/tiktok-live-celebrates-creators-at-global-live-fest-event-in-las-vegas?lang=en).
+
+Viewer counts for each year, next to the number of creators taking part, are in [TikTok LIVE Fest statistics by year](/blog/tiktok-live-fest-statistics/).
 
 The Las Vegas week also had a US event. TikTok says Regional LIVE Fest was held at Area 15 in Las Vegas on February 9, and that TikTok hosted nine regional LIVE Fest events around the world before the global show. Who won each league is in [who won TikTok LIVE Fest, 2023 to 2025](/blog/live-fest-winners-2023-2024-2025/).
 

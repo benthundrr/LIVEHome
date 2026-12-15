@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Creator Stories: Who Is Featured | THUNDRR"
 description: "Who TikTok features in its LIVE Fest 2026 creator stories, what each creator shares, where to watch the videos and whether you can be featured."
 summary: "The four creators TikTok has named in its LIVE Fest 2026 story series, and what their journeys show."
 date: 2026-12-04
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-15
 icon: growth
 image: "/assets/img/og/live-fest-2026-creator-stories.jpg"
 cover_title: "LIVE Fest creator stories"
@@ -53,6 +53,8 @@ The series opens a campaign with a long road ahead. TikTok's newsroom says LIVE 
 - **800+** creators gathered at the Las Vegas celebration
 - **4 million+** viewers tuned in to watch it
 {: .stats}
+
+The numbers from earlier years are in [TikTok LIVE Fest statistics by year](/blog/tiktok-live-fest-statistics/).
 
 {% include cta.html title="Want help with your own LIVE journey?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
