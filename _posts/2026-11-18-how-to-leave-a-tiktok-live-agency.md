@@ -1,11 +1,11 @@
 ---
 title: "How to leave a TikTok LIVE agency or switch networks"
 accent: "or switch networks"
-seo_title: "How to Leave an Agency on TikTok: 2026 Step-by-Step | THUNDRR"
-description: "Leaving a TikTok agency or creator network? Find it in Agency Center, check your agreement, request to leave, and know the cooling-down period before a new network can invite you."
+seo_title: "How to Leave a TikTok Agency or Creator Network (2026 Steps)"
+description: "Steps to leave a TikTok agency: check your agreement, open Agency Center in LIVE Center, request to leave, and what the cooling-down period means for switching."
 summary: "What to check before you request to leave, how switching works, and the mistakes that can cost you."
 date: 2026-11-18
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 icon: agency
 cover_frame: f09
 image: "/assets/img/og/how-to-leave-a-tiktok-live-agency.jpg"
@@ -84,6 +84,8 @@ TikTok's Multi-Account Violation Policy lists creators that networks should not 
 {: .steps}
 
 New to how invitations work? Read our [guide to joining a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/).
+
+When you choose the next network, read [what a creator manager does](/blog/tiktok-live-creator-manager/).
 
 ## Don't switch with a second account
 
