@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest vs Community Fest Explained | THUNDRR"
 description: "LIVE Fest and Community Fest are separate TikTok LIVE campaigns. Here is when each runs, how each works and what TikTok has said about how they connect."
 summary: "Two TikTok LIVE campaigns, two seasons. When each runs, what happens in each and how fans take part."
 date: 2026-12-04
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-15
 icon: schedule
 image: "/assets/img/og/live-fest-vs-community-fest.jpg"
 cover_title: "LIVE Fest vs Community Fest"
@@ -80,6 +80,8 @@ Regional events follow from January 2027 across Southeast Asia, Latin America, E
 | Global finals | December 17 to 21 |
 
 TikTok's newsroom says more than 10 million creators worldwide took part in the previous LIVE Fest competition. Its Las Vegas celebration brought together over 800 creators, with over four million viewers tuning in. Every date TikTok has published is in the [LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/).
+
+Creator and viewer counts for every LIVE Fest so far are in [TikTok LIVE Fest statistics by year](/blog/tiktok-live-fest-statistics/).
 
 {% include cta.html title="Competing in LIVE Fest this month?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 

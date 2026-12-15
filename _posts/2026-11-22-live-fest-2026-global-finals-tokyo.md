@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Global Finals and the Tokyo Gala | THUNDRR"
 description: "What TikTok has said about the LIVE Fest 2026 global finals, the 2027 Tokyo gala and regional events, plus past hosts and what's still unconfirmed."
 summary: "The December finals window, the 2027 Tokyo gala, regional events and what TikTok hasn't announced yet."
 date: 2026-11-22
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 icon: schedule
 image: "/assets/img/og/live-fest-2026-global-finals-tokyo.jpg"
 cover_title: "Global finals and Tokyo"
@@ -85,6 +85,8 @@ TikTok's newsroom gives a clear record of the last three global events.
 | LIVE Fest 2026 | Tokyo, 2027 | Not announced | Not announced |
 
 Sources: TikTok's [LIVE Fest 2023 recap](https://newsroom.tiktok.com/en-us/live-fest-2023-recap), its [2024 LIVE review](https://newsroom.tiktok.com/en-us/celebrating-the-power-of-community-and-creativity-on-tiktok-live-in-2024) and its Las Vegas recap.
+
+Every number TikTok has published for each LIVE Fest, and what it hasn't published for 2026, is in [TikTok LIVE Fest statistics by year](/blog/tiktok-live-fest-statistics/).
 
 At the Las Vegas event, TikTok honored the Top 1 creator in seven categories. The same league names carry over to 2026.
 
