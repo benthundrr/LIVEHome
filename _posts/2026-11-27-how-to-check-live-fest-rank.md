@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Rankings: How to Check Your Rank | THUNDRR"
 description: "Where to see your TikTok LIVE Fest 2026 ranking in the app, how to read your league rank and round, and what to do if you didn't advance."
 summary: "Where your LIVE Fest rank lives, when it's final, and what to do whether you advanced or not."
 date: 2026-11-27
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 icon: growth
 image: "/assets/img/og/how-to-check-live-fest-rank.jpg"
 cover_title: "Check your LIVE Fest rank"
@@ -43,7 +43,7 @@ Power League runs November 20 to December 6, 2026, on TikTok's [LIVE Fest page](
 
 ## Where to see your LIVE Fest rank
 
-Start in the TikTok app. Find LIVE Fest in the app, or start from [tiktok.com/livefest](https://www.tiktok.com/livefest), and open the campaign page.
+Start in the TikTok app. Find LIVE Fest in the app, or start from [tiktok.com/livefest](https://www.tiktok.com/livefest), and open the campaign page. The exact taps are in [how to find LIVE Fest in the TikTok app](/blog/find-live-fest-in-tiktok-app/).
 
 1. **Update the TikTok app** TikTok's Event Rules say an older app version may not collect points.
 2. **Open the campaign page** Find LIVE Fest in the TikTok app and open your page.

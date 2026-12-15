@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Registration: Join Late | THUNDRR"
 description: "How to register for TikTok LIVE Fest 2026 after the sign-up round, what a late sign-up still lets you enter in December, and what TikTok hasn't confirmed."
 summary: "Where to sign up now, what you can still enter in December, and what a late sign-up gives up."
 date: 2026-11-30
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 icon: schedule
 image: "/assets/img/og/live-fest-2026-registration.jpg"
 cover_title: "Join LIVE Fest late"
@@ -52,6 +52,8 @@ The steps are the same as on day one. TikTok's Event Rules say eligible creators
 4. **Tap I'm in** This is your registration. There's no separate form or fee.
 5. **Read your page** Your league, track and round dates are on the campaign page, along with the point rates. Confirm every rate there.
 {: .steps}
+
+Can't find the campaign page? See [how to find LIVE Fest in the TikTok app](/blog/find-live-fest-in-tiktok-app/).
 
 TikTok's rules leave out business, organization, e-commerce promotion and government accounts, and they don't allow a VPN or any tool that hides your location. The full eligibility list is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/), and US creators can start with [LIVE Fest 2026 for US creators](/blog/live-fest-2026-us-creators/).
 

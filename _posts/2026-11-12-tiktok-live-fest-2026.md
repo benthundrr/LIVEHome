@@ -44,6 +44,7 @@ TikTok LIVE Fest 2026 is TikTok's year-end celebration for LIVE creators and vie
 - [LIVE Fest rules](/blog/live-fest-2026-rules/)
 - [How rankings and scoring work](/blog/live-fest-2026-rankings/)
 - [LIVE Fest statistics by year](/blog/tiktok-live-fest-statistics/)
+- [How to find LIVE Fest in the TikTok app](/blog/find-live-fest-in-tiktok-app/)
 
 TikTok's November 13, 2026 announcement describes it as the flagship celebration of the creativity, passion, and connections in the LIVE community. In-app competitions run through the end of December. Regional events begin in January 2027 across Southeast Asia, Latin America, Europe, and the United States, ahead of a global gala in Tokyo. Who TikTok is featuring in its launch videos is in [LIVE Fest 2026 creator stories](/blog/live-fest-2026-creator-stories/).
 
