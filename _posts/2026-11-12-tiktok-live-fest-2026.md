@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026: What It Is, When It Ends, How to Join | THUND
 description: "TikTok LIVE Fest 2026 explained: what it is, when it ends (global finals Dec 17-21), how to sign up with I'm in, even late, and how each league scores points."
 summary: "When LIVE Fest 2026 is, how to join, and what each league covers."
 date: 2026-11-12
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 icon: schedule
 cover_frame: f07
 image: "/assets/img/og/tiktok-live-fest-2026.jpg"
@@ -45,6 +45,7 @@ TikTok LIVE Fest 2026 is TikTok's year-end celebration for LIVE creators and vie
 - [How rankings and scoring work](/blog/live-fest-2026-rankings/)
 - [LIVE Fest statistics by year](/blog/tiktok-live-fest-statistics/)
 - [How to find LIVE Fest in the TikTok app](/blog/find-live-fest-in-tiktok-app/)
+- [LIVE Fest Treasure Boxes: how Votes show up in a LIVE](/blog/live-fest-treasure-box-votes/)
 
 TikTok's November 13, 2026 announcement describes it as the flagship celebration of the creativity, passion, and connections in the LIVE community. In-app competitions run through the end of December. Regional events begin in January 2027 across Southeast Asia, Latin America, Europe, and the United States, ahead of a global gala in Tokyo. Who TikTok is featuring in its launch videos is in [LIVE Fest 2026 creator stories](/blog/live-fest-2026-creator-stories/).
 
