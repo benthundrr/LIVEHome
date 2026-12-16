@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Gifts: FEST and Vault Gifts | THUNDRR"
 description: "Which Gifts count for more in TikTok LIVE Fest 2026: FEST Gifts, Vault Gifts and regular Gifts, the rate in each league, the bonus windows and the Fandom cap."
 summary: "What FEST Gifts, Vault Gifts and regular Gifts are worth in each league, and when a Gift counts double."
 date: 2026-12-01
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-16
 icon: gift
 image: "/assets/img/og/live-fest-2026-gifts.jpg"
 cover_title: "LIVE Fest Gifts explained"
@@ -91,6 +91,8 @@ Talent League counts people as well as Coins. For Music and Dancing, TikTok's Ta
 Crossover League, for short-video creators who also go LIVE, counts the Gifts sent in your LIVEs alongside posts, followers, likes and Fan Club members. Its rates are on your campaign page, and the rest is in the [Crossover League guide](/blog/live-fest-2026-crossover-league/).
 
 For the global finals, the one Gift line TikTok's rules add is that Vault Gifts sent in combo are 1 Coin = 4 points. What TikTok has said about the finals and the 2027 Tokyo gala is in [LIVE Fest 2026 global finals and the Tokyo gala](/blog/live-fest-2026-global-finals-tokyo/).
+
+Likes count only where TikTok's scoring says so; see [do likes count in LIVE Fest?](/blog/do-likes-count-in-live-fest/).
 
 {% include cta.html title="Competing in LIVE Fest?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
