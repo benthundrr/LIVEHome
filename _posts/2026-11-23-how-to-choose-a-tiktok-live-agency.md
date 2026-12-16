@@ -89,7 +89,7 @@ Skip any message or recruiter that shows these signs, no matter how big the netw
 
 ## One example: how THUNDRR works
 
-If you want a concrete benchmark to compare against, THUNDRR is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network founded by Andrew Andrawes and based in Los Angeles. It has been a TikTok creator network since 2022 and supports 1,500+ creators across the United States, Latin America, the United Kingdom, and Australia.
+If you want a concrete benchmark to compare against, THUNDRR is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network founded by Andrew Andrawes and based in Los Angeles. It has been a TikTok creator network since 2022 and supports 1,500+ creators across the United States, Latin America, the United Kingdom, and Australia and New Zealand.
 
 | Area | What THUNDRR states publicly |
 |---|---|
