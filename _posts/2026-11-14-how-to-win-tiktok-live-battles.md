@@ -5,7 +5,7 @@ seo_title: "How to Win TikTok LIVE Battles | THUNDRR"
 description: "How TikTok LIVE Battles work and how to win them: match points, how to pick opponents, Power-ups, the final 30 seconds, and getting gifters ready."
 summary: "Match points, opponents, Power-ups and timing, based on how TikTok says LIVE matches work."
 date: 2026-11-14
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 icon: battle
 image: "/assets/img/og/how-to-win-tiktok-live-battles.jpg"
 takeaways:
@@ -42,6 +42,8 @@ TikTok's [LIVE Studio help](https://www.tiktok.com/live/studio/help/article/Mone
 | Leaving early | The creator who leaves or ends the match loses |
 | Draw | Both creators go back to the co-host scene |
 | Victory lap | Three minutes, and the winner can give the loser a task |
+
+How likes fit into LIVE Fest is in [do likes count in LIVE Fest?](/blog/do-likes-count-in-live-fest/).
 
 TikTok's Creator Networks page adds that eligible interactions count "depending on the match settings." So check the match type before you start.
 

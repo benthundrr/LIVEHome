@@ -91,6 +91,8 @@ Two rules matter here. Votes can't be moved between accounts, so collect them on
 
 The full list of fan missions and how to send Votes is in [how fans can vote in LIVE Fest](/blog/live-fest-vote-how-fans-support-creators/). If you can't find the campaign page, see [how to find LIVE Fest in the TikTok app](/blog/find-live-fest-in-tiktok-app/).
 
+What likes, comments and watching add is in [do likes count in LIVE Fest?](/blog/do-likes-count-in-live-fest/).
+
 ## What TikTok hasn't said
 
 TikTok's public pages leave a lot about Treasure Boxes in LIVE Fest unexplained. Treat these as open questions until your campaign page answers them.

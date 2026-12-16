@@ -56,6 +56,8 @@ During the main competition, TikTok's Event Rules name these viewer missions:
 - **[Treasure Boxes](/blog/live-fest-treasure-box-votes/)** Votes that can appear in Treasure Boxes during a LIVE
 {: .cards}
 
+Wondering whether likes or watching help? See [do likes count in LIVE Fest?](/blog/do-likes-count-in-live-fest/).
+
 The number of Votes each mission gives is printed on the campaign page. We don't list figures here, because the page in your app is the one that counts.
 
 > **Heads up** If a video that earned you Votes is removed or set to private before the campaign ends, TikTok's rules say those Votes are deducted. Keep your LIVE Fest videos public.
