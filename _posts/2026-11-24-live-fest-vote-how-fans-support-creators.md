@@ -5,7 +5,7 @@ seo_title: "What Are Fest Votes on TikTok? How to Vote in LIVE Fest"
 description: "Fest Votes are points fans collect from missions in the TikTok app and send to a LIVE Fest 2026 creator by hand. 1 Vote = 1 point. How to send them."
 summary: "A guide creators can share: how to collect Votes, send them, and support a creator with Gifts."
 date: 2026-11-24
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 icon: gift
 image: "/assets/img/og/live-fest-vote-how-fans-support-creators.jpg"
 cover_title: "Vote in LIVE Fest 2026"
@@ -53,7 +53,7 @@ During the main competition, TikTok's Event Rules name these viewer missions:
 - **Gifting** Sending any Gift, and a daily Coin recharge
 - **Posting** Posting a video with TikTok's LIVE Fest templates
 - **Guardian** Becoming a creator's Guardian
-- **Treasure Boxes** Votes that can appear in Treasure Boxes during a LIVE
+- **[Treasure Boxes](/blog/live-fest-treasure-box-votes/)** Votes that can appear in Treasure Boxes during a LIVE
 {: .cards}
 
 The number of Votes each mission gives is printed on the campaign page. We don't list figures here, because the page in your app is the one that counts.
