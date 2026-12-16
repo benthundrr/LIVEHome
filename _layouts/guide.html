@@ -49,6 +49,7 @@
   "dateModified": {{ g_mod | date_to_xmlschema | jsonify }},
   "author": {
     "@type": "Organization",
+    "@id": "https://www.thundrr.co/#org",
     "name": {{ site.guides.author | jsonify }},
     "url": "https://www.thundrr.co/",
     "logo": {
@@ -58,6 +59,7 @@
   },
   "publisher": {
     "@type": "Organization",
+    "@id": "https://www.thundrr.co/#org",
     "name": "THUNDRR",
     "url": {{ '/' | absolute_url | jsonify }},
     "logo": {
