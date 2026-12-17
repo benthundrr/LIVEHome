@@ -5,7 +5,7 @@ seo_title: "How to Watch TikTok LIVE Fest 2026 and the Gala | THUNDRR"
 description: "Where to watch TikTok LIVE Fest 2026: the in-app leagues and finals, the accounts TikTok posts updates on, and what's known about the Tokyo gala stream."
 summary: "Where to follow the leagues, the finals and the Tokyo gala, and which TikTok accounts carry the updates."
 date: 2026-12-01
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 icon: schedule
 image: "/assets/img/og/how-to-watch-live-fest-2026.jpg"
 cover_title: "How to watch LIVE Fest"
@@ -82,6 +82,8 @@ The LIVE Fest campaign page in the TikTok app is where TikTok puts the missions 
 Don't read a board in the last minute of a round as the result. TikTok's rules say the points shown can contain errors, and TikTok confirms final totals after each module ends. How creators read their own rank is in [how to check your LIVE Fest rank](/blog/how-to-check-live-fest-rank/).
 
 Bonus Hour and Double Blast can double points while they run. Check your campaign page for the rules, and the Bonus Hour time in your area is something to check in the app. The full fan guide is [how fans vote and support a creator in LIVE Fest 2026](/blog/live-fest-vote-how-fans-support-creators/).
+
+Watching on a computer or TV? See [how to watch TikTok LIVE on a computer](/blog/watch-tiktok-live-on-computer/).
 
 If your comments don't show in a LIVE Fest chat, see [why you can't comment on a TikTok LIVE](/blog/why-cant-i-comment-on-tiktok-live/).
 

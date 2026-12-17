@@ -5,7 +5,7 @@ seo_title: "What Are Fest Votes on TikTok? How to Vote in LIVE Fest"
 description: "Fest Votes are points fans collect from missions in the TikTok app and send to a LIVE Fest 2026 creator by hand. 1 Vote = 1 point. How to send them."
 summary: "A guide creators can share: how to collect Votes, send them, and support a creator with Gifts."
 date: 2026-11-24
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 icon: gift
 image: "/assets/img/og/live-fest-vote-how-fans-support-creators.jpg"
 cover_title: "Vote in LIVE Fest 2026"
@@ -75,6 +75,8 @@ Collecting Votes isn't enough. TikTok's Event Rules say Votes must be sent manua
 {: .steps}
 
 Votes can't be moved between accounts, so collect them on the account you'll use to send them.
+
+Votes come from the campaign page in the TikTok app, even if you [watch on a computer](/blog/watch-tiktok-live-on-computer/).
 
 > A Gift and a Vote are both support. Only the Vote you actually send becomes a point.
 {: .pull}
