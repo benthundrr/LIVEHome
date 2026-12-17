@@ -5,10 +5,10 @@ seo_title: "When Does TikTok LIVE Fest 2026 End? Schedule and Finals Dates"
 description: "TikTok LIVE Fest 2026 ends with the global finals Dec 17-21, after Fandom League Dec 9-15. Regional events start January 2027, then a global gala in Tokyo."
 summary: "Every LIVE Fest 2026 date TikTok has published so far, and the ones it hasn't announced yet."
 date: 2026-11-20
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 icon: schedule
 image: "/assets/img/og/live-fest-2026-schedule.jpg"
-quick_answer: "TikTok LIVE Fest 2026 ends with the global finals, which run December 17 to 21 and are next. Fandom League ran from December 9 to 15 and has ended. Power League ran from November 20 to December 6. TikTok's newsroom says the campaign began November 9, and TikTok's Japan announcement says the in-app ranking event opened November 6. Regional events start in January 2027, ahead of a global gala in Tokyo, and the gala date is not announced."
+quick_answer: "TikTok LIVE Fest 2026 ends with the global finals, which run December 17 to 21 and are underway now. Fandom League ran from December 9 to 15 and has ended. Power League ran from November 20 to December 6. TikTok's newsroom says the campaign began November 9, and TikTok's Japan announcement says the in-app ranking event opened November 6. Regional events start in January 2027, ahead of a global gala in Tokyo, and the gala date is not announced."
 takeaways:
   - "TikTok's LIVE Fest page dates Power League from November 20 to December 6, 2026. It has ended."
   - "Fandom League ran December 9 to 15 and has ended, and the global finals run December 17 to 21, according to the same page."
@@ -65,7 +65,7 @@ The global finals run from December 17 to 21. TikTok's page calls them the ultim
 
 - **Ended** Power League, November 20 to December 6
 - **Ended** Fandom League, December 9 to 15, with Talent League in the same block
-- **Next** Global finals, December 17 to 21
+- **Now** Global finals, December 17 to 21 (underway)
 - **After** Regional events from January 2027, then the Tokyo gala
 {: .cards}
 
