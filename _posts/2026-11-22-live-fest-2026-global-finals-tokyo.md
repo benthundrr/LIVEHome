@@ -5,7 +5,7 @@ seo_title: "LIVE Fest 2026 Global Finals and the Tokyo Gala | THUNDRR"
 description: "What TikTok has said about the LIVE Fest 2026 global finals, the 2027 Tokyo gala and regional events, plus past hosts and what's still unconfirmed."
 summary: "The December finals window, the 2027 Tokyo gala, regional events and what TikTok hasn't announced yet."
 date: 2026-11-22
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 icon: schedule
 image: "/assets/img/og/live-fest-2026-global-finals-tokyo.jpg"
 cover_title: "Global finals and Tokyo"
@@ -19,7 +19,7 @@ faq:
   - q: "Where is TikTok LIVE Fest 2026 being held?"
     a: "The competitions run inside the TikTok app. TikTok says the campaign ends with a global gala in Tokyo, Japan in 2027, the first time the global ceremony is held in Asia."
   - q: "When are the LIVE Fest 2026 global finals?"
-    a: "TikTok's LIVE Fest page lists the global finals from December 17 to December 21, 2026. They run in the app, and your campaign page shows how they work for your account."
+    a: "The in-app Global Finals run December 17 to 21, 2026 and are underway now. They run in the app, and your campaign page shows how they work for your account."
   - q: "What is the date of the LIVE Fest 2026 Tokyo gala?"
     a: "TikTok hasn't announced it. TikTok says the gala is in Tokyo in 2027, and TikTok Japan says details of the global ceremony will be announced later."
   - q: "Is there a LIVE Fest regional event in the US in 2027?"
@@ -46,7 +46,7 @@ TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) lists three dated sta
 
 The finals happen on TikTok LIVE, so you take part from wherever you stream. TikTok shows who qualifies, how the finals are scored and what you're competing for on your campaign page. Confirm on your campaign page before you plan around any finals rule.
 
-> **Tip** Block out December 17 to 21 now. If you make the finals, your viewers need to know when you'll be LIVE.
+> **Tip** The in-app Global Finals run December 17 to 21, 2026 and are underway as of December 17. If you're in the finals, tell your viewers when you'll be LIVE during the window.
 {: .callout .tip}
 
 How the leagues feed into that window is in the [Power League](/blog/live-fest-2026-power-league/), [Fandom League](/blog/live-fest-2026-fandom-league/), [Talent League](/blog/live-fest-2026-talent-league/) and [Crossover League](/blog/live-fest-2026-crossover-league/) guides. The full date list is in the [TikTok LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/). A step-by-step prep list is in the [LIVE Fest global finals checklist](/blog/live-fest-global-finals-checklist/).
@@ -115,7 +115,7 @@ TikTok has given the shape of the finish, but not the details. Treat any specifi
 > **Heads up** Any post that gives a Tokyo gala date or a US regional date right now is guessing. We'll update this page when TikTok announces them.
 {: .callout .warn}
 
-To build points before the finals, start with [how LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/), [how to get more points in TikTok LIVE Fest 2026](/blog/how-to-get-more-points-live-fest/) and [Double Blast and Bonus Hour in LIVE Fest 2026](/blog/live-fest-2026-double-blast-bonus-hour/). Confirm the Bonus Hour local time in the app. Sign-up basics are in [what TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/).
+For how points work during the finals window, start with [how LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/), [how to get more points in TikTok LIVE Fest 2026](/blog/how-to-get-more-points-live-fest/) and [Double Blast and Bonus Hour in LIVE Fest 2026](/blog/live-fest-2026-double-blast-bonus-hour/). Confirm the Bonus Hour local time in the app. Sign-up basics are in [what TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/).
 
 ## Where THUNDRR fits
 
