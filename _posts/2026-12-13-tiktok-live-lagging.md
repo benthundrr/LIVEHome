@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Lagging or No Sound? LIVE Fest Fixes | THUNDRR"
 description: "Why a TikTok LIVE lags, freezes or has no sound while you watch LIVE Fest, the fixes TikTok's Help Center lists, and how to report a problem that stays."
 summary: "What TikTok says to try when a LIVE lags, freezes or plays with no sound, for viewers and for creators."
 date: 2026-12-13
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 icon: growth
 image: "/assets/img/og/tiktok-live-lagging.jpg"
 cover_title: "LIVE lagging?"
@@ -49,6 +49,8 @@ TikTok's lag article splits its fixes by where you're watching. Work down the li
 |---|---|
 | TikTok on desktop web | Refresh the page, then restart the browser |
 | TikTok on mobile web | Switch between Wi-Fi and mobile data, refresh the page, restart the browser, then restart your device |
+
+More on watching from a browser or TV is in [how to watch TikTok LIVE on a computer](/blog/watch-tiktok-live-on-computer/).
 
 If it still isn't working, TikTok asks you to submit feedback with more information or screenshots. How to do that is in the last section below.
 
