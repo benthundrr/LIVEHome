@@ -1,26 +1,26 @@
 ---
 title: "When are LIVE Fest 2026 winners announced?"
 accent: "winners announced"
-seo_title: "When Are LIVE Fest 2026 Winners Announced? | THUNDRR"
-description: "When TikTok names LIVE Fest 2026 winners: what it has said about Power League results, the Creator of 2026 finals and how past winners were announced."
+seo_title: "When Are LIVE Fest 2026 Winners Announced? Finals Dec 17–21"
+description: "LIVE Fest 2026 ends with the global finals, December 17 to 21, now underway. TikTok hasn't named winners or a date yet. What it has said and how past winners were named."
 summary: "What TikTok has said about results, the Creator of 2026 finals and how past winners were named."
 date: 2026-12-07
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 icon: schedule
 image: "/assets/img/og/when-are-live-fest-winners-announced.jpg"
 cover_title: "LIVE Fest winners"
-quick_answer: "TikTok hasn't announced a date for naming the LIVE Fest 2026 winners. The global finals run December 17 to 21, where TikTok says creators compete to be crowned Creator of 2026, and the campaign builds to a global gala in Tokyo in 2027. In past years, TikTok's newsroom shared its LIVE Fest recap after the global celebration, and it named the 2025 category winners the day after the Las Vegas show. Your own league results show on your campaign page in the TikTok app."
+quick_answer: "TikTok hasn't announced a date for naming the LIVE Fest 2026 winners. The global finals run December 17 to 21 and are underway, where TikTok says creators compete to be crowned Creator of 2026, and the campaign builds to a global gala in Tokyo in 2027. In past years, TikTok's newsroom shared its LIVE Fest recap after the global celebration, and it named the 2025 category winners the day after the Las Vegas show. Your own league results show on your campaign page in the TikTok app."
 takeaways:
   - "TikTok hasn't announced a date for naming the LIVE Fest 2026 winners."
-  - "Power League ended December 6. As of December 7, TikTok's newsroom hasn't posted a Power League results recap."
-  - "The global finals run December 17 to 21. TikTok's LIVE Fest page says that's where creators compete to be crowned Creator of 2026."
+  - "Power League ended December 6. As of December 17, TikTok's newsroom hasn't posted a Power League results recap."
+  - "Fandom League ran December 9 to 15 and has ended. The global finals are underway, December 17 to 21. TikTok's LIVE Fest page says that's where creators compete to be crowned Creator of 2026."
   - "In each past year, TikTok's newsroom recap came after the global celebration. The 2025 category winners were named on February 13, 2026, the day after the Las Vegas show."
   - "Your own results show on your campaign page in the TikTok app, and TikTok confirms final totals after each module ends."
 faq:
   - q: "When are the TikTok LIVE Fest 2026 winners announced?"
-    a: "TikTok hasn't said. The global finals run December 17 to 21, where creators compete to be crowned Creator of 2026, and the global gala is in Tokyo in 2027 with no date announced yet. Watch TikTok's newsroom, tiktok.com/livefest and @tiktok_livefest."
+    a: "TikTok hasn't said. The global finals run December 17 to 21 and are underway, where creators compete to be crowned Creator of 2026, and the global gala is in Tokyo in 2027 with no date announced yet. Watch TikTok's newsroom, tiktok.com/livefest and @tiktok_livefest."
   - q: "Have the LIVE Fest Power League results been announced?"
-    a: "Not publicly, as of December 7. Power League ended December 6, and TikTok's newsroom hasn't posted a results recap. Creators can check their campaign page, where TikTok confirms final totals after each module ends."
+    a: "Not publicly, as of December 17. Power League ended December 6, and TikTok's newsroom hasn't posted a results recap. Creators can check their campaign page, where TikTok confirms final totals after each module ends."
   - q: "When were past LIVE Fest winners announced?"
     a: "After the global celebration each time. TikTok's newsroom posted its LIVE Fest 2023 recap on February 7, 2024, its 2024 recap on February 19, 2025 after the January 16 London show, and its 2025 winners on February 13, 2026, the day after Las Vegas."
   - q: "Where will TikTok announce the LIVE Fest winners?"
@@ -31,15 +31,16 @@ faq:
 
 ## The short answer
 
-TikTok hasn't announced when it will name the LIVE Fest 2026 winners. The in-app leagues end with the global finals from December 17 to 21, and the campaign builds to a global gala in Tokyo, Japan in 2027.
+TikTok hasn't announced when it will name the LIVE Fest 2026 winners. The in-app leagues end with the global finals, December 17 to 21, which are underway, and the campaign builds to a global gala in Tokyo, Japan in 2027.
 
-- **Power League results** Not posted on TikTok's newsroom as of December 7
-- **Creator of 2026** Decided at the global finals, December 17 to 21
+- **Power League results** Not posted on TikTok's newsroom as of December 17
+- **Fandom League** Ran December 9 to 15 and has ended
+- **Creator of 2026** Global finals are underway, December 17 to 21
 - **The gala** Tokyo, Japan, in 2027, with no public date yet
 - **Your own results** On your campaign page in the TikTok app
 {: .cards}
 
-Power League ended on December 6. A lot of creators and fans are now asking who won, and when TikTok will say. Here is what TikTok has published, and how it named winners in past years.
+Power League ended December 6 and Fandom League ended December 15. With the global finals underway, a lot of creators and fans are asking who won, and when TikTok will say. Here is what TikTok has published, and how it named winners in past years.
 
 ## What TikTok has said about 2026 results
 
