@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Multi-Guest: Guests in LIVE Fest | THUNDRR"
 description: "How TikTok LIVE multi-guest works in LIVE Fest: inviting and removing guests, layouts, how fans request to join, and the guest rules creators follow."
 summary: "How to add, manage and remove guests in a TikTok LIVE, and what TikTok's rules say about guests in LIVE Fest."
 date: 2026-12-13
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 icon: growth
 image: "/assets/img/og/tiktok-live-multi-guest.jpg"
 cover_title: "Multi-guest LIVE"
@@ -51,7 +51,7 @@ Both put more than one person on your screen, but TikTok describes them as separ
 | Co-host | Multiple creators go LIVE together at the same time |
 | Co-host modes | Challenges creators can take part in during a co-host LIVE, such as a LIVE match |
 
-TikTok's [co-host help page](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/cohost-on-tiktok-live) says you start a co-host by tapping +Hosts during your LIVE. Matches start from co-host, so they're covered in [how to win TikTok LIVE Battles](/blog/how-to-win-tiktok-live-battles/) and [wish for matches in LIVE Fest](/blog/live-fest-wish-for-matches/).
+TikTok's [co-host help page](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/cohost-on-tiktok-live) says you start a co-host by tapping +Hosts during your LIVE. Matches start from co-host, so they're covered in [how to win TikTok LIVE Battles](/blog/how-to-win-tiktok-live-battles/) and [wish for matches in LIVE Fest](/blog/live-fest-wish-for-matches/). For the full step-by-step on inviting creators and starting co-host modes, see [TikTok LIVE co-host](/blog/tiktok-live-co-host/).
 
 ## How to host guests in your LIVE
 
