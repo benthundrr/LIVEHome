@@ -5,7 +5,7 @@ seo_title: "Watch TikTok LIVE on a Computer or TV | THUNDRR"
 description: "How to watch TikTok LIVE Fest on a computer or TV during the global finals, and why Votes and the campaign page still live in the TikTok app."
 summary: "Watch the global finals on a bigger screen, and keep the TikTok app handy for Votes."
 date: 2026-12-17
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 icon: schedule
 image: "/assets/img/og/watch-tiktok-live-on-computer.jpg"
 cover_title: "Watch LIVE on a computer"
@@ -85,7 +85,7 @@ TikTok's Event Rules give viewers their own missions on that campaign page, and 
 - **Same account** Votes can't be moved between accounts, so sign in to the same account on your computer and your phone
 - **Send them by hand** A Vote sitting in your balance adds nothing
 - **Watch the clock** Unused Votes expire at the end of the global finals, at the time shown on the campaign page
-- **Gifts on the web** TikTok's pages we checked don't say whether a Gift sent on TikTok.com counts the same way. Check your campaign page
+- **Gifts on the web** TikTok's pages we checked don't say whether a Gift sent on TikTok.com counts the same way. Check your campaign page. Recharging Coins in a browser is in [how to recharge TikTok Coins during the LIVE Fest finals](/blog/recharge-tiktok-coins-live-fest/)
 {: .cards}
 
 How to collect and send Votes is in [how fans can vote in LIVE Fest](/blog/live-fest-vote-how-fans-support-creators/). If you can't find the campaign page, see [how to find LIVE Fest in the TikTok app](/blog/find-live-fest-in-tiktok-app/).
