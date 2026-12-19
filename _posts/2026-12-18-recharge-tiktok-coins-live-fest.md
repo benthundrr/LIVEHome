@@ -5,7 +5,7 @@ seo_title: "How to Recharge TikTok Coins for LIVE Fest | THUNDRR"
 description: "How to recharge TikTok Coins in the app, on tiktok.com/coin, or with a gift card during the LIVE Fest global finals, plus troubleshooting and spending limits."
 summary: "Recharge Coins in the app, on the web, or with a gift card, set a daily Gift limit, and fix missing Coins during the finals."
 date: 2026-12-18
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 icon: gift
 image: "/assets/img/og/recharge-tiktok-coins-live-fest.jpg"
 cover_title: "Recharge TikTok Coins"
@@ -63,7 +63,7 @@ You don't have to leave a finals stream to top up.
 4. **Complete checkout** Finish the purchase through the Apple App Store or Google Play.
 {: .steps}
 
-> **Heads up** If you don't see the Gift button on a stream, gifting isn't available for that LIVE. TikTok also notes that Gifts are available only in select countries and can't be sent to or from Government, Politician, Political Party Accounts, and other public interest accounts.
+> **Heads up** If you don't see the Gift button on a stream, gifting isn't available for that LIVE. TikTok also notes that Gifts are available only in select countries and can't be sent to or from Government, Politician, Political Party Accounts, and other public interest accounts. For the other reasons a send can fail, see [why you can't send Gifts during LIVE Fest](/blog/why-cant-i-send-gifts-live-fest/).
 {: .callout .warn}
 
 ### 3. Recharge on the TikTok website
