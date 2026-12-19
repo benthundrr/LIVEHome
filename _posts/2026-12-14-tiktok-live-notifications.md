@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Notifications for LIVE Fest | THUNDRR"
 description: "How to get notified when a creator goes LIVE during LIVE Fest 2026, why TikTok LIVE alerts don't arrive, and how to mute them, using TikTok's own steps."
 summary: "Turn LIVE alerts on, fix missing ones and mute them, with the steps TikTok gives in its Help Center."
 date: 2026-12-14
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 icon: schedule
 image: "/assets/img/og/tiktok-live-notifications.jpg"
 cover_title: "LIVE notifications"
@@ -89,6 +89,8 @@ A notification is one way in. TikTok's [What is TikTok LIVE page](https://suppor
 - **Inbox and search** LIVEs can appear in your inbox and in search results
 - **Profiles** A creator who is LIVE can be reached from their profile
 {: .cards}
+
+If a creator has a Chat Room open, subscribers and Fan Club members can also catch schedule updates there when a push alert is missed. How to join one is in [how to join TikTok Creator Chat Rooms for LIVE Fest](/blog/tiktok-live-chat-rooms/).
 
 These are the LIVE Fest dates on TikTok's [LIVE Fest page](https://www.tiktok.com/livefest). TikTok's November 13 newsroom post says LIVE Fest 2026 began November 9, and TikTok Japan's [announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
 

@@ -5,7 +5,7 @@ seo_title: "How to Join a TikTok LIVE Fan Club and Level Up | THUNDRR"
 description: "How to join a creator's TikTok LIVE Fan Club with a Heart Me, how fan points and levels 1 to 50 work, and what Fan Club support means during LIVE Fest Fandom League."
 summary: "Joining with a Heart Me, earning fan points, levels 1 to 50, dormant badges and Fandom League week."
 date: 2026-12-08
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 icon: gift
 image: "/assets/img/og/tiktok-live-fan-club.jpg"
 cover_title: "TikTok LIVE Fan Club"
@@ -118,7 +118,7 @@ Fandom League is LIVE Fest's community league. TikTok's Event Rules place creato
 
 What scores in Fandom League is Gifts and Votes, at rates shown on your campaign page. Votes have to be sent manually, at 1 Vote = 1 point. How fans can help a creator during the league is in [how fans vote and support a creator in LIVE Fest](/blog/live-fest-vote-how-fans-support-creators/), and the full league guide is [LIVE Fest Fandom League 2026: how it works](/blog/live-fest-2026-fandom-league/).
 
-A Fan Club still helps during a busy week. It gives regular viewers a reason to come back each day, and TikTok says members tend to stay longer, watch more and chat more.
+A Fan Club still helps during a busy week. It gives regular viewers a reason to come back each day, and TikTok says members tend to stay longer, watch more and chat more. If a creator has a Chat Room open, Fan Club members can also join it to stay in touch between LIVEs. How that works is in [how to join TikTok Creator Chat Rooms for LIVE Fest](/blog/tiktok-live-chat-rooms/).
 
 ## Where THUNDRR fits
 
