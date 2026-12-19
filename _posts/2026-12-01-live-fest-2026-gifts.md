@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest 2026 Gifts: FEST and Vault Gifts | THUNDRR"
 description: "Which Gifts count for more in TikTok LIVE Fest 2026: FEST Gifts, Vault Gifts and regular Gifts, the rate in each league, the bonus windows and the Fandom cap."
 summary: "What FEST Gifts, Vault Gifts and regular Gifts are worth in each league, and when a Gift counts double."
 date: 2026-12-01
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 icon: gift
 image: "/assets/img/og/live-fest-2026-gifts.jpg"
 cover_title: "LIVE Fest Gifts explained"
@@ -55,7 +55,7 @@ TikTok's league videos split Gifts into three groups, each with its own rate.
 
 TikTok's public LIVE Fest page doesn't name the FEST Gifts or the Vault Gifts. Before you ask viewers for a specific Gift, check what the campaign page on your account says counts.
 
-Votes aren't Gifts, but the two are linked. TikTok's rules list sending any Gift, and a daily Coin recharge, among the missions that earn Votes. How to recharge Coins is in [how to recharge TikTok Coins during the LIVE Fest finals](/blog/recharge-tiktok-coins-live-fest/). A Vote only becomes a point when the viewer sends it by hand, at 1 Vote = 1 point. The full fan guide is [how fans vote and support a creator in LIVE Fest 2026](/blog/live-fest-vote-how-fans-support-creators/).
+Votes aren't Gifts, but the two are linked. TikTok's rules list sending any Gift, and a daily Coin recharge, among the missions that earn Votes. How to recharge Coins is in [how to recharge TikTok Coins during the LIVE Fest finals](/blog/recharge-tiktok-coins-live-fest/). If the Gift button is missing or a send is blocked, see [why you can't send Gifts during LIVE Fest](/blog/why-cant-i-send-gifts-live-fest/). A Vote only becomes a point when the viewer sends it by hand, at 1 Vote = 1 point. The full fan guide is [how fans vote and support a creator in LIVE Fest 2026](/blog/live-fest-vote-how-fans-support-creators/).
 
 > **Heads up** Points on a board can move after a round. TikTok's rules say the points shown can contain errors until TikTok confirms the totals after each module ends.
 {: .callout .warn}
