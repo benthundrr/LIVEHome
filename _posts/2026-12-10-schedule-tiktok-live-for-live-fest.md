@@ -5,7 +5,7 @@ seo_title: "How to Schedule TikTok LIVEs for LIVE Fest | THUNDRR"
 description: "How to schedule a TikTok LIVE Event for LIVE Fest 2026, how fans register to get notified, and the dates and bonus windows to plan your LIVEs around."
 summary: "Set up LIVE Events, get fans registered and plan your LIVEs around the LIVE Fest dates."
 date: 2026-12-10
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 icon: schedule
 image: "/assets/img/og/schedule-tiktok-live-for-live-fest.jpg"
 cover_title: "Schedule your LIVEs for LIVE Fest"
@@ -112,7 +112,7 @@ TikTok's LIVE Studio Help Center has a short guide on [reaching more viewers wit
 3. **Post a teaser video** With the event info, to boost turnout.
 {: .steps}
 
-For LIVE Fest, that can be one LIVE Event per day of Fandom League and a teaser the day before. Keep the times steady so fans learn them. Ideas for the Fandom week are in the [LIVE Fest Fandom League checklist](/blog/live-fest-fandom-league-checklist/).
+For LIVE Fest, that can be one LIVE Event per day of Fandom League and a teaser the day before. Keep the times steady so fans learn them. Ideas for the Fandom week are in the [LIVE Fest Fandom League checklist](/blog/live-fest-fandom-league-checklist/). Creators who run a Chat Room can also post the same times there for subscribers and Fan Club members. How fans join is in [how to join TikTok Creator Chat Rooms for LIVE Fest](/blog/tiktok-live-chat-rooms/).
 
 ## Where THUNDRR fits
 
