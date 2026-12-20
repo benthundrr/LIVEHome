@@ -5,7 +5,7 @@ seo_title: "Do Likes Count in TikTok LIVE Fest? | THUNDRR"
 description: "Do likes, comments or watching help a creator in TikTok LIVE Fest? What each league counts, where likes do show up, and what fans can do for free."
 summary: "What each LIVE Fest league counts, where likes show up, and what fans can do without spending Coins."
 date: 2026-12-16
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 icon: growth
 image: "/assets/img/og/do-likes-count-in-live-fest.jpg"
 cover_title: "Do likes count in LIVE Fest?"
@@ -54,6 +54,8 @@ Every rate below comes from TikTok's in-app league videos and Event Rules. TikTo
 | Crossover League | Posts, LIVEs, followers, likes, Gifts and Fan Club members | Yes |
 
 For the global finals, the one Gift line TikTok's rules add is that Vault Gifts sent in combo are 1 Coin = 4 points. Votes still count at 1 Vote = 1 point and must be sent manually. Check your campaign page for every other rate.
+
+Earlier in LIVE Fest 2026, TikTok's Talent League Gaming video counted 1 Super Fan = 500 points. How Super Fan works, and how it fits the finals, is in [TikTok LIVE Super Fan](/blog/tiktok-live-super-fan-live-fest/).
 
 The full Gift rates for each league are in [LIVE Fest 2026 gifts](/blog/live-fest-2026-gifts/), and how points turn into rankings is in [how LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/).
 

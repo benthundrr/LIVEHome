@@ -5,7 +5,7 @@ seo_title: "How to Get More Gifters on TikTok LIVE | THUNDRR"
 description: "How to get more gifters on TikTok LIVE: turn viewers into first-time gifters, recognize top supporters, grow your Fan Club and keep regulars coming back."
 summary: "Turn viewers into first-time gifters, recognize regulars, grow your Fan Club and keep supporters coming back."
 date: 2026-11-28
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-20
 icon: gift
 image: "/assets/img/og/how-to-get-more-gifters-on-tiktok-live.jpg"
 cover_title: "Get more gifters on TikTok LIVE"
@@ -105,7 +105,7 @@ Fan points also add to your Popular points. TikTok's Fan Club guide says the top
 
 TikTok describes Super Fan as a paid Fan Club membership with faster progress and creator-enabled benefits. Its [LIVE Studio help](https://www.tiktok.com/live/studio/help/article/Monetize-your-creativity/How-to-get-cash-rewards-from-your-LIVE-content) says Super Fans get faster leveling, an upgraded badge, bonuses for Popular LIVE and exclusive benefits.
 
-TikTok says availability, missions, rewards and Super Fan features can vary by account or region. Check your Fan Club in LIVE Center for what your account has.
+TikTok says availability, missions, rewards and Super Fan features can vary by account or region. Check your Fan Club in LIVE Center for what your account has. Perks, pricing, creator revenue share and how Super Fan can count in LIVE Fest 2026 are in [TikTok LIVE Super Fan](/blog/tiktok-live-super-fan-live-fest/).
 
 ## Gifter levels and Fan Club levels
 
