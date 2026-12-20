@@ -5,7 +5,7 @@ seo_title: "Watch TikTok LIVE on a Computer or TV | THUNDRR"
 description: "How to watch TikTok LIVE Fest on a computer or TV during the global finals, and why Votes and the campaign page still live in the TikTok app."
 summary: "Watch the global finals on a bigger screen, and keep the TikTok app handy for Votes."
 date: 2026-12-17
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 icon: schedule
 image: "/assets/img/og/watch-tiktok-live-on-computer.jpg"
 cover_title: "Watch LIVE on a computer"
@@ -106,7 +106,7 @@ More ways to follow the leagues, the finals and TikTok's LIVE Fest accounts are 
 
 ## For creators going LIVE from a computer
 
-Some creators run their finals LIVEs from a computer. Setting up LIVE Studio or streaming software is covered in [TikTok LIVE stream key](/blog/tiktok-live-stream-key/), and prep for the week is in the [global finals checklist](/blog/live-fest-global-finals-checklist/).
+Some creators run their finals LIVEs from a computer. Windows creators can follow [how to use TikTok LIVE Studio for LIVE Fest](/blog/tiktok-live-studio-live-fest/). Setting up OBS with a stream key is covered in [TikTok LIVE stream key](/blog/tiktok-live-stream-key/), and prep for the week is in the [global finals checklist](/blog/live-fest-global-finals-checklist/).
 
 Tell your viewers where they can watch, and remind them that Votes come from the campaign page in the TikTok app. Check your campaign page for every points rule.
 

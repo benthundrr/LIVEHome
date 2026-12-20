@@ -5,7 +5,7 @@ seo_title: "TikTok Stream Key: How to Get It and Fix Errors | THUNDRR"
 description: "How to get a TikTok LIVE stream key and RTMP URL in 2026, LIVE Studio vs OBS, and fixes for a key that won't show or connect, from TikTok's own pages."
 summary: "Who gets a stream key, where TikTok shows it, LIVE Studio vs OBS, and what to do when the key won't work."
 date: 2026-11-25
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-20
 icon: growth
 image: "/assets/img/og/tiktok-live-stream-key.jpg"
 cover_title: "TikTok LIVE stream key"
@@ -93,7 +93,7 @@ LIVE Studio is TikTok's own desktop app for going LIVE. TikTok's [LIVE Studio FA
 | Access | Its own LIVE access check inside LIVE Studio | Depends on whether your account offers desktop LIVE with a key |
 | New key each LIVE | No key to paste | Yes, every new LIVE needs a new key |
 
-The same FAQ says TikTok won't change your traffic because you use a specific streaming tool such as LIVE Studio or OBS. Pick the one that fits your setup.
+The same FAQ says TikTok won't change your traffic because you use a specific streaming tool such as LIVE Studio or OBS. Pick the one that fits your setup. If you are going LIVE from a Windows PC during the finals, the download steps, system specs and access checks are in [how to use TikTok LIVE Studio for LIVE Fest](/blog/tiktok-live-studio-live-fest/).
 
 ### How LIVE Studio access works
 
