@@ -5,7 +5,7 @@ seo_title: "LIVE Fest Global Finals Prep Checklist | THUNDRR"
 description: "A prep checklist for the TikTok LIVE Fest 2026 global finals, December 17 to 21: check your boards, plan your LIVEs, get Votes sent and stay eligible."
 summary: "Check which finals boards you're on, block out December 17 to 21, get viewers' Votes sent and stay eligible to the end."
 date: 2026-12-03
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 icon: schedule
 image: "/assets/img/og/live-fest-global-finals-checklist.jpg"
 cover_title: "Global finals checklist"
@@ -74,7 +74,7 @@ Do these before the finals open, so the first day isn't spent catching up.
 6. **Post your schedule** Tell your regular viewers which days and times you'll be LIVE in the finals.
 {: .steps}
 
-Set up LIVE Events for your finals LIVEs early; the steps are in [how to schedule your TikTok LIVEs for LIVE Fest](/blog/schedule-tiktok-live-for-live-fest/).
+Set up LIVE Events for your finals LIVEs early; the steps are in [how to schedule your TikTok LIVEs for LIVE Fest](/blog/schedule-tiktok-live-for-live-fest/). If you plan to broadcast from a Windows PC, set up [TikTok LIVE Studio for LIVE Fest](/blog/tiktok-live-studio-live-fest/) before the first finals day.
 
 {% include cta.html title="Want help getting ready for the global finals?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
