@@ -5,7 +5,7 @@ seo_title: "Why Can't I Send Gifts on TikTok LIVE Fest? | THUNDRR"
 description: "Why the Gift button is missing or blocked on TikTok LIVE during LIVE Fest global finals: age, country, host settings, transaction bans, and free Votes."
 summary: "Fix missing or blocked LIVE Gifts during the finals: check host settings, age, Coins, and inbox notices."
 date: 2026-12-19
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 icon: gift
 image: "/assets/img/og/why-cant-i-send-gifts-live-fest.jpg"
 cover_title: "Can't Send LIVE Gifts?"
@@ -77,7 +77,7 @@ If you meet the age and country rules, have Coins, and still cannot send Gifts o
   - Getting Coins
   - Receiving reward payments from TikTok
 
-TikTok states that you will be notified of restrictions on your account via **direct message in your inbox**. Check your TikTok Inbox for any notice before retrying payments. If you are also dealing with broader LIVE access limits, see our [TikTok LIVE ban and restriction guide](/blog/tiktok-live-ban-restriction/).
+TikTok states that you will be notified of restrictions on your account via **direct message in your inbox**. Check your TikTok Inbox for any notice before retrying payments. If Coins were deducted after a refund or a payment was reversed, see [TikTok LIVE Coin refunds during LIVE Fest](/blog/tiktok-live-coin-refund-live-fest/). If you are also dealing with broader LIVE access limits, see our [TikTok LIVE ban and restriction guide](/blog/tiktok-live-ban-restriction/).
 
 ## 5. You hit your own daily Gift limit notification
 
