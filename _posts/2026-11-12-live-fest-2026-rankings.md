@@ -1,11 +1,11 @@
 ---
 title: "How LIVE Fest 2026 points and rankings work"
 accent: "rankings work"
-seo_title: "LIVE Fest 2026 Points and Rankings | THUNDRR"
-description: "How TikTok scores LIVE Fest 2026: Gifts, Votes, Power League tracks, Double Blast, and what to confirm on your campaign page."
+seo_title: "TikTok LIVE Fest 2026 Rankings & Leaderboard Scoring | THUNDRR"
+description: "How TikTok LIVE Fest 2026 rankings and points work: Gifts, Fest Votes, Double Blast, Power League tracks, and how to check standings during finals."
 summary: "How Gifts, Votes, tracks, and bonuses become LIVE Fest 2026 points."
 date: 2026-11-12
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-21
 icon: diamond
 cover_frame: f05
 image: "/assets/img/og/live-fest-2026-rankings.jpg"
@@ -17,6 +17,8 @@ takeaways:
   - "Double Blast is 2x points for 30 minutes. It ends if the LIVE ends, and it does not run during Bonus Hour."
   - "A past rank does not promise a 2026 result. Confirm every rate on your campaign page."
 faq:
+  - q: "Where can I see the TikTok LIVE Fest 2026 rankings?"
+    a: "Open the TikTok app, tap the LIVE Fest 2026 event banner or campaign page, and view the live leaderboard for your region and league. Rankings update inside the app as creators earn points from Gifts and Fest Votes."
   - q: "How do LIVE Fest 2026 points work?"
     a: "Creators collect points from Votes and from Coins spent on Gifts during LIVE. Those points rank creators on leaderboards. The rate for each Gift type is on the campaign page, and the Power League video shows regular Gifts at 1 Coin = 1 point."
   - q: "Is there a Diamond Track in LIVE Fest 2026?"
