@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Backstage: Login & Access Guide (2026) | THUNDRR"
 description: "Looking for TikTok LIVE Backstage login? Only registered Creator Networks can sign in. See how creators use Agency Center and what agencies see in Backstage."
 summary: "Who can use TikTok's Creator Network platform, what your agency sees, and where you fit in as a creator."
 date: 2026-12-06
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 icon: agency
 image: "/assets/img/og/what-is-tiktok-live-backstage.jpg"
 cover_title: "TikTok LIVE Backstage"
@@ -86,6 +86,8 @@ Your earnings stay in your own account. TikTok's US Rewards Policy pays a Reward
 ## Flares, Promote coupons and campaigns
 
 TikTok calls flares and Promote coupons traffic support tools. A network can allocate them to creators to support promotion and encourage LIVE activity. TikTok says access to these tools depends on eligibility criteria and platform requirements, and its Backstage page doesn't explain how each one works.
+
+How to use a Promote coupon on a LIVE during LIVE Fest 2026, including the rule that a coupon on a running campaign cannot be returned, is in [how to use TikTok Promote on LIVE for LIVE Fest 2026](/blog/promote-tiktok-live-live-fest/).
 
 Backstage is also where networks join platform campaigns and regional leaderboard events. TikTok says networks can track rankings and campaign progress there in real time. It doesn't name each campaign on that page.
 

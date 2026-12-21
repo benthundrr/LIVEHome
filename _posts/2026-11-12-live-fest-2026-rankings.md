@@ -87,7 +87,7 @@ Crossover League is the path for short-video creators who also go LIVE. TikTok's
 - **Followers** 1 point for every 10 new followers. Duplicate followers do not count.
 {: .cards}
 
-The rules also say a valid LIVE of at least 25 minutes is worth 100 points, and that inviting an eligible short-video creator who signs up is worth 100 points, up to 10 invites. A daily LIVE reward is also described: one valid LIVE of at least 25 minutes can bring a Promote coupon, or a flare in the version of the rule written for some markets.
+The rules also say a valid LIVE of at least 25 minutes is worth 100 points, and that inviting an eligible short-video creator who signs up is worth 100 points, up to 10 invites. A daily LIVE reward is also described: one valid LIVE of at least 25 minutes can bring a Promote coupon, or a flare in the version of the rule written for some markets. How to use that coupon on a LIVE during LIVE Fest 2026, and why Promote does not add points on its own, is in [how to use TikTok Promote on LIVE for LIVE Fest 2026](/blog/promote-tiktok-live-live-fest/).
 
 The points for each day a creator goes LIVE are the line to double-check. The Crossover video shows 1 LIVE day = 100 points. A rules string says 200 points for each day a creator goes LIVE. Follow the number on your campaign page.
 

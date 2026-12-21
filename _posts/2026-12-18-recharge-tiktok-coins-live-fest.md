@@ -39,7 +39,7 @@ The LIVE Fest global finals are underway. TikTok's [LIVE Fest page](https://www.
 - **Age rule** You must be at least 18 years old, or 19 in South Korea, to access or purchase Coins and Gifts
 {: .cards}
 
-TikTok's Help Center page on [Gifts and Coins](https://support.tiktok.com/en/live-gifts-wallet/gifts/gifts) explains that Coins are virtual items used to activate virtual Gifts during a LIVE or on feed posts, as well as to access services like Promote or Star Comments. Purchases and gifting are subject to TikTok's Virtual Items Policy and Rewards Policy.
+TikTok's Help Center page on [Gifts and Coins](https://support.tiktok.com/en/live-gifts-wallet/gifts/gifts) explains that Coins are virtual items used to activate virtual Gifts during a LIVE or on feed posts, as well as to access services like Promote or Star Comments. Purchases and gifting are subject to TikTok's Virtual Items Policy and Rewards Policy. Fees, coupons, and how to use Promote on a LIVE during LIVE Fest 2026 are in [how to use TikTok Promote on LIVE for LIVE Fest 2026](/blog/promote-tiktok-live-live-fest/).
 
 ## Four ways to recharge TikTok Coins
 
