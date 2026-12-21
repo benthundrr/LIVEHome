@@ -1,11 +1,11 @@
 ---
 title: "TikTok LIVE bans and restrictions: how to get access back"
 accent: "get access back"
-seo_title: "TikTok LIVE Ban: Why It Happened, How Long It Lasts, How to Appeal"
-description: "Banned from going LIVE on TikTok, maybe for no clear reason? Check the notice in Inbox under System notifications for the reason and how long it lasts, then appeal there."
+seo_title: "Banned from TikTok LIVE? How Long & How to Appeal | THUNDRR"
+description: "Banned from going LIVE on TikTok? See why it happened, how long a LIVE restriction lasts, and how to appeal in System notifications to get access back."
 summary: "How to get unbanned on TikTok LIVE, the types of restriction, how appeals work and how to prevent it."
 date: 2026-11-20
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-21
 icon: safety
 image: "/assets/img/og/tiktok-live-ban-restriction.jpg"
 quick_answer: "To get unbanned from TikTok LIVE, read the notice in Inbox under System notifications, which names the restricted feature, the reason and how long it lasts, then appeal from there if you think it was a mistake. TikTok can stop a LIVE, restrict specific LIVE features, temporarily block you from going LIVE, revoke LIVE access or ban an account. If you think a LIVE restriction was a mistake, TikTok says you can appeal from your system notifications, and only TikTok can lift a restriction or ban."
@@ -24,6 +24,8 @@ faq:
     a: "Appeal through TikTok. TikTok says you can submit an appeal from your system notifications if you believe LIVE feature access was removed by mistake. For a banned account, open the ban notification, tap Appeal and follow the instructions. If the restriction is temporary, TikTok says it notifies you when access is restored."
   - q: "How long does a TikTok LIVE ban or restriction last?"
     a: "It depends on the violation. TikTok says the notice tells you the period of time, that repeated violations across multiple LIVEs may mean a longer suspension, such as several days, and that it notifies you when access is restored."
+  - q: "How many restrictions on TikTok LIVE before a ban?"
+    a: "TikTok does not publish a fixed number of restrictions before a permanent LIVE ban. Repeated violations across multiple LIVEs can lead to longer suspensions or revoked LIVE access, and a single severe Community Guidelines violation can trigger an immediate ban."
   - q: "Can a TikTok LIVE agency get my ban lifted?"
     a: "No. Only TikTok decides restrictions and appeals. An agency can help you understand TikTok's policies, but be wary of anyone who promises to remove a ban or asks for your password."
   - q: "Why does my TikTok LIVE keep getting restricted for unoriginal content?"
