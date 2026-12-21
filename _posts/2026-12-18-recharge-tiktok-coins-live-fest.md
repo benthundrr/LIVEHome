@@ -5,7 +5,7 @@ seo_title: "How to Recharge TikTok Coins for LIVE Fest | THUNDRR"
 description: "How to recharge TikTok Coins in the app, on tiktok.com/coin, or with a gift card during the LIVE Fest global finals, plus troubleshooting and spending limits."
 summary: "Recharge Coins in the app, on the web, or with a gift card, set a daily Gift limit, and fix missing Coins during the finals."
 date: 2026-12-18
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 icon: gift
 image: "/assets/img/og/recharge-tiktok-coins-live-fest.jpg"
 cover_title: "Recharge TikTok Coins"
@@ -123,7 +123,7 @@ TikTok's Help Center shows where to review your Coin activity inside the app:
 - **Refunds** Go to Profile → Menu (☰) → Balance → Transactions → Refund filter
 {: .cards}
 
-Keep in mind that for refunds, TikTok deducts the related Coins from your balance, and refunds are only available when your balance has enough Coins to cover the amount deducted.
+Keep in mind that for refunds, TikTok deducts the related Coins from your balance, and refunds are only available when your balance has enough Coins to cover the amount deducted. Refund rules by purchase channel, Coin deductions, and how reversals can affect a LIVE Fest account are in [TikTok LIVE Coin refunds during LIVE Fest](/blog/tiktok-live-coin-refund-live-fest/).
 
 ## Troubleshooting recharge problems
 
