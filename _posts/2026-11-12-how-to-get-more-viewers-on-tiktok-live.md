@@ -5,7 +5,7 @@ seo_title: "How to Get More Views on TikTok LIVE (2026) | THUNDRR"
 description: "How to get more views and viewers on TikTok LIVE: stay eligible for the For You feed, go LIVE on a schedule, promote it first and keep the first minutes."
 summary: "How to get more viewers on TikTok LIVE with eligibility, a schedule, pre-LIVE promotion, and a stronger opening."
 date: 2026-11-12
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 icon: growth
 image: "/assets/img/og/how-to-get-more-viewers-on-tiktok-live.jpg"
 quick_answer: "To get more views on TikTok LIVE, stay eligible for the For You feed by following the Community Guidelines, go LIVE on a schedule you post on your profile, promote it first with a LIVE Event and a teaser, and greet people as they join so new viewers stay. LIVE analytics then show what actually worked."
@@ -88,6 +88,8 @@ TikTok's LIVE guidelines tell you to stay on screen for the duration, and to pau
 ## Tell people before you go LIVE
 
 A schedule on your profile is the standing notice. A LIVE Event and a teaser are the notice for this session. TikTok says to set the event in LIVE Studio before you go LIVE, to post a teaser that includes the event info, and to keep the schedule in your bio.
+
+Eligible creators can also advertise a LIVE with TikTok Promote during LIVE Fest 2026. Setup, Coin fees, and how Promote relates to points are in [how to use TikTok Promote on LIVE for LIVE Fest 2026](/blog/promote-tiktok-live-live-fest/).
 
 1. **Set a LIVE Event** Create it before you go LIVE, with the day, the time, and the topic of that session.
 2. **Post a teaser** A short video that states the time and what you will do gives the event something to point at.
