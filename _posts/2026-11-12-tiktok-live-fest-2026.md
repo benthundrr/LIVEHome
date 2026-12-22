@@ -1,39 +1,39 @@
 ---
 title: "What TikTok LIVE Fest 2026 is and how to join"
 accent: "how to join"
-seo_title: "TikTok LIVE Fest 2026: What It Is, When It Ends, How to Join | THUNDRR"
-description: "TikTok LIVE Fest 2026 explained: what it is, when it ends (global finals Dec 17-21), how to sign up with I'm in, even late, and how each league scores points."
+seo_title: "TikTok LIVE Fest 2026: What It Was, How It Worked, What's Next | THUNDRR"
+description: "TikTok LIVE Fest 2026 explained: what it is, how leagues scored points, when it ended (global finals Dec 17-21) and what comes next in 2027."
 summary: "When LIVE Fest 2026 is, how to join, and what each league covers."
 date: 2026-11-12
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 icon: schedule
 cover_frame: f07
 image: "/assets/img/og/tiktok-live-fest-2026.jpg"
-quick_answer: "TikTok LIVE Fest 2026 is TikTok's flagship year-end celebration of LIVE creators and their communities, with in-app competitions through the end of December. It ends with the global finals, which TikTok's LIVE Fest page dates December 17 to 21. The public LIVE Fest page dates Power League from November 20 to December 6 and the global finals from December 17 to December 21. Creators sign up with I'm in on the campaign page, and missing that window still allows entry, without the early points."
+quick_answer: "TikTok LIVE Fest 2026 is TikTok's flagship year-end celebration of LIVE creators and their communities, with in-app competitions through the end of December. The global finals ended December 21; TikTok's LIVE Fest page dated them December 17 to 21. The public LIVE Fest page dates Power League from November 20 to December 6 and the global finals from December 17 to December 21. Creators signed up with I'm in on the campaign page, and missing that window still allowed entry, without the early points."
 takeaways:
   - "TikTok calls LIVE Fest 2026 its flagship year-end celebration of LIVE creators and their communities."
-  - "The public LIVE Fest page dates Power League from November 20 to December 6, and global finals from December 17 to December 21."
-  - "Creators sign up with I'm in on the campaign page. Missing that window still allows entry, without the early points."
+  - "The public LIVE Fest page dates Power League from November 20 to December 6, and global finals from December 17 to December 21. The global finals ended December 21."
+  - "Creators signed up with I'm in on the campaign page. Missing that window still allowed entry, without the early points."
   - "Point values, your track, and the full Event Rules are on the campaign page in the TikTok app."
   - "No agency can promise a LIVE Fest rank. TikTok runs the leaderboards."
 faq:
   - q: "How does TikTok LIVE Fest work?"
-    a: "Eligible creators sign up by tapping I'm in on the campaign page, and signing up awards early points that carry into the Power League leaderboard, while creators who miss sign-up can still take part without those early points. Leagues then open, each with its own path: Power League is where creators race to climb the rankings, Fandom League is where creators connect with their viewers, Talent League is where creators showcase their talents, and Crossover League counts posts, LIVEs, followers, likes, Gifts, and Fan Club members toward points. Top-ranking creators from Power League, Fandom League, and Talent League can compete in the Global Finals, and TikTok scores the campaign using the point values and Event Rules on the campaign page."
+    a: "Eligible creators signed up by tapping I'm in on the campaign page, and signing up awarded early points that carried into the Power League leaderboard, while creators who missed sign-up could still take part without those early points. Leagues then opened, each with its own path: Power League is where creators race to climb the rankings, Fandom League is where creators connect with their viewers, Talent League is where creators showcase their talents, and Crossover League counts posts, LIVEs, followers, likes, Gifts, and Fan Club members toward points. Top-ranking creators from Power League, Fandom League, and Talent League could compete in the Global Finals, which ran December 17 to 21 and ended December 21, and TikTok scored the campaign using the point values and Event Rules on the campaign page."
   - q: "What is TikTok LIVE Fest 2026?"
     a: "It is TikTok LIVE's year-end celebration. Creators and viewers take part in in-app competitions through December, with regional events planned from January 2027 and a global gala in Tokyo after that."
   - q: "When is TikTok LIVE Fest 2026?"
-    a: "TikTok's sign-up video says the sign-up round runs November 6 to 19, and leagues open November 20. The public page dates Power League November 20 to December 6 and global finals December 17 to 21. A November 13 announcement says the campaign begins November 9. Use the dates on your campaign page."
+    a: "TikTok's sign-up video said the sign-up round ran November 6 to 19, and leagues opened November 20. The public page dates Power League November 20 to December 6 and global finals December 17 to 21. The global finals ended December 21. A November 13 announcement said the campaign began November 9."
   - q: "How do I sign up for LIVE Fest 2026?"
-    a: "Update the TikTok app, open the LIVE Fest campaign page, and tap I'm in. Missions on that page can add early points that carry into the Power League leaderboard."
+    a: "Creators updated the TikTok app, opened the LIVE Fest campaign page, and tapped I'm in. Missions on that page could add early points that carried into the Power League leaderboard."
   - q: "Do I have to sign up to take part?"
-    a: "TikTok's rules say creators who miss the sign-up period can still take part. They do not receive the early points from that period."
+    a: "TikTok's rules said creators who missed the sign-up period could still take part. They did not receive the early points from that period."
   - q: "Is Community Fest the same as LIVE Fest?"
     a: "They are different campaigns. Community Fest 2026 was TikTok's summer LIVE campaign, with in-app competition from June 11 and events through August. LIVE Fest 2026 is the year-end campaign."
 ---
 
 ## What LIVE Fest 2026 is
 
-TikTok LIVE Fest 2026 is TikTok's year-end celebration for LIVE creators and viewers, with in-app leagues from November 20 through the Global Finals on December 17 to 21. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) calls it the world's largest annual LIVE celebration, connecting creators and fans across 90+ countries and regions, and the page currently says LIVE Fest is ongoing.
+TikTok LIVE Fest 2026 is TikTok's year-end celebration for LIVE creators and viewers, with in-app leagues from November 20 through the Global Finals on December 17 to 21. The global finals ended December 21. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) calls it the world's largest annual LIVE celebration, connecting creators and fans across 90+ countries and regions.
 
 ### More LIVE Fest 2026 guides
 
@@ -80,15 +80,15 @@ The dates hard-coded on the public [LIVE Fest page](https://www.tiktok.com/livef
 
 ## How to sign up
 
-TikTok's Event Rules say eligible creators sign up by tapping **I'm in** on the campaign page. Signing up awards early points. Those points carry into the overall Power League leaderboard on a 1:1 basis. Creators who skip sign-up can still take part later, and they do not receive those early points.
+TikTok's Event Rules said eligible creators signed up by tapping **I'm in** on the campaign page. Signing up awarded early points. Those points carried into the overall Power League leaderboard. Creators who skipped sign-up could still take part later, and they did not receive those early points.
 Missed the sign-up round? See [how to register for LIVE Fest 2026 late](/blog/live-fest-2026-registration/).
 
-Update the app first. The rules say an older version may block Event features, effects, or points. The sign-up video then lists the missions: sign up, invite other creators, learn the schedule, set a reminder, post a short video, and go LIVE for 25 minutes.
+Creators updated the app first. The rules said an older version may block Event features, effects, or points. The sign-up video then listed the missions: sign up, invite other creators, learn the schedule, set a reminder, post a short video, and go LIVE for 25 minutes.
 
-1. **Update TikTok** The rules tell people to use the latest version before they take part.
-2. **Open the campaign page** Use the [LIVE Fest page](https://www.tiktok.com/livefest) and the in-app campaign. Tap **I'm in**.
-3. **Do the missions on your page** Each mission shows its own point value. Videos using the official templates and #LIVEFEST2026 can lose those points if they are removed or set to private before the campaign ends.
-4. **Read your track** When leagues open, the page shows which track you are in and which rules apply.
+1. **Update TikTok** The rules told people to use the latest version before they took part.
+2. **Open the campaign page** Creators used the [LIVE Fest page](https://www.tiktok.com/livefest) and the in-app campaign, then tapped **I'm in**.
+3. **Missions on the page** Each mission showed its own point value. Videos using TikTok's templates and #LIVEFEST2026 could lose those points if they were removed or set to private before the campaign ended.
+4. **Read your track** When leagues opened, the page showed which track a creator was in and which rules applied.
 {: .steps}
 
 The sign-up video names three milestones for those early points: 500 points for Promote coupons, 1,000 points for Double Blast, and 5,000 points for the Diamond pool. The rules describe the coupon as 50% off, up to $10, on a single Promote order. Other mission amounts are filled in on the campaign page, so use the number you see there.
@@ -109,7 +109,7 @@ Talent League is where creators "showcase their unique talents." The Talent vide
 
 Crossover League invites short-video creators to go LIVE as well. Its video counts posts, LIVEs, followers, likes, Gifts, and Fan Club members toward points and level rewards.
 
-Global finals, December 17 to 21 on the public page, are "the ultimate stage where creators compete to be crowned Creator of 2026." The rules say top-ranking creators from Power League, Fandom League, and Talent League can compete on global track leaderboards. One creator can appear on up to three of those boards, one track from each league.
+Global finals, December 17 to 21 on the public page, were "the ultimate stage where creators compete to be crowned Creator of 2026." The global finals ended December 21. The rules said top-ranking creators from Power League, Fandom League, and Talent League could compete on global track leaderboards. One creator could appear on up to three of those boards, one track from each league.
 
 ## What to check in the app
 
