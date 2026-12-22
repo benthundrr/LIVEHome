@@ -5,7 +5,7 @@ seo_title: "Watch TikTok LIVE on a Computer or TV | THUNDRR"
 description: "How to watch TikTok LIVE Fest on a computer or TV during the global finals, and why Votes and the campaign page still live in the TikTok app."
 summary: "Watch the global finals on a bigger screen, and keep the TikTok app handy for Votes."
 date: 2026-12-17
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 icon: schedule
 image: "/assets/img/og/watch-tiktok-live-on-computer.jpg"
 cover_title: "Watch LIVE on a computer"
@@ -26,12 +26,12 @@ faq:
   - q: "Do Gifts sent from TikTok.com count in LIVE Fest?"
     a: "TikTok's pages we checked don't say whether a Gift sent on TikTok.com counts toward LIVE Fest the same way as one sent in the app. Check your campaign page before you rely on it."
   - q: "When are the LIVE Fest global finals?"
-    a: "TikTok's LIVE Fest page lists the global finals from December 17 to December 21, 2026. They run inside the TikTok app."
+    a: "The in-app Global Finals ran December 17 to 21, 2026 and have ended. TikTok's LIVE Fest page listed them from December 17 to December 21. They ran inside the TikTok app."
 ---
 
 ## The short answer
 
-The LIVE Fest global finals start today. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) dates them from December 17 to 21, 2026, and a lot of fans want to follow the creators they support on a bigger screen.
+The in-app LIVE Fest Global Finals ran December 17 to 21, 2026 and have ended. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) dated them from December 17 to 21, 2026. A lot of fans still want to follow the creators they support on a bigger screen.
 
 - **On a computer** Watch at TikTok.com, which TikTok says offers immersive full-screen LIVEs
 - **On a TV** TikTok's Help Center describes casting from your phone to a device with Google Chromecast built-in
@@ -98,7 +98,7 @@ How to collect and send Votes is in [how fans can vote in LIVE Fest](/blog/live-
 A bigger screen only helps if you're there when the creator goes LIVE. A creator can schedule a LIVE Event, and TikTok's LIVE Events help page says viewers can register for it and get notified.
 
 - **Turn on alerts** The steps are in [how to get TikTok LIVE notifications during LIVE Fest](/blog/tiktok-live-notifications/)
-- **Know the dates** The global finals run December 17 to 21. Every date is in [the LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/)
+- **Know the dates** The global finals ran December 17 to 21 and have ended. Every date is in [the LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/)
 - **Bonus Hour** If the creator mentions a 2x Bonus Hour, check in the app for your local time
 {: .cards}
 

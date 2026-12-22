@@ -5,7 +5,7 @@ seo_title: "How to Recharge TikTok Coins for LIVE Fest | THUNDRR"
 description: "How to recharge TikTok Coins in the app, on tiktok.com/coin, or with a gift card during the LIVE Fest global finals, plus troubleshooting and spending limits."
 summary: "Recharge Coins in the app, on the web, or with a gift card, set a daily Gift limit, and fix missing Coins during the finals."
 date: 2026-12-18
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 icon: gift
 image: "/assets/img/og/recharge-tiktok-coins-live-fest.jpg"
 cover_title: "Recharge TikTok Coins"
@@ -31,7 +31,7 @@ faq:
 
 ## The short answer
 
-The LIVE Fest global finals are underway. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) dates them December 17 to 21, 2026, and fans who want to send virtual Gifts during a creator's LIVE need TikTok Coins in their balance first.
+The in-app LIVE Fest Global Finals ran December 17 to 21, 2026 and have ended. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) dated them December 17 to 21, 2026. Fans who want to send virtual Gifts during a creator's LIVE still need TikTok Coins in their balance first.
 
 - **In the app** Recharge from Balance or tap Recharge inside a LIVE's Gift menu
 - **On the web** Go to [www.tiktok.com/coin](https://www.tiktok.com/coin) in supported countries

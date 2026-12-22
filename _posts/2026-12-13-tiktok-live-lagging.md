@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Lagging or No Sound? LIVE Fest Fixes | THUNDRR"
 description: "Why a TikTok LIVE lags, freezes or has no sound while you watch LIVE Fest, the fixes TikTok's Help Center lists, and how to report a problem that stays."
 summary: "What TikTok says to try when a LIVE lags, freezes or plays with no sound, for viewers and for creators."
 date: 2026-12-13
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 icon: growth
 image: "/assets/img/og/tiktok-live-lagging.jpg"
 cover_title: "LIVE lagging?"
@@ -39,7 +39,7 @@ Most LIVE lag comes down to the connection, on your side or the creator's. TikTo
 - **Still stuck** Report a technical problem to TikTok
 {: .cards}
 
-The biggest LIVEs of the year are happening right now. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) lists Fandom League and Talent League from December 9 to 15, and the global finals from December 17 to 21. TikTok's [November 13 newsroom post](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, and [TikTok Japan's announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
+LIVE Fest 2026 brought some of the biggest LIVEs of the year. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) listed Fandom League and Talent League from December 9 to 15, and the in-app Global Finals ran December 17 to 21, 2026 and have ended. TikTok's [November 13 newsroom post](https://newsroom.tiktok.com/tiktok-live-fest-2026-the-journey-to-the-global-stage-begins-us?lang=en) says the campaign began November 9, and [TikTok Japan's announcement](https://prtimes.jp/main/html/rd/p/000001376.000030435.html) says the in-app ranking event opened November 6.
 
 ## When a LIVE lags or freezes
 

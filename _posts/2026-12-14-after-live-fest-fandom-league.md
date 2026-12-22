@@ -5,7 +5,7 @@ seo_title: "After LIVE Fest Fandom League: What's Next | THUNDRR"
 description: "LIVE Fest 2026 Fandom League ends December 15. What happens to final totals, rewards and Votes, plus what creators and fans do before the global finals."
 summary: "Final totals, rewards, Votes and the global finals, for creators and fans, based on what TikTok has published."
 date: 2026-12-14
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 icon: schedule
 image: "/assets/img/og/after-live-fest-fandom-league.jpg"
 cover_title: "After Fandom League ends"
@@ -26,7 +26,7 @@ faq:
   - q: "Can fans still vote after Fandom League ends?"
     a: "Yes. TikTok's Event Rules say Votes have to be sent manually during Power League, Fandom League, Talent League and the global finals, at 1 Vote = 1 point. Unused Votes expire at the end of the global finals. Check your campaign page."
   - q: "What happens on December 16 in LIVE Fest?"
-    a: "TikTok's public LIVE Fest page doesn't list any league on December 16. Fandom League ends December 15 and the global finals start December 17, so check your campaign page for anything in between."
+    a: "TikTok's public LIVE Fest page did not list any league on December 16. Fandom League ended December 15, and the in-app Global Finals ran December 17 to 21, 2026 and have ended."
 ---
 
 ## The short answer
@@ -83,7 +83,7 @@ Watch your TikTok inbox and campaign page in the days after December 15, because
 
 ## December 16, then the global finals
 
-TikTok's public LIVE Fest page doesn't list any league on December 16. Fandom League ends December 15 and the global finals start December 17, so check your campaign page before you plan that day.
+TikTok's public LIVE Fest page did not list any league on December 16. Fandom League ended December 15, and the in-app Global Finals ran December 17 to 21, 2026 and have ended.
 
 If you reached the Fandom board, these steps use what TikTok has published. Check your campaign page for each one.
 
