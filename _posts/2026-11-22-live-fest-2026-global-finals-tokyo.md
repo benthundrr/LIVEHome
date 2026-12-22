@@ -5,21 +5,21 @@ seo_title: "LIVE Fest 2026 Global Finals and the Tokyo Gala | THUNDRR"
 description: "What TikTok has said about the LIVE Fest 2026 global finals, the 2027 Tokyo gala and regional events, plus past hosts and what's still unconfirmed."
 summary: "The December finals window, the 2027 Tokyo gala, regional events and what TikTok hasn't announced yet."
 date: 2026-11-22
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 icon: schedule
 image: "/assets/img/og/live-fest-2026-global-finals-tokyo.jpg"
 cover_title: "Global finals and Tokyo"
 takeaways:
-  - "TikTok's LIVE Fest page dates the global finals December 17 to 21, 2026, inside the app."
+  - "The in-app Global Finals ran December 17 to 21, 2026 and have ended. TikTok's LIVE Fest page dated them December 17 to 21."
   - "TikTok says the LIVE Fest 2026 global gala will be held in Tokyo, Japan in 2027."
   - "TikTok Japan says Tokyo is the fourth global ceremony, after Miami, London and Las Vegas, and the first in Asia."
   - "Regional events begin in January 2027 across Southeast Asia, Latin America, Europe and the United States."
   - "TikTok hasn't announced the Tokyo gala date, the venue or any regional event dates."
 faq:
   - q: "Where is TikTok LIVE Fest 2026 being held?"
-    a: "The competitions run inside the TikTok app. TikTok says the campaign ends with a global gala in Tokyo, Japan in 2027, the first time the global ceremony is held in Asia."
+    a: "The competitions ran inside the TikTok app. The in-app Global Finals ran December 17 to 21, 2026 and have ended. TikTok says the campaign ends with a global gala in Tokyo, Japan in 2027, the first time the global ceremony is held in Asia. TikTok has not published the gala date."
   - q: "When are the LIVE Fest 2026 global finals?"
-    a: "The in-app Global Finals run December 17 to 21, 2026 and are underway now. They run in the app, and your campaign page shows how they work for your account."
+    a: "The in-app Global Finals ran December 17 to 21, 2026 and have ended. They ran in the app, and each campaign page showed how they worked for that account."
   - q: "What is the date of the LIVE Fest 2026 Tokyo gala?"
     a: "TikTok hasn't announced it. TikTok says the gala is in Tokyo in 2027, and TikTok Japan says details of the global ceremony will be announced later."
   - q: "Is there a LIVE Fest regional event in the US in 2027?"
@@ -30,9 +30,9 @@ faq:
 
 ## The short answer
 
-LIVE Fest 2026 ends in two stages. First come the global finals inside the TikTok app, then regional events and a global gala in Tokyo in 2027.
+LIVE Fest 2026's finish has two stages. The in-app Global Finals ran December 17 to 21, 2026 and have ended. Next come regional events and a global gala in Tokyo in 2027.
 
-- **Global finals** December 17 to 21, 2026, in the app
+- **Global finals** Ran December 17 to 21, 2026, in the app, and have ended
 - **Regional events** From January 2027, including the United States
 - **Global gala** Tokyo, Japan, in 2027
 - **Gala date and venue** Not announced yet
@@ -44,9 +44,9 @@ TikTok's November 13 [newsroom announcement](https://newsroom.tiktok.com/tiktok-
 
 TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) lists three dated stages: Power League from November 20 to December 6, Fandom League from December 9 to 15, and the global finals from December 17 to 21. The page describes the finals as the last competition, where creators get a chance to stand out.
 
-The finals happen on TikTok LIVE, so you take part from wherever you stream. TikTok shows who qualifies, how the finals are scored and what you're competing for on your campaign page. Confirm on your campaign page before you plan around any finals rule.
+The finals ran on TikTok LIVE, so creators took part from wherever they streamed. TikTok showed who qualified, how the finals were scored and what creators were competing for on the campaign page. Those details stayed on the campaign page for each account.
 
-> **Tip** The in-app Global Finals run December 17 to 21, 2026 and are underway as of December 17. If you're in the finals, tell your viewers when you'll be LIVE during the window.
+> **Tip** The in-app Global Finals ran December 17 to 21, 2026 and have ended. Creators in the finals could tell viewers when they would be LIVE during that window.
 {: .callout .tip}
 
 How the leagues feed into that window is in the [Power League](/blog/live-fest-2026-power-league/), [Fandom League](/blog/live-fest-2026-fandom-league/), [Talent League](/blog/live-fest-2026-talent-league/) and [Crossover League](/blog/live-fest-2026-crossover-league/) guides. The full date list is in the [TikTok LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/). A step-by-step prep list is in the [LIVE Fest global finals checklist](/blog/live-fest-global-finals-checklist/).
@@ -61,7 +61,7 @@ TikTok Japan says details of the global ceremony will be announced later. Until 
 
 Where to watch the in-app leagues and finals, and what TikTok has said about past gala streams, is in [how to watch TikTok LIVE Fest 2026 and the gala](/blog/how-to-watch-live-fest-2026/).
 
-{% include cta.html title="Want help planning your LIVE Fest finish?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
+{% include cta.html title="Want help with your next LIVE Fest?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
 ## Regional events from January 2027
 
@@ -108,14 +108,14 @@ TikTok has given the shape of the finish, but not the details. Treat any specifi
 
 - **Tokyo gala date and venue** TikTok says 2027 and Tokyo, with details to come.
 - **Regional event dates and cities** TikTok names the regions, including the United States, with no dates.
-- **How the finals and the gala connect** TikTok dates the in-app global finals December 17 to 21 and calls Tokyo the Global LIVE Fest final, but hasn't explained how the two relate.
-- **Finals scoring and qualification** These are shown on your campaign page in the app.
+- **How the finals and the gala connect** TikTok dated the in-app global finals December 17 to 21, and those finals have ended. TikTok calls Tokyo the Global LIVE Fest final, but hasn't explained how the two relate.
+- **Finals scoring and qualification** These were shown on the campaign page in the app.
 {: .cards}
 
 > **Heads up** Any post that gives a Tokyo gala date or a US regional date right now is guessing. We'll update this page when TikTok announces them.
 {: .callout .warn}
 
-For how points work during the finals window, start with [how LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/), [how to get more points in TikTok LIVE Fest 2026](/blog/how-to-get-more-points-live-fest/) and [Double Blast and Bonus Hour in LIVE Fest 2026](/blog/live-fest-2026-double-blast-bonus-hour/). Confirm the Bonus Hour local time in the app. Sign-up basics are in [what TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/).
+For how points worked during the finals window, start with [how LIVE Fest 2026 points and rankings work](/blog/live-fest-2026-rankings/), [how to get more points in TikTok LIVE Fest 2026](/blog/how-to-get-more-points-live-fest/) and [Double Blast and Bonus Hour in LIVE Fest 2026](/blog/live-fest-2026-double-blast-bonus-hour/). Sign-up basics are in [what TikTok LIVE Fest 2026 is and how to join](/blog/tiktok-live-fest-2026/).
 
 ## Where THUNDRR fits
 
@@ -125,12 +125,12 @@ THUNDRR is a TikTok LIVE agency founded by Andrew Andrawes. It has been a TikTok
 - **2022** a TikTok creator network since
 {: .stats}
 
-Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page and plan your LIVEs for the finals window.
+Joining is free, with no fee and no contract. THUNDRR takes no cut of your Diamonds. Every creator gets a dedicated creator manager, one tap away in app messages in the THUNDRR app, who can help you read your campaign page and plan your LIVEs.
 
 Creators can follow their TikTok LIVE Fest progress in the app and take part in battles and tournaments hosted by THUNDRR.
 
 THUNDRR's results in TikTok events include "Ranked top three in LIVE Fest: US 2023", "LIVE FEST 2024: 2nd place, US Diamond Track" and "Community FEST 2024: 3rd place, US Diamond Track". A past result doesn't predict a 2026 rank. TikTok runs the LIVE Fest leaderboards, and no agency can promise a LIVE Fest rank or a place at the gala.
 
-{% include graphic.html name="manager" caption="A creator manager can help you check your campaign page and keep your LIVE days on track through the finals." %}
+{% include graphic.html name="manager" caption="A creator manager can help you check your campaign page and keep your LIVE days on track." %}
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

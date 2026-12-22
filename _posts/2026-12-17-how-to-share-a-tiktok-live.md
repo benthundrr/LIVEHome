@@ -5,7 +5,7 @@ seo_title: "How to Share a TikTok LIVE During LIVE Fest | THUNDRR"
 description: "How to share a TikTok LIVE or a creator's profile with friends during the LIVE Fest global finals, and what sharing does and doesn't add to points."
 summary: "Send a finals LIVE to friends, share the creator's profile, and know what a share adds in LIVE Fest."
 date: 2026-12-17
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 icon: growth
 image: "/assets/img/og/how-to-share-a-tiktok-live.jpg"
 cover_title: "Share a TikTok LIVE"
@@ -26,12 +26,12 @@ faq:
   - q: "Can my friends vote in LIVE Fest after I share a LIVE?"
     a: "Each viewer collects Votes from their own missions on the campaign page in the TikTok app, and Votes can't be moved between accounts. They send them by hand, and 1 Vote = 1 point. Check your campaign page."
   - q: "When do the LIVE Fest global finals end?"
-    a: "TikTok's LIVE Fest page lists the global finals from December 17 to December 21, 2026. Unused Votes expire at the end of the finals, at the time shown on the campaign page."
+    a: "The in-app Global Finals ran December 17 to 21, 2026 and have ended. TikTok's LIVE Fest page listed them from December 17 to December 21. Unused Votes expired at the end of the finals, at the time shown on the campaign page."
 ---
 
 ## The short answer
 
-The LIVE Fest global finals started today. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) dates them December 17 to 21, 2026, and one of the easiest things a fan can do is bring more people into a creator's LIVE.
+The in-app LIVE Fest Global Finals ran December 17 to 21, 2026 and have ended. TikTok's [LIVE Fest page](https://www.tiktok.com/livefest) dated them December 17 to 21, 2026. One of the easiest things a fan can still do is bring more people into a creator's LIVE.
 
 - **Share the LIVE** Tap Share while you watch, then pick a friend or another app
 - **Share the profile** If the LIVE can't be shared, share the creator's profile instead
