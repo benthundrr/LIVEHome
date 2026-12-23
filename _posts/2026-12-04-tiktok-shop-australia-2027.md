@@ -5,7 +5,7 @@ seo_title: "TikTok Shop Australia 2027: Launch Date and LIVE Shopping | THUNDRR"
 description: "TikTok confirmed TikTok Shop launches in Australia in the first half of 2027, announced during an 18-hour TikTok LIVE. What's confirmed, what isn't, and how LIVE creators can prepare."
 summary: "TikTok Shop is coming to Australia in the first half of 2027. What TikTok confirmed, the LIVE Shopping tools it named, and what Aussie LIVE creators can do now."
 date: 2026-12-04
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-23
 icon: growth
 image: "/assets/img/og/tiktok-shop-australia-2027.jpg"
 cover_title: "TikTok Shop is coming to Australia"
@@ -94,5 +94,7 @@ THUNDRR is a TikTok LIVE agency and creator network. It has worked with creators
 {: .stats}
 
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager who can help plan a steady LIVE schedule.
+
+For brands already selling in the US, THUNDRR also runs a [TikTok Shop agency](https://thundrrshop.com/tiktok-shop-agency) covering creator seeding and [TikTok Shop affiliate management](https://thundrrshop.com/tiktok-shop-affiliate-management).
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

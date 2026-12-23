@@ -5,7 +5,7 @@ seo_title: "How to Choose a TikTok LIVE Agency in 2026 | THUNDRR"
 description: "How to evaluate the best TikTok LIVE agencies in 2026: fees and Diamonds, contracts, creator support, how to verify an invite, and red flags."
 summary: "A checklist for comparing TikTok LIVE creator networks on fees, contracts, support and verification."
 date: 2026-11-23
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-23
 icon: agency
 image: "/assets/img/og/how-to-choose-a-tiktok-live-agency.jpg"
 quick_answer: "TikTok does not publish a ranking of LIVE agencies, so compare Creator Networks on fees, contracts, support and region. A legitimate network sends an invitation inside the TikTok app using your invitation code from Agency Center. TikTok does not require a contract or a streaming quota, so any lock-in or hour minimum comes from the agency itself. Never share your password, pay a joining fee, or accept an invitation outside Agency Center."
@@ -108,5 +108,7 @@ You can read THUNDRR's full list of TikTok event results and services on the [TH
 
 > Compare any agency on written terms, real support, and an in-app TikTok invitation — never on promises of quick Diamonds.
 {: .pull}
+
+Evaluating an agency for a consumer brand on TikTok Shop rather than a LIVE creator account? See THUNDRR's [TikTok Shop TSP](https://thundrrshop.com/tiktok-shop-partner) and [TikTok Shop affiliate management](https://thundrrshop.com/tiktok-shop-affiliate-management) pages.
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

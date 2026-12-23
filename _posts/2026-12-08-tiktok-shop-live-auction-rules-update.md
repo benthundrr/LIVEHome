@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Auction Rules Update Dec 2026: What Changed | THUNDRR"
 description: "TikTok Shop US updated its LIVE Auction requirements on December 2, 2026. From December 3, listings are reviewed before they publish, Surprise Set is Collectibles-only, and creators need a Creator Health Score above 150."
 summary: "TikTok Shop US updated its LIVE Auction requirements: listing review from December 3, Surprise Set limited to Collectibles, creator eligibility scores, and stricter bidding and display rules. What changed and what to do before your next auction LIVE."
 date: 2026-12-08
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-23
 icon: growth
 image: "/assets/img/og/tiktok-shop-live-auction-rules-update.jpg"
 cover_title: "New LIVE Auction rules on TikTok Shop"
@@ -102,5 +102,7 @@ THUNDRR is a TikTok LIVE agency and creator network. It has worked with creators
 {: .stats}
 
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager who can help plan your LIVEs.
+
+If you are a seller working with affiliate hosts on TikTok Shop, THUNDRR's brand side handles [TikTok Shop affiliate management](https://thundrrshop.com/tiktok-shop-affiliate-management) and full [TikTok Shop management](https://thundrrshop.com/tiktok-shop-management) for US stores.
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

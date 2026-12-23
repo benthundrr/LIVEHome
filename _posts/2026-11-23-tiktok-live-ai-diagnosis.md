@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE AI Diagnosis (Nov 2026): What to Know | THUNDRR"
 description: "TikTok Shop's US LIVE Dashboard now has AI diagnosis: an AI review of each LIVE with benchmarks, funnel gaps and key moments, ready about 48 hours later."
 summary: "What TikTok's AI diagnosis report shows after each US LIVE, where to find it and how to use it."
 date: 2026-11-23
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-23
 icon: growth
 image: "/assets/img/og/tiktok-live-ai-diagnosis.jpg"
 takeaways:
@@ -86,5 +86,7 @@ THUNDRR is a TikTok LIVE agency and creator network. It has worked with creators
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager to talk through what reports like this one mean for their next LIVE.
 
 To learn more, read [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/).
+
+For US brands tracking attributed GMV and Seller Center analytics with an outside team, THUNDRR also operates as a [TikTok Shop TSP](https://thundrrshop.com/tiktok-shop-partner) providing [TikTok Shop management](https://thundrrshop.com/tiktok-shop-management).
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

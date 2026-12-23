@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Event Products Update (Dec 2026) | THUNDRR"
 description: "TikTok Shop US now lets hosts add products and LIVE auctions to a scheduled LIVE Event, so shoppers see them when they register. What changed and how to use it."
 summary: "What changed in TikTok Shop's LIVE Event feature, who can use it and how to build registrations before your next shopping LIVE."
 date: 2026-12-14
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-23
 icon: growth
 image: "/assets/img/og/tiktok-live-event-products-update.jpg"
 quick_answer: "TikTok Shop US updated its LIVE Event Feature Guide on December 11, 2026. Hosts with TikTok Shop permission can now add Buy now products, existing LIVE auction products or temporary LIVE auction listings to a scheduled LIVE Event. Shoppers see those products on the event page when they register, get a reminder when you go LIVE, and about 10 minutes before the event the Shopping Bag asks you to import or replace the event products."
@@ -84,5 +84,7 @@ THUNDRR is a TikTok LIVE agency and creator network. It has worked with creators
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager to help plan LIVEs around new tools like this one.
 
 To learn more, read [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/).
+
+For brands scheduling product-linked LIVE Events and recurring shopping streams, see THUNDRR's [TikTok Shop LIVE agency](https://thundrrshop.com/tiktok-shop-live-agency) and [TikTok Shop agency](https://thundrrshop.com/tiktok-shop-agency) pages.
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

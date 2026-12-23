@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Group Deal Update (Nov 2026): Tiered Pricing | THUNDRR"
 description: "TikTok Shop's US Group Deal for LIVE now has tiered group pricing, LIVE-only products, virtual bundles and several deals at once. Here's what creators should know."
 summary: "What changed in TikTok Shop's LIVE Group Deal, who can use it and how to run one well in your next shopping LIVE."
 date: 2026-11-24
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-23
 icon: growth
 image: "/assets/img/og/tiktok-shop-live-group-deal.jpg"
 takeaways:
@@ -89,5 +89,7 @@ THUNDRR is a TikTok LIVE agency and creator network. It has worked with creators
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager to help plan LIVEs around new tools like this one.
 
 To learn more, read [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/).
+
+For brands planning shopping LIVEs, group deals and daily store operations, see THUNDRR's [TikTok Shop LIVE agency](https://thundrrshop.com/tiktok-shop-live-agency) and [TikTok Shop management](https://thundrrshop.com/tiktok-shop-management) pages.
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

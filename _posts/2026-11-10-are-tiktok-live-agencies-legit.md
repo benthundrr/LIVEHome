@@ -5,7 +5,7 @@ seo_title: "Are TikTok LIVE Agencies Legit or a Scam? (2026) | THUNDRR"
 description: "Are TikTok LIVE agencies and creator networks legit or a scam? Real ones are free and invite you inside the TikTok app. Red flags, fees, and how to check."
 summary: "Red flags, how a real invitation works, and how to check any agency in a few minutes."
 date: 2026-11-10
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 icon: safety
 image: "/assets/img/og/are-tiktok-live-agencies-legit.jpg"
 quick_answer: "Yes. Real TikTok LIVE agencies, which TikTok calls Creator Networks, exist and are independent of TikTok, and so do scams. A real invitation arrives inside the TikTok app, and you accept it in Agency Center. Fees, password requests, off-app links and promises of income or viewers are the main red flags, and TikTok says it does not endorse, sponsor or take responsibility for these networks."
@@ -99,5 +99,7 @@ Ask who your contact will be and how you'll reach them. At THUNDRR, every creato
 {: .callout .tip}
 
 New to agencies? Start with [What is a TikTok LIVE agency?](/blog/what-is-a-tiktok-live-agency/), use our [2026 checklist for choosing a TikTok LIVE agency](/blog/how-to-choose-a-tiktok-live-agency/), or go straight to [how to join a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/). On fees and whether an agency takes your Diamonds, read [Do TikTok LIVE agencies take your Diamonds?](/blog/do-tiktok-live-agencies-take-your-diamonds/).
+
+Looking for a brand-side agency to run product sales rather than a LIVE creator network? THUNDRR also operates a [TikTok Shop agency](https://thundrrshop.com/tiktok-shop-agency) and [TikTok Shop TSP](https://thundrrshop.com/tiktok-shop-partner) on thundrrshop.com.
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}
