@@ -72,7 +72,7 @@ TikTok says that if it can't verify your age, you won't be able to go LIVE. If i
 
 ## What teen viewers can and can't do
 
-Most of LIVE Fest happens in creators' LIVEs, and teens can be in the audience. TikTok's [youth safety page](https://www.tiktok.com/safety/en/policies-and-engagement/protecting-teens) says teens ages 13 to 17 can watch LIVE content.
+Most of LIVE Fest happens in creators' LIVEs, and teens can be in the audience. TikTok's [youth safety page](https://www.tiktok.com/safety/en/policies-and-engagement/protecting-teens) says teens ages 13 to 17 can watch LIVE content. If TikTok age-restricts a LIVE, teen viewers lose that access; see [why a TikTok LIVE is age restricted](/blog/tiktok-live-age-restricted/).
 
 - **Watch** Teens can watch LIVEs, including LIVE Fest creators
 - **Host** Teens can't host a LIVE, so they can't compete

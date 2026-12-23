@@ -52,7 +52,7 @@ TikTok's [Community Guidelines on LIVE](https://www.tiktok.com/community-guideli
 | LIVE access revoked | TikTok may take stricter action, including revoking the ability to go LIVE |
 | Account ban | Repeated or serious violations, including attempts to bypass restrictions, may result in an account ban |
 
-TikTok also restricts LIVE sessions to viewers 18 and older when they contain content or behavior that isn't suitable for young people. That limits who can see your LIVE, and it's a different thing from losing access.
+TikTok also restricts LIVE sessions to viewers 18 and older when they contain content or behavior that isn't suitable for young people. That limits who can see your LIVE, and it's a different thing from losing access. What an age-restricted LIVE means for hosts and teen viewers is in [why your TikTok LIVE is age restricted](/blog/tiktok-live-age-restricted/).
 
 ### How TikTok tells you
 
