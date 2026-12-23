@@ -5,7 +5,7 @@ seo_title: "What Is a TikTok LIVE Agency? | THUNDRR"
 description: "A TikTok LIVE agency (also called a TikTok agency or Creator Network) coaches LIVE creators. What they do, how they're paid, and who should join."
 summary: "What LIVE agencies do, how they get paid, and how to tell if joining one is right for you."
 date: 2026-11-10
-last_modified_at: 2026-11-23
+last_modified_at: 2026-12-23
 icon: agency
 image: "/assets/img/og/what-is-a-tiktok-live-agency.jpg"
 takeaways:
@@ -129,5 +129,7 @@ THUNDRR's results (also listed on [THUNDRR's awards and recognition page](/award
 {: .pull}
 
 Ready to compare options or start? Read [how to choose a TikTok LIVE agency in 2026](/blog/how-to-choose-a-tiktok-live-agency/) or follow [how to join a TikTok LIVE agency](/blog/how-to-join-a-tiktok-live-agency/) step by step. Already streaming? Read [How to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/), [How to get more gifts on TikTok LIVE without begging](/blog/how-to-get-more-gifts-on-tiktok-live/) and [How to win TikTok LIVE Battles](/blog/how-to-win-tiktok-live-battles/). For how Diamonds and agency pay work, read [Do TikTok LIVE agencies take your Diamonds?](/blog/do-tiktok-live-agencies-take-your-diamonds/).
+
+Note: this guide covers TikTok LIVE creator networks. If you are a brand looking to sell products through TikTok Shop, see THUNDRR's [TikTok Shop agency](https://thundrrshop.com/tiktok-shop-agency) and [TikTok Shop management](https://thundrrshop.com/tiktok-shop-management) pages instead.
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

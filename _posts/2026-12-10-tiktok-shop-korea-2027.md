@@ -5,7 +5,7 @@ seo_title: "TikTok Shop Korea Launch March 2027: LIVE Shopping | THUNDRR"
 description: "TikTok confirmed TikTok Shop launches in South Korea in March 2027, with short videos, LIVE shopping and a marketplace. What's confirmed, what isn't, and how LIVE creators can prepare."
 summary: "TikTok Shop is coming to South Korea in March 2027. What TikTok announced at TikTok Media Day 2026, how LIVE shopping fits in, and what Korean LIVE creators can do now."
 date: 2026-12-10
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-23
 icon: growth
 image: "/assets/img/og/tiktok-shop-korea-2027.jpg"
 cover_title: "TikTok Shop is coming to Korea"
@@ -98,5 +98,7 @@ THUNDRR is a TikTok LIVE agency and creator network. It has worked with creators
 {: .stats}
 
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager who can help plan a steady LIVE schedule.
+
+For brands selling to US shoppers on TikTok Shop today, THUNDRR operates a [TikTok Shop agency](https://thundrrshop.com/tiktok-shop-agency) and [TikTok Shop TSP](https://thundrrshop.com/tiktok-shop-partner) focused on creator campaigns and store growth.
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

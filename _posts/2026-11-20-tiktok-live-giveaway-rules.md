@@ -5,7 +5,7 @@ seo_title: "TikTok Giveaway Rules (2026): How to Run One on LIVE | THUNDRR"
 description: "Can you do a giveaway on TikTok LIVE? Follow TikTok's 2026 giveaway guidelines: keep entry free, use the LIVE Giveaway tool, and skip wheels or raffles."
 summary: "TikTok's new US creator guide on giveaways, free gifts and gambling-style mechanics on LIVE, and what to change before your next stream."
 date: 2026-11-20
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 icon: safety
 image: "/assets/img/og/tiktok-live-giveaway-rules.jpg"
 quick_answer: "Yes, you can run a giveaway on a US TikTok Shop LIVE if it uses TikTok Shop's LIVE Giveaway feature, is free to enter and states its terms clearly. TikTok's creator guide, published November 17, 2026, says a free giveaway has to use TikTok Shop's LIVE Giveaway feature, be free to enter, offer an item under the value limit in that guide and state the terms clearly. Cash, gift cards, and a wheel, lucky draw, dice game or other randomizer to pick a winner, gift or product are not allowed. TikTok says content that breaks these rules may face content removal or account restrictions."
@@ -98,5 +98,7 @@ THUNDRR is a TikTok LIVE agency and creator network. It has worked with creators
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager to ask when TikTok changes a rule like this one.
 
 To learn more, read [what a TikTok LIVE agency is](/blog/what-is-a-tiktok-live-agency/) or check the [TikTok LIVE requirements](/blog/tiktok-live-requirements/).
+
+If you are a brand running TikTok Shop LIVEs and want a team to handle store compliance, host scheduling and day-to-day operations, THUNDRR also runs [TikTok Shop management](https://thundrrshop.com/tiktok-shop-management) and a dedicated [TikTok Shop LIVE agency](https://thundrrshop.com/tiktok-shop-live-agency) for US brands.
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Giveaway Update Dec 2026: Top Shoppers & More | THUNDRR"
 description: "TikTok Shop US updated LIVE Giveaway on December 3, 2026: Giveaways for Top Shoppers, a Make a purchase task with a free entry form, a 1-minute option and custom prizes that ship as orders."
 summary: "TikTok Shop's LIVE Giveaway tool got Giveaways for Top Shoppers, a Make a purchase task, a 1-minute countdown and new custom prize rules. What changed and how to use it on your next LIVE."
 date: 2026-12-07
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-23
 icon: growth
 image: "/assets/img/og/tiktok-shop-live-giveaway-update.jpg"
 cover_title: "New LIVE Giveaway options on TikTok Shop"
@@ -89,5 +89,7 @@ THUNDRR is a TikTok LIVE agency and creator network. It has worked with creators
 {: .stats}
 
 Joining is free, with no fee, no cut of your Diamonds and no contract. Every creator gets a dedicated creator manager who can help plan your LIVEs.
+
+Brands running TikTok Shop promotions with creators can also look at THUNDRR's [TikTok Shop agency](https://thundrrshop.com/tiktok-shop-agency) and [TikTok Shop affiliate management](https://thundrrshop.com/tiktok-shop-affiliate-management) services.
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}
