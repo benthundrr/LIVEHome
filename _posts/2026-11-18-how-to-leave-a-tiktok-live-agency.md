@@ -1,11 +1,11 @@
 ---
 title: "How to leave a TikTok LIVE agency or switch networks"
 accent: "or switch networks"
-seo_title: "How to Leave a TikTok Agency or Creator Network (2026 Steps)"
-description: "Steps to leave a TikTok agency: check your agreement, open Agency Center in LIVE Center, request to leave, and what the cooling-down period means for switching."
+seo_title: "How to Leave a TikTok Agency (2026): Steps & Waiting Period | THUNDRR"
+description: "How to leave a TikTok LIVE agency or creator network: check your agreement, request to leave in Agency Center in LIVE Center, and what the waiting period means before you join another."
 summary: "What to check before you request to leave, how switching works, and the mistakes that can cost you."
 date: 2026-11-18
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-23
 icon: agency
 cover_frame: f09
 image: "/assets/img/og/how-to-leave-a-tiktok-live-agency.jpg"
@@ -21,6 +21,8 @@ faq:
     a: "On TikTok, a LIVE agency is called a Creator Network. Before you request to leave, read any terms you accepted with your network, open Agency Center in the TikTok app under Settings and privacy, Creator tools, LIVE Center, and talk to your agency. While you're still in a network or in a cooling-down period, other networks can't invite you, and we couldn't find a public TikTok page that says how long the cooling-down period lasts."
   - q: "How do I leave a TikTok LIVE agency?"
     a: "Start with your agreement with the agency and what Agency Center shows in your TikTok app, under Settings and privacy, Creator tools, LIVE Center. Follow the options your own app gives you, and talk to your agency."
+  - q: "Can you leave a TikTok agency at any time?"
+    a: "Read any terms you accepted with your network, including notice or exit terms, because your network may have its own terms with you. Then open Agency Center in the TikTok app under Settings and privacy, Creator tools, LIVE Center, see what it shows, and request to leave. After you leave, TikTok's policy says other networks can't invite you while you are in a cooling-down period, and we couldn't find a public TikTok page that lists a notice period for leaving or says how long that period lasts."
   - q: "Is there a waiting period before I can join another agency?"
     a: "TikTok's Multi-Account Violation Policy says a creator who left their last Creator Network may still be in a cooling-down period, when other networks can't invite them. We couldn't find a public TikTok page that gives its length, so go by what your app shows."
   - q: "Can I join a new agency with a different TikTok account?"
