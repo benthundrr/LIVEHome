@@ -1,15 +1,15 @@
 ---
 title: "How fans vote and support a creator in LIVE Fest 2026"
 accent: "in LIVE Fest 2026"
-seo_title: "What Are Fest Votes on TikTok? How to Vote in LIVE Fest"
-description: "Fest Votes are points fans collect from missions in the TikTok app and send to a LIVE Fest 2026 creator by hand. 1 Vote = 1 point. How to send them."
+seo_title: "What Are Fest Votes on TikTok? How LIVE Fest Voting Worked | THUNDRR"
+description: "Fest Votes were points fans collected from missions in the TikTok app and sent by hand to a LIVE Fest 2026 creator, 1 Vote = 1 point. Voting closed with the global finals on Dec 21."
 summary: "A guide creators can share: how to collect Votes, send them, and support a creator with Gifts."
 date: 2026-11-24
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-24
 icon: gift
 image: "/assets/img/og/live-fest-vote-how-fans-support-creators.jpg"
 cover_title: "Vote in LIVE Fest 2026"
-quick_answer: "Fest Votes are what fans collect by completing missions on the LIVE Fest campaign page in the TikTok app and then send by hand to the creator they support; TikTok's Event Rules count 1 Vote as 1 point, and a Vote that isn't sent adds nothing. Gifts also count, and FEST Gifts and Vault Gifts score double in TikTok's Power League video."
+quick_answer: "Fest Votes were what fans collected by completing missions on the LIVE Fest campaign page in the TikTok app and then sent by hand to the creator they supported; TikTok's Event Rules counted 1 Vote as 1 point, and a Vote that wasn't sent added nothing. The LIVE Fest 2026 global finals ended December 21, and TikTok's rules say unused Votes expire at the end of the global finals."
 takeaways:
   - "Fans collect Votes by completing missions in the TikTok app, then send them to a creator by hand. A Vote that isn't sent adds nothing."
   - "TikTok's Event Rules say 1 Vote = 1 point for the creator you send it to. Confirm on your campaign page."
@@ -17,6 +17,8 @@ takeaways:
   - "Unused Votes expire at the end of the global finals, and Votes can't be moved between accounts."
   - "Bots, fake engagement, a second account or a VPN break the rules for fans as well as creators."
 faq:
+  - q: "What are Fest Votes on TikTok?"
+    a: "Fest Votes are LIVE Fest points that fans collect from missions on the campaign page in the TikTok app and send by hand to a creator. TikTok's Event Rules count 1 Vote as 1 point. For LIVE Fest 2026, unused Votes expired at the end of the global finals, which TikTok's LIVE Fest page lists as December 17 to 21."
   - q: "How do you vote in TikTok LIVE Fest 2026?"
     a: "Complete the viewer missions on the LIVE Fest campaign page in the TikTok app to collect Votes, then send them to the creator you want to support. TikTok's Event Rules say Votes must be sent manually and 1 Vote = 1 point. Confirm on your campaign page."
   - q: "Are LIVE Fest Votes free?"
@@ -24,12 +26,14 @@ faq:
   - q: "What is a FEST Gift in LIVE Fest?"
     a: "FEST Gifts are LIVE Fest Gifts that TikTok scores at a higher rate. TikTok's Power League video shows FEST Gifts and Vault Gifts at 1 Coin = 2 points, compared with 1 Coin = 1 point for regular Gifts. Confirm on your campaign page."
   - q: "When do LIVE Fest Votes expire?"
-    a: "TikTok's Event Rules say unused Votes expire at the end of the global finals, at the time shown on the campaign page. TikTok's LIVE Fest page lists the global finals as December 17 to 21."
+    a: "TikTok's Event Rules say unused Votes expire at the end of the global finals. TikTok's LIVE Fest page listed the 2026 global finals as December 17 to 21, so LIVE Fest 2026 voting is over."
   - q: "Do Votes count double during Bonus Hour?"
     a: "TikTok's Power League materials say Gifts and Votes sent during Bonus Hour are scored at 2x. Confirm the Bonus Hour time in the app and the rate on your campaign page."
 ---
 
 ## The short answer
+
+LIVE Fest 2026 voting is over: the global finals ended December 21. For results, see [when LIVE Fest 2026 winners are announced](/blog/when-are-live-fest-winners-announced/).
 
 Fans support a creator in LIVE Fest 2026 in two ways: Votes and Gifts. Votes come from missions in the TikTok app. Gifts come from Coins. Both turn into points for the creator, and TikTok ranks creators on those points. Joining a creator's Fan Club is another way to show up for them. How it works is in the [TikTok LIVE Fan Club guide](/blog/tiktok-live-fan-club/).
 
