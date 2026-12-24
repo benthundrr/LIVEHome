@@ -5,7 +5,7 @@ seo_title: "Banned from TikTok LIVE? How Long & How to Appeal | THUNDRR"
 description: "Banned from going LIVE on TikTok? See why it happened, how long a LIVE restriction lasts, and how to appeal in System notifications to get access back."
 summary: "How to get unbanned on TikTok LIVE, the types of restriction, how appeals work and how to prevent it."
 date: 2026-11-20
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 icon: safety
 image: "/assets/img/og/tiktok-live-ban-restriction.jpg"
 quick_answer: "To get unbanned from TikTok LIVE, read the notice in Inbox under System notifications, which names the restricted feature, the reason and how long it lasts, then appeal from there if you think it was a mistake. TikTok can stop a LIVE, restrict specific LIVE features, temporarily block you from going LIVE, revoke LIVE access or ban an account. If you think a LIVE restriction was a mistake, TikTok says you can appeal from your system notifications, and only TikTok can lift a restriction or ban."
@@ -134,7 +134,7 @@ TikTok's LIVE feature guidelines list behaviors that may affect your access to L
 
 - **Engagement tricks** Promises like 'like-for-like' or false incentives to get viewers to engage.
 - **Fake engagement for Gifts** Asking for Gifts through overly repetitive activities, automatic systems or programmed loops.
-- **Unoriginal content** Content that violates someone else's intellectual property or has no new or creative changes.
+- **Unoriginal content** Content that violates someone else's intellectual property or has no new or creative changes. Music on LIVE has its own rules; see [can you play music on TikTok LIVE?](/blog/can-you-play-music-on-tiktok-live/)
 - **Pay-to-support and tragedy content** Presenting sensitive topics in an inflammatory way to push Gifts, or exploiting an ongoing tragedy for personal gain.
 {: .cards}
 

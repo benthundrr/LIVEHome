@@ -5,7 +5,7 @@ seo_title: "Mariah Carey TikTok LIVE (Nov 30, 2026): Time & How to Watch | THUND
 description: "Mariah Carey's Christmastime LIVE streams on TikTok LIVE from London's O2 Arena on Nov 30, 2026 at 3:30 PM ET. Here's how to watch and what LIVE creators can take from it."
 summary: "When and where to watch Mariah Carey's Christmastime LIVE on TikTok, what TikTok is adding in the app, and what it means for LIVE creators this holiday season."
 date: 2026-11-30
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-24
 icon: growth
 image: "/assets/img/og/mariah-carey-christmastime-live-tiktok.jpg"
 takeaways:
@@ -74,7 +74,7 @@ This isn't the only big artist moment on TikTok LIVE this month. CORTIS's annive
 1. **Plan around the concert** If your audience overlaps with Mariah's fans, think about going LIVE before 3:30 PM ET or after the show ends instead of during it.
 2. **Start your holiday LIVE plan** Big moments like this kick off the season. Map out your December LIVEs now, including any themed or festive streams.
 3. **Keep LIVE Fest in view** LIVE Fest 2026 in-app competitions run through the end of December, so balance holiday streams with your [LIVE Fest schedule](/blog/live-fest-2026-schedule/).
-4. **Respect music rights** Don't rebroadcast or screen-record the concert in your own LIVE. Talk about it, react in your own words and keep your stream original.
+4. **Respect music rights** Don't rebroadcast or screen-record the concert in your own LIVE. Talk about it, react in your own words and keep your stream original. For what TikTok allows, see [can you play music on TikTok LIVE?](/blog/can-you-play-music-on-tiktok-live/)
 5. **Thank your supporters** Holiday streams are a natural time to thank your regular gifters. Our guide on [how to get more gifts on TikTok LIVE](/blog/how-to-get-more-gifts-on-tiktok-live/) has ideas.
 {: .steps}
 
