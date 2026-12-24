@@ -5,7 +5,7 @@ seo_title: "Can You Rewatch a TikTok LIVE? LIVE Fest Replays | THUNDRR"
 description: "Can you rewatch a TikTok LIVE Fest stream? Where creators find LIVE replays, the 30-day window, how to clip highlights, and what fans can watch later."
 summary: "Where LIVE replays live, how long TikTok keeps them, and what fans can rewatch after a LIVE Fest stream."
 date: 2026-12-12
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-24
 icon: growth
 image: "/assets/img/og/live-fest-replays.jpg"
 cover_title: "LIVE Fest replays"
@@ -83,7 +83,7 @@ If you go LIVE from a computer with LIVE Studio, TikTok's [LIVE Studio Help Cent
 | After the LIVE | Find them in the pop-up on the ending page or in LIVE Center |
 | On your phone | Replay and highlight content are synced across LIVE Studio and mobile |
 
-The same page says Autocut can turn each LIVE's highlights into a finished short video with music and effects, and combine a week of highlights into a weekly recap. LIVE Studio can also record your LIVE to your computer, and TikTok says that recording captures your canvas without audience information such as Gifts or comments.
+The same page says Autocut can turn each LIVE's highlights into a finished short video with music and effects, and combine a week of highlights into a weekly recap. Music in a saved LIVE still follows TikTok's rules; see [can you play music on TikTok LIVE?](/blog/can-you-play-music-on-tiktok-live/). LIVE Studio can also record your LIVE to your computer, and TikTok says that recording captures your canvas without audience information such as Gifts or comments.
 
 ## What fans can rewatch
 

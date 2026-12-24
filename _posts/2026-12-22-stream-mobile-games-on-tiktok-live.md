@@ -5,7 +5,7 @@ seo_title: "How to Stream Mobile Games on TikTok LIVE | THUNDRR"
 description: "Step-by-step: go LIVE with a mobile game on TikTok from an Android phone or iPhone, keep private screens hidden, or cast your phone to LIVE Studio."
 summary: "Mobile gaming LIVE steps for Android and iPhone, privacy checks, and when to cast to LIVE Studio."
 date: 2026-12-22
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 icon: growth
 image: "/assets/img/og/stream-mobile-games-on-tiktok-live.jpg"
 cover_title: "Stream mobile games on LIVE"
@@ -86,7 +86,7 @@ On iPhone, TikTok's guide says you can select Mobile gaming if you are eligible 
 
 ## Keep private screens off your LIVE
 
-Screen sharing sends whatever is on your phone to viewers. TikTok's LIVE Studio casting guide says plainly that your viewers can see your entire phone screen, and it suggests turning on Do Not Disturb so calls and notifications don't interrupt.
+Screen sharing sends whatever is on your phone to viewers. TikTok's LIVE Studio casting guide says plainly that your viewers can see your entire phone screen, and it suggests turning on Do Not Disturb so calls and notifications don't interrupt. Game audio and any background music on the phone can reach viewers too; for the music rules, see [can you play music on TikTok LIVE?](/blog/can-you-play-music-on-tiktok-live/)
 
 > **Tip** If you need to type a password or reply to a message, pause the LIVE first. TikTok's guide says viewers won't see your screen or hear the sound while the LIVE is paused.
 {: .callout .tip}
