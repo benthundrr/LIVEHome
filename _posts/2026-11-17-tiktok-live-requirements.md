@@ -5,7 +5,7 @@ seo_title: "How Many Followers to Go LIVE on TikTok? 2026 Rules | THUNDRR"
 description: "TikTok lists 1,000 followers and age 18+ to go LIVE, though counts vary by region. Check 50 vs 1,000 follower rules, LIVE Gifts, and missing button fixes."
 summary: "What TikTok requires to go LIVE, what LIVE Gifts add, and why the LIVE button might be missing."
 date: 2026-11-17
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 icon: safety
 image: "/assets/img/og/tiktok-live-requirements.jpg"
 quick_answer: "You need 1,000 followers to go LIVE on TikTok, according to TikTok's Help Center, and you must be at least 18; TikTok notes the follower number may vary across regions. LIVE also has to be available where you live, and your account needs to follow TikTok's Community Guidelines. To turn on LIVE Gifts, TikTok also asks for an account in good standing in a supported location, and an age of 18 or older, or 19 in South Korea."
@@ -88,7 +88,7 @@ Want to know what happens to Gifts after that? Read [TikTok Diamonds to USD](/bl
 
 ## Why you can't go LIVE
 
-If the LIVE option is missing or won't start, check these first. Each one comes from TikTok's own help and policy pages. Already going LIVE but can't join LIVE Fest? See [why you can't join LIVE Fest](/blog/why-cant-i-join-live-fest/). If LIVE works and the Mobile gaming option is missing, that is a separate account option covered in [how to stream mobile games on TikTok LIVE](/blog/stream-mobile-games-on-tiktok-live/).
+If the LIVE option is missing or won't start, check these first. Each one comes from TikTok's own help and policy pages. Already going LIVE but can't join LIVE Fest? See [why you can't join LIVE Fest](/blog/why-cant-i-join-live-fest/). If LIVE works and the Mobile gaming option is missing, that is a separate account option covered in [how to stream mobile games on TikTok LIVE](/blog/stream-mobile-games-on-tiktok-live/). Who can watch a private account's LIVE is a separate setting; see [can private accounts go LIVE on TikTok?](/blog/can-private-accounts-go-live-on-tiktok/).
 
 | Reason | What TikTok says |
 |---|---|

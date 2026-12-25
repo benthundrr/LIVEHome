@@ -5,7 +5,7 @@ seo_title: "How to Add a Moderator on TikTok LIVE | THUNDRR"
 description: "How to add a moderator on TikTok LIVE, what moderators can do with the permissions you give them, and how to become a moderator for a creator you watch."
 summary: "Adding moderators in the app and LIVE Studio, what they can do, and how viewers become one."
 date: 2026-12-08
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-25
 icon: safety
 image: "/assets/img/og/tiktok-live-moderators.jpg"
 cover_title: "TikTok LIVE moderators"
@@ -101,7 +101,7 @@ In LIVE Studio, you get a notification when a moderator starts or stops a poll o
 
 How to invite, manage and remove guests yourself is in [TikTok LIVE multi-guest](/blog/tiktok-live-multi-guest/).
 
-TikTok's Help Center says a muted viewer is notified and can't comment until the mute ends or they're unmuted. A blocked viewer is notified and can't watch the creator's LIVE videos unless unblocked, and a block also stops them interacting through the creator's posts, profile or direct messages.
+TikTok's Help Center says a muted viewer is notified and can't comment until the mute ends or they're unmuted. A blocked viewer is notified and can't watch the creator's LIVE videos unless unblocked, and a block also stops them interacting through the creator's posts, profile or direct messages. A private account limits who you allow to watch your LIVE videos to the people you approve; see [can private accounts go LIVE on TikTok?](/blog/can-private-accounts-go-live-on-tiktok/).
 
 What a muted or filtered viewer sees, and what they can do, is in [why you can't comment on a TikTok LIVE](/blog/why-cant-i-comment-on-tiktok-live/).
 
