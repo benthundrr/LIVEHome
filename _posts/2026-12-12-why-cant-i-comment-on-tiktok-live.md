@@ -5,7 +5,7 @@ seo_title: "Why Can't I Comment on TikTok LIVE? LIVE Fest | THUNDRR"
 description: "Can't comment on a TikTok LIVE Fest stream? The reasons TikTok gives: comments off, filters, blocked keywords, a mute or block, or a short restriction."
 summary: "Why your comments vanish on a LIVE Fest stream, what TikTok says causes it, and what fans and creators can do."
 date: 2026-12-12
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-25
 icon: safety
 image: "/assets/img/og/why-cant-i-comment-on-tiktok-live.jpg"
 cover_title: "Can't comment on a LIVE?"
@@ -67,7 +67,7 @@ A mute comes from the creator or a moderator. TikTok says creators can mute a vi
 
 Creators can also set mute rules that automatically mute anyone who comments an exact word, phrase or emoji. TikTok says viewers muted this way have their earlier comments removed from the chat, and mute rules apply to one LIVE at a time.
 
-A block goes further. TikTok's Help Center says a blocked viewer is notified, can't submit comments or watch any of that creator's LIVE videos unless unblocked, and can't interact with the creator through their posts, profile or direct messages.
+A block goes further. TikTok's Help Center says a blocked viewer is notified, can't submit comments or watch any of that creator's LIVE videos unless unblocked, and can't interact with the creator through their posts, profile or direct messages. If you can't watch a creator's LIVE at all, their account may be private; see [can private accounts go LIVE on TikTok?](/blog/can-private-accounts-go-live-on-tiktok/).
 
 The last reason comes from TikTok itself. TikTok says it shows prompts asking viewers to reconsider potentially unkind or harmful comments before posting. If comments you post are reported by others and break the [Community Guidelines](https://www.tiktok.com/community-guidelines/en), TikTok may pause some actions on your account, including posting LIVE comments, typically for 24 to 48 hours.
 

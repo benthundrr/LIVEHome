@@ -5,7 +5,7 @@ seo_title: "How to Get More Views on TikTok LIVE (2026) | THUNDRR"
 description: "How to get more views and viewers on TikTok LIVE: stay eligible for the For You feed, go LIVE on a schedule, promote it first and keep the first minutes."
 summary: "How to get more viewers on TikTok LIVE with eligibility, a schedule, pre-LIVE promotion, and a stronger opening."
 date: 2026-11-12
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 icon: growth
 image: "/assets/img/og/how-to-get-more-viewers-on-tiktok-live.jpg"
 quick_answer: "To get more views on TikTok LIVE, stay eligible for the For You feed by following the Community Guidelines, go LIVE on a schedule you post on your profile, promote it first with a LIVE Event and a teaser, and greet people as they join so new viewers stay. LIVE analytics then show what actually worked."
@@ -50,7 +50,7 @@ It treats following, gifting, sharing, and commenting as high-value viewer actio
 
 The other path is the audience you already have. TikTok's [guide to reaching more viewers with a schedule](https://www.tiktok.com/live/studio/help/article/Before-you-go-LIVE/Learn-to-reach-more-viewers-with-a-schedule) tells creators to stream consistently, put the schedule on their profile, set a LIVE Event, and post a teaser video so people can tune in at the right time.
 
-Followers can only join a LIVE they know is happening. If they never hear that you are on, fix the announcement. If new people never arrive, check whether the LIVE is eligible to be recommended, and watch what the first viewers do when they land.
+Followers can only join a LIVE they know is happening. If they never hear that you are on, fix the announcement. If new people never arrive, check whether the LIVE is eligible to be recommended, and watch what the first viewers do when they land. If your account is private, TikTok says only the people you approve can watch your LIVE videos; see [can private accounts go LIVE on TikTok?](/blog/can-private-accounts-go-live-on-tiktok/).
 
 ## When a LIVE is not recommended
 
