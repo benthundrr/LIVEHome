@@ -1,14 +1,14 @@
 ---
 title: "How to get more points in TikTok LIVE Fest 2026"
 accent: "LIVE Fest 2026"
-seo_title: "What Is Double Blast on TikTok LIVE Fest? Points Guide | THUNDRR"
-description: "Double Blast on TikTok LIVE Fest is 2x points for 30 minutes. How it works, plus Bonus Hour, Fest Votes and FEST Gifts, and how to get more points in 2026."
+seo_title: "What Is Double Blast on TikTok? LIVE Fest Points Explained | THUNDRR"
+description: "Double Blast on TikTok LIVE Fest was a 2x points boost for 30 minutes. How it worked with Bonus Hour, Fest Votes and FEST Gifts in LIVE Fest 2026, which ended December 21."
 summary: "Tactics for every round, built only on the LIVE Fest scoring TikTok has published."
 date: 2026-11-20
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-25
 icon: growth
 image: "/assets/img/og/how-to-get-more-points-live-fest.jpg"
-quick_answer: "Double Blast is a 2x points boost in TikTok LIVE Fest 2026 that lasts 30 minutes, unlocks once a day and can't run during Bonus Hour, TikTok's daily 2x window. To get more points, go LIVE for Bonus Hour, save Double Blast for a strong stretch, remind viewers to send their Votes and make your best match of the day count. Confirm every rate on your campaign page."
+quick_answer: "Double Blast was a 2x points boost in TikTok LIVE Fest 2026 that lasted 30 minutes, unlocked once a day and couldn't run during Bonus Hour, TikTok's daily 2x window. To get more points, creators went LIVE for Bonus Hour, saved Double Blast for a strong stretch, reminded viewers to send their Votes and made their best match of the day count. Confirm every rate on your campaign page. LIVE Fest 2026 ended with the global finals on December 21."
 takeaways:
   - "TikTok's Power League video shows FEST Gifts and Vault Gifts at 1 Coin = 2 points, double regular Gifts. Confirm on your campaign page."
   - "Bonus Hour and Double Blast are both 2x points, and Double Blast can't run during Bonus Hour, so plan them as two separate windows."
@@ -16,6 +16,8 @@ takeaways:
   - "In Power League rounds 2 and 3, only your highest-scoring LIVE match of the day is added to your points."
   - "Bots, fake engagement, a second account or a VPN can get you removed and cost you every point."
 faq:
+  - q: "What is Double Blast on TikTok?"
+    a: "Double Blast was a LIVE Fest 2026 boost that doubled a creator's points for 30 minutes. It unlocked once a day, ended if the LIVE ended, and couldn't run during Bonus Hour, TikTok's daily 2x window."
   - q: "How do you get more points in TikTok LIVE Fest?"
     a: "Go LIVE during Bonus Hour, use Double Blast while you're LIVE, remind viewers to send their Votes and make your best LIVE match of the day count. TikTok's Power League video also scores FEST Gifts and Vault Gifts at double the rate of regular Gifts. Confirm every rate on your campaign page."
   - q: "How do I win LIVE Fest 2026?"
@@ -32,9 +34,9 @@ faq:
 
 ## What earns points
 
-Every tactic below comes from the scoring TikTok has published in its LIVE Fest campaign videos and Event Rules. Rates can change during the campaign, so confirm each one on your campaign page in the TikTok app.
+Every tactic below comes from the scoring TikTok has published in its LIVE Fest campaign videos and Event Rules. Rates could change during the campaign, so confirm each one on your campaign page in the TikTok app.
 
-TikTok's Power League video, which runs November 20 to December 6, shows these rates:
+TikTok's Power League video, which ran November 20 to December 6, shows these rates:
 
 | What viewers send | Points shown in TikTok's Power League video |
 |---|---|
@@ -67,7 +69,7 @@ Votes are points your viewers can give without spending Coins. TikTok's Event Ru
 1. **Explain where Votes come from** TikTok's rules name missions such as a daily visit to the campaign page, sending a Gift, posting with TikTok's LIVE Fest templates and becoming a creator's Guardian. Votes can also appear in Treasure Boxes during a LIVE.
 2. **Remind them to send** TikTok's rules say Votes must be sent manually during Power League, Fandom League, Talent League and the global finals. A Vote sitting unused adds nothing.
 3. **Mention the deadline** Unused Votes expire at the end of the global finals, at the time shown on the campaign page.
-4. **Keep their videos up** If a video that earned Votes is removed or set to private before the campaign ends, TikTok says those Votes are deducted.
+4. **Keep their videos up** If a video that earned Votes is removed or set to private before the campaign ended, TikTok says those Votes are deducted.
 {: .steps}
 
 Votes can't be moved between accounts. More on how fans support creators is in [LIVE Fest 2026 eligibility, prizes and rules](/blog/live-fest-2026-rules/).
@@ -80,15 +82,15 @@ LIVE matches matter from Power League round 2. TikTok's one-pager says that in r
 
 That means one strong match beats several average ones. Pick a time when your regular viewers are on, and let them know the match is coming.
 
-Fandom League, December 9 to 15, scores matches differently. TikTok's Fandom video says the highest-scoring match of the day that uses the 1-Coin FEST Gift counts as 5x points, and only that match counts. Confirm on your campaign page.
+Fandom League, December 9 to 15, scored matches differently. TikTok's Fandom video says the highest-scoring match of the day that uses the 1-Coin FEST Gift counts as 5x points, and only that match counts. Confirm on your campaign page.
 
 {% include graphic.html name="battle" caption="In Power League rounds 2 and 3, TikTok adds your highest-scoring LIVE match of the day to your Fest points." %}
 
 For match habits that work year-round, read [how to win TikTok LIVE Battles](/blog/how-to-win-tiktok-live-battles/).
 
-## Get ready for Fandom and Talent League
+## Fandom and Talent League
 
-The December leagues reward different things, so plan for them before Power League ends. Confirm each rate on your campaign page.
+The December leagues scored different things, so creators planned for them before Power League ended. Confirm each rate on your campaign page.
 
 - **Fandom League** TikTok caps one viewer's daily contribution from FEST Gifts or regular Gifts at 300,000 points. A wide group of supporters counts for more than relying on a single big gifter.
 - **Fandom tracks** TikTok's Event Rules assign Fandom tracks from your number of active fans, as of a date and time on the campaign page.
@@ -96,9 +98,9 @@ The December leagues reward different things, so plan for them before Power Leag
 - **Take the Stage** For Music and Dancing, TikTok's rules say the highest-scoring Take the Stage of the day counts as 5x points.
 {: .cards}
 
-Once your Talent track is confirmed, TikTok's rules say your LIVE has to keep showing that talent, or you may be removed from Talent League. Stay on the track you picked.
+Once a Talent track was confirmed, TikTok's rules said the LIVE had to keep showing that talent, or the creator could be removed from Talent League.
 
-Dates for each league are in the [TikTok LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/). How Fandom League tracks, the daily Gift cap and the 5x match work is in [LIVE Fest Fandom League 2026: how it works](/blog/live-fest-2026-fandom-league/). The [Fandom League checklist](/blog/live-fest-fandom-league-checklist/) covers what to check while the league runs December 9 to 15.
+Dates for each league are in the [TikTok LIVE Fest 2026 schedule](/blog/live-fest-2026-schedule/). How Fandom League tracks, the daily Gift cap and the 5x match work is in [LIVE Fest Fandom League 2026: how it works](/blog/live-fest-2026-fandom-league/). The [Fandom League checklist](/blog/live-fest-fandom-league-checklist/) covers what to check while the league ran December 9 to 15.
 
 ## Protect the points you earn
 
