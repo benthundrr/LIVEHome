@@ -1,11 +1,11 @@
 ---
 title: "How to join a TikTok LIVE agency"
 accent: "TikTok LIVE agency"
-seo_title: "How to Join a TikTok LIVE Agency for Free (2026 Steps) | THUNDRR"
-description: "How to join a TikTok LIVE agency for free: apply, find your Agency Center invitation code, and accept the in-app invite. Requirements: 18+ and LIVE access."
+seo_title: "How to Join a TikTok Agency: Invite Code & Accept Steps (2026) | THUNDRR"
+description: "How to join a TikTok agency for LIVE: find your invitation code in Agency Center, accept the invite in the app, and what you need (18+, LIVE access)."
 summary: "Eligibility, your invitation code, and accepting an agency invitation in the TikTok app."
 date: 2026-11-10
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-26
 icon: manager
 cover_frame: f04
 image: "/assets/img/og/how-to-join-a-tiktok-live-agency.jpg"
@@ -20,6 +20,8 @@ faq:
     a: "Go to Settings and privacy, Creator tools, LIVE Center, Agency Center. TikTok's agency invite page also has a button that opens Agency Center for you."
   - q: "How do you accept a TikTok agency invitation?"
     a: "Open the invitation inside the TikTok app, check the agency name and terms, and tap Accept. You can also check your status under Settings and privacy, Creator tools, LIVE Center, Agency Center. A real invite never asks for your password or a fee."
+  - q: "How do I find my agency on TikTok?"
+    a: "Go to Settings and privacy, Creator tools, LIVE Center, Agency Center. If you've accepted an agency invitation, your agency status shows there."
   - q: "Do I need a certain number of followers to join?"
     a: "TikTok's own LIVE requirements apply. TikTok says LIVE access depends on account activity, region and platform policies, so check your status in the app."
   - q: "How old do I have to be?"
