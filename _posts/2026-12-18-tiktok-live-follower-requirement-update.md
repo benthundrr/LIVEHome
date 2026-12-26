@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Follower Rule Update (Dec 2026) | THUNDRR"
 description: "TikTok's LIVE Help Center page no longer states a 1,000-follower requirement to go LIVE. What changed in Dec 2026 and what creators should check."
 summary: "TikTok removed the 1,000-follower line from its LIVE Help Center page. What changed and how to check access."
 date: 2026-12-18
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-26
 icon: growth
 image: "/assets/img/og/tiktok-live-follower-requirement-update.jpg"
 quick_answer: "TikTok updated its official 'What is TikTok LIVE?' Help Center page in December 2026 and removed the explicit 1,000-follower requirement. The page now says creators must 'Meet follower thresholds for going LIVE (may vary across regions)' without publishing a fixed number. The age requirement stays at 18+ to go LIVE and 18+ (or 19 in South Korea) to send or receive LIVE Gifts."
@@ -70,7 +70,7 @@ Because TikTok adjusts LIVE thresholds by region rather than flipping a single g
 - **Stay inside Community Guidelines** Violations and age mismatches are still the fastest way to lose LIVE access.
 - **Plan your first stream before you tap Go LIVE** Set a clear topic, test your lighting and audio, and pick a consistent time slot.
 
-For the full breakdown of age, location and account-standing rules, see [TikTok LIVE requirements](/blog/tiktok-live-requirements/). Once you have access, read [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/) to turn early streams into a repeat audience.
+For the full breakdown of age, location and account-standing rules, see [TikTok LIVE requirements](/blog/tiktok-live-requirements/). If you are wondering whether likes matter for LIVE access, see [how many likes you need to go LIVE on TikTok](/blog/how-many-likes-to-go-live/). Once you have access, read [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/) to turn early streams into a repeat audience.
 
 ## Where THUNDRR fits in
 
