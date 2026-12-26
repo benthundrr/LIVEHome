@@ -5,7 +5,7 @@ seo_title: "Can Private Accounts Go LIVE on TikTok? | THUNDRR"
 description: "What TikTok says about private accounts and LIVE: who can watch a private account's LIVE videos, how to switch private or public, and what stays visible."
 summary: "Who can watch a private account's LIVE, how to switch between private and public, and what stays visible."
 date: 2026-12-25
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 icon: safety
 image: "/assets/img/og/can-private-accounts-go-live-on-tiktok.jpg"
 cover_title: "Private accounts on TikTok LIVE"
@@ -85,7 +85,7 @@ Blocking is covered in our [TikTok LIVE moderators guide](/blog/tiktok-live-mode
 
 ## Before you go LIVE with a private account
 
-Going LIVE also depends on TikTok's LIVE requirements. Our [TikTok LIVE requirements guide](/blog/tiktok-live-requirements/) covers the age and follower rules.
+Going LIVE also depends on TikTok's LIVE requirements. Our [TikTok LIVE requirements guide](/blog/tiktok-live-requirements/) covers the age and follower rules. TikTok's LIVE pages list age and followers, and they do not list a likes count. See [how many likes you need to go LIVE on TikTok](/blog/how-many-likes-to-go-live/).
 
 A few checks from TikTok's own pages:
 

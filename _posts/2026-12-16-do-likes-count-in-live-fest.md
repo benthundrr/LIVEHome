@@ -5,7 +5,7 @@ seo_title: "Do Likes Count in TikTok LIVE Fest? | THUNDRR"
 description: "Do likes, comments or watching help a creator in TikTok LIVE Fest? What each league counts, where likes do show up, and what fans can do for free."
 summary: "What each LIVE Fest league counts, where likes show up, and what fans can do without spending Coins."
 date: 2026-12-16
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 icon: growth
 image: "/assets/img/og/do-likes-count-in-live-fest.jpg"
 cover_title: "Do likes count in LIVE Fest?"
@@ -64,6 +64,8 @@ The full Gift rates for each league are in [LIVE Fest 2026 gifts](/blog/live-fes
 ### Crossover League
 
 Crossover League is for short-video creators who also go LIVE. TikTok's Crossover video lists likes alongside posts, LIVEs, followers, Gifts and Fan Club members as things that count toward points and level rewards. TikTok prints each rate on the campaign page, so check your campaign page before you plan around it.
+
+Likes in Crossover League are about campaign scoring. They are not a requirement to go LIVE. See [how many likes you need to go LIVE on TikTok](/blog/how-many-likes-to-go-live/).
 
 TikTok's rules for LIVE Fest videos matter here too. Points or Votes earned from a campaign video can be taken back if the video is removed or set to private before the campaign ends. More is in the [Crossover League guide](/blog/live-fest-2026-crossover-league/).
 
