@@ -1,11 +1,11 @@
 ---
 title: "How to withdraw TikTok LIVE earnings and handle taxes"
 accent: "handle taxes"
-seo_title: "How to Withdraw TikTok LIVE Earnings in the US | THUNDRR"
-description: "How US creators withdraw TikTok LIVE earnings: where your balance is, what TikTok needs before it pays, limits, fees, delays and what it says about taxes."
+seo_title: "How to Withdraw Money From TikTok LIVE (US Guide, 2026) | THUNDRR"
+description: "How to cash out TikTok LIVE earnings in the US: where your Balance is, linking PayPal or a bank, verification, withdrawal limits, delays and taxes."
 summary: "Where your balance lives, what TikTok needs before it pays you, and what its US policy says about taxes."
 date: 2026-12-06
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-26
 icon: diamond
 image: "/assets/img/og/how-to-withdraw-tiktok-live-earnings.jpg"
 cover_title: "Withdrawing LIVE earnings"
@@ -17,6 +17,8 @@ takeaways:
   - "You're responsible for taxes on Rewards, and TikTok may withhold tax where it believes the law requires it."
   - "Unless a program says otherwise, your ability to receive a Reward expires two years after you first become eligible for it."
 faq:
+  - q: "Do you get paid for going LIVE on TikTok?"
+    a: "Not just for going LIVE. LIVE earnings come from Gifts viewers send, which show up as Diamonds. TikTok's US Rewards Policy says Diamonds don't automatically entitle you to a Reward Payment and that LIVE payments weigh several other factors too. Your Balance is under Profile, the Menu button, Settings and privacy, then Balance."
   - q: "How do I withdraw money from TikTok LIVE?"
     a: "Open your Balance under Profile, the Menu button, Settings and privacy, then Balance. Link a supported payment account in your legal name, complete any verification TikTok asks for, and follow the withdrawal options shown. The limits, fees and conditions are shown at the point of withdrawal."
   - q: "How long does a TikTok LIVE withdrawal take?"
