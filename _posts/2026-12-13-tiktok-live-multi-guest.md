@@ -98,7 +98,7 @@ The host owns the room. TikTok's [Community Guidelines](https://www.tiktok.com/c
 
 - **Severe cases** TikTok says the room may be stopped
 - **For You feed** If a guest shares FYF-ineligible content, the LIVE is removed from the For You feed
-- **Age-restricted content** TikTok's [LIVE Safety Guide](https://www.tiktok.com/safety/en/tools-and-guides/live-safety-guide) says creators are notified and can remove guests whose content is flagged as age-restricted
+- **Age-restricted content** TikTok's [LIVE Safety Guide](https://www.tiktok.com/safety/en/tools-and-guides/live-safety-guide) says creators are notified and can remove guests whose content is flagged as age-restricted. What that label does is in [why a TikTok LIVE is age restricted](/blog/tiktok-live-age-restricted/).
 - **Your session** LIVE creators are responsible for anything that happens during their sessions
 {: .cards}
 
