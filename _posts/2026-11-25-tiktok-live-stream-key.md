@@ -5,7 +5,7 @@ seo_title: "TikTok Stream Key: How to Get It and Fix Errors | THUNDRR"
 description: "How to get a TikTok LIVE stream key and RTMP URL in 2026, LIVE Studio vs OBS, and fixes for a key that won't show or connect, from TikTok's own pages."
 summary: "Who gets a stream key, where TikTok shows it, LIVE Studio vs OBS, and what to do when the key won't work."
 date: 2026-11-25
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 icon: growth
 image: "/assets/img/og/tiktok-live-stream-key.jpg"
 cover_title: "TikTok LIVE stream key"
@@ -78,6 +78,8 @@ TikTok's in-app page [Connecting to computer](https://inapp.tiktokv.com/falcon/w
 TikTok's OBS steps are short. Open OBS and pick or create your scene, add your sources such as a webcam, microphone or game capture, then enter the Server URL and Stream Key TikTok gave you in OBS's streaming settings. Check your video and audio in the preview, then click Start Streaming.
 
 Copy the server URL TikTok shows you each time. TikTok doesn't publish a fixed RTMP address, so don't reuse one from a tutorial.
+
+Once the stream is connected, check how it looks on a phone. If you see black bars, TikTok's screen adaptation steps for stream key LIVEs are in [why your TikTok LIVE has black bars](/blog/tiktok-live-black-bars/).
 
 {% include cta.html title="Want help setting up your LIVEs?" text="THUNDRR is a TikTok LIVE agency and creator network of 1,500+ creators. Free to join, with no fee and no contract, and THUNDRR takes no cut of your Diamonds." %}
 
