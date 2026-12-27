@@ -9,24 +9,24 @@ last_modified_at: 2026-12-27
 icon: safety
 image: "/assets/img/og/tiktok-creator-terms-of-service-2027.jpg"
 cover_title: "TikTok Creator Terms 2027"
-quick_answer: "TikTok published Creator Terms of Service on December 15, 2026, with an effective date of January 14, 2027. The page says the terms apply to users who live or have their principal place of business outside of the United States, European Economic Area, Switzerland and the UK. They cover creator features such as LIVE Gifting, Super Fan, Exclusive Events and Star Comments, plus programs such as LIVE Fest and Community Fest. Separate program terms still apply. This is a reading guide. Read the terms TikTok shows for your region."
+quick_answer: "TikTok published regional versions of its Creator Terms of Service on December 15, 2026, both effective January 14, 2027. One version is for creators who live or have their principal place of business in the EEA, Switzerland and the UK. The other is for creators outside the United States, EEA, Switzerland and the UK. They cover creator features such as LIVE Gifting, Super Fan, Exclusive Events and Star Comments, plus programs such as LIVE Fest and Community Fest. Separate program terms still apply. Read the version TikTok shows for your region."
 takeaways:
-  - "TikTok published Creator Terms of Service on December 15, 2026. They take effect on January 14, 2027."
-  - "The published page says the terms apply outside the United States, EEA, Switzerland and the UK."
+  - "TikTok published regional Creator Terms of Service on December 15, 2026. Both versions take effect on January 14, 2027."
+  - "One version is for creators in the EEA, Switzerland and the UK. The other is for creators outside the United States, EEA, Switzerland and the UK."
   - "They cover LIVE Gifting, Super Fan, Exclusive Events, Star Comments, LIVE Fest, Community Fest and other named creator programs."
   - "Program-specific terms still apply, and those terms control if they conflict with the Creator Terms."
-  - "US Terms of Service currently show a last-updated date of July 15, 2026. Check the legal page and in-app notices for your own region."
+  - "No US version of the Creator Terms was found. US Terms of Service currently show Last updated: July 15, 2026. US creators should watch for in-app notices."
 faq:
   - q: "When do TikTok's Creator Terms of Service take effect?"
     a: "TikTok's Creator Terms of Service page lists a published date of December 15, 2026 and an effective date of January 14, 2027."
   - q: "Who do the Creator Terms of Service apply to?"
-    a: "The Creator Terms page says they apply to users who live or have their principal place of business outside of the United States, European Economic Area, Switzerland and the UK. TikTok publishes separate Terms of Service for other regions, so open the legal page for the country where you live."
+    a: "TikTok has published regional versions. One applies to users who live or have their principal place of business in the EEA, Switzerland and the UK. The other applies to users outside the United States, EEA, Switzerland and the UK. Open the Creator Terms page and read the version TikTok shows for where you live."
   - q: "Do the Creator Terms cover TikTok LIVE gifts and Super Fan?"
     a: "Yes. TikTok lists LIVE Gifting, Super Fan, Exclusive Events and Star Comments as examples of features the Creator Terms govern. LIVE Fest and Community Fest are among the named programs and events."
   - q: "Do program rules still apply after January 14, 2027?"
     a: "Yes. TikTok says participation in a Creator Program is also subject to program-specific provisions, the Creator Code of Conduct, and, where they apply, the LIVE Monetization Guidelines, Rewards Policy and Virtual Items Policy. If those conflict with the Creator Terms, the program terms apply."
   - q: "Do the January 14, 2027 Creator Terms apply to US accounts?"
-    a: "The Creator Terms page says they apply outside the United States, EEA, Switzerland and the UK. TikTok's US Terms of Service page currently shows Last updated: July 15, 2026. US creators should read the US terms and watch for in-app notices."
+    a: "No US version of the Creator Terms was found. TikTok's US Terms of Service page currently shows Last updated: July 15, 2026. US creators should read the US terms and watch for in-app notices."
 ---
 
 ## What changed
@@ -40,17 +40,17 @@ Section 1 says the Creator Terms govern features and tools, and participation in
 - **Other TikTok terms still apply** Terms of Service and Community Guidelines still cover Creator Program activity. Program-specific terms control if they conflict with the Creator Terms.
 {: .cards}
 
-The same page says the agreement is with TikTok Pte. Ltd. in Singapore. It also says Creator Programs do not include features that sit under TikTok's Commercial Terms of Service or other named creator program terms.
+The Creator Terms also say Creator Programs do not include features that sit under TikTok's Commercial Terms of Service or other named creator program terms.
 
 TikTok also published a page titled [Updates we are making to our terms & policies](https://www.tiktok.com/legal/page/global/updates-we-are-making-to-our-terms-policies/en) on December 15, 2026. Read that page with the Creator Terms if TikTok shows it for your region.
 
 ## Who it affects
 
-The Creator Terms page says the terms apply to users who live or have their principal place of business outside of the United States, European Economic Area (EEA), Switzerland and the UK.
+TikTok has published regional versions of the Creator Terms, both effective January 14, 2027. One version is for creators who live or have their principal place of business in the European Economic Area (EEA), Switzerland and the UK. The other is for creators outside the United States, EEA, Switzerland and the UK. The same URL can show a different version depending on where you open it, so read the region line at the top of the page.
 
-LIVE creators in the EEA, Switzerland, the UK and the US should still check the Terms of Service for their own region. TikTok's [EEA Terms of Service](https://www.tiktok.com/legal/page/eea/terms-of-service/en) take effect on 14 January 2027 for people who live or have their principal place of business in the EEA, Switzerland or the UK. Those terms list Creator Terms of Service as extra terms for creator features and programs. TikTok's [rest-of-world Terms of Service](https://www.tiktok.com/legal/page/row/terms-of-service/en) were published on 15 December 2026, take effect on 14 January 2027, and also point to Creator Terms.
+TikTok's [EEA Terms of Service](https://www.tiktok.com/legal/page/eea/terms-of-service/en) take effect on 14 January 2027 for people who live or have their principal place of business in the EEA, Switzerland or the UK. Those terms list Creator Terms of Service as extra terms for creator features and programs. TikTok's [rest-of-world Terms of Service](https://www.tiktok.com/legal/page/row/terms-of-service/en) were published on 15 December 2026, take effect on 14 January 2027, and also point to Creator Terms.
 
-TikTok's [US Terms of Service](https://www.tiktok.com/legal/page/us/terms-of-service/en) currently show Last updated: July 15, 2026. US creators should read the US terms and watch for in-app notices.
+No US version of the Creator Terms was found. TikTok's [US Terms of Service](https://www.tiktok.com/legal/page/us/terms-of-service/en) currently show Last updated: July 15, 2026. US creators should read the US terms and watch for in-app notices.
 
 If you join a Creator Program for a business, the Creator Terms say you confirm you can bind that business, and that the business is responsible for the account use of people affiliated with it.
 
