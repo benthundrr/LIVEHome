@@ -5,7 +5,7 @@ seo_title: "Watch TikTok LIVE on a Computer or TV | THUNDRR"
 description: "How to watch TikTok LIVE Fest on a computer or TV during the global finals, and why Votes and the campaign page still live in the TikTok app."
 summary: "Watch the global finals on a bigger screen, and keep the TikTok app handy for Votes."
 date: 2026-12-17
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 icon: schedule
 image: "/assets/img/og/watch-tiktok-live-on-computer.jpg"
 cover_title: "Watch LIVE on a computer"
@@ -51,7 +51,7 @@ TikTok's February 27, 2025 [newsroom post](https://newsroom.tiktok.com/new-featu
 4. **Go full screen** Use the full-screen view for the biggest picture.
 {: .steps}
 
-Gaming creators can look different on a computer. TikTok's post says creators can go LIVE in portrait or landscape mode for LIVE gaming, and desktop viewers get a full-screen horizontal view.
+Gaming creators can look different on a computer. TikTok's post says creators can go LIVE in portrait or landscape mode for LIVE gaming, and desktop viewers get a full-screen horizontal view. Phone viewers in portrait layout may see black bars around a landscape LIVE. Creators can read [why a TikTok LIVE has black bars](/blog/tiktok-live-black-bars/).
 
 > **Tip** TikTok's web app has a floating player, available only on desktop in Google Chrome. TikTok says it keeps TikTok visible above other windows, so a finals LIVE can stay on screen while you work.
 {: .callout .tip}

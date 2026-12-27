@@ -5,7 +5,7 @@ seo_title: "How to Stream Mobile Games on TikTok LIVE | THUNDRR"
 description: "Step-by-step: go LIVE with a mobile game on TikTok from an Android phone or iPhone, keep private screens hidden, or cast your phone to LIVE Studio."
 summary: "Mobile gaming LIVE steps for Android and iPhone, privacy checks, and when to cast to LIVE Studio."
 date: 2026-12-22
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 icon: growth
 image: "/assets/img/og/stream-mobile-games-on-tiktok-live.jpg"
 cover_title: "Stream mobile games on LIVE"
@@ -59,6 +59,8 @@ TikTok's guide lists a few settings to choose before you tap Go LIVE. They are t
 {: .cards}
 
 TikTok's guide also suggests sharing your LIVE details with friends before you start, since it may bring more viewers. Our guides on [how to share a TikTok LIVE](/blog/how-to-share-a-tiktok-live/) and [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/) cover that part.
+
+Portrait and landscape LIVEs can look different on a phone held upright. If viewers see black bars, see [why your TikTok LIVE has black bars](/blog/tiktok-live-black-bars/).
 
 ## How to go LIVE with a mobile game on Android
 
