@@ -5,7 +5,7 @@ seo_title: "TikTok Stream Key: How to Get It and Fix Errors | THUNDRR"
 description: "How to get a TikTok LIVE stream key and RTMP URL in 2026, LIVE Studio vs OBS, and fixes for a key that won't show or connect, from TikTok's own pages."
 summary: "Who gets a stream key, where TikTok shows it, LIVE Studio vs OBS, and what to do when the key won't work."
 date: 2026-11-25
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 icon: growth
 image: "/assets/img/og/tiktok-live-stream-key.jpg"
 cover_title: "TikTok LIVE stream key"
@@ -14,7 +14,7 @@ takeaways:
   - "You need LIVE access first. TikTok's Help Center says you must be 18 or older and have 1,000 followers to go LIVE, and the follower number may vary across regions."
   - "TikTok doesn't publish a separate threshold for stream keys. It says desktop LIVE options may vary by account and region."
   - "Every new LIVE needs a new server URL and stream key. TikTok says keys expire after a period of inactivity, so generate them no more than one hour before you start."
-  - "LIVE Studio is TikTok's own desktop app for Windows and macOS. You log in with your TikTok account instead of pasting a key, and it has its own LIVE access check."
+  - "LIVE Studio is TikTok's own desktop app. The download page lists 64-bit Windows 10 and newer, and also offers macOS. You log in with your TikTok account instead of pasting a key, and it has its own LIVE access check."
 faq:
   - q: "How do I get a TikTok stream key?"
     a: "Open TikTok in a desktop browser, log in and choose the Go LIVE or LIVE option. Add a title, select the option that stops the LIVE from ending automatically and start. TikTok then shows a stream key and an RTMP URL to copy into your streaming software."
@@ -85,13 +85,13 @@ Once the stream is connected, check how it looks on a phone. If you see black ba
 
 ## TikTok LIVE Studio vs OBS
 
-LIVE Studio is TikTok's own desktop app for going LIVE. TikTok's [LIVE Studio FAQ](https://www.tiktok.com/live/studio/help/article/FAQ/FAQ) says it and OBS have similar functions, but LIVE Studio is developed by TikTok, you log in with your TikTok account, and it offers better information and content safety for creators.
+LIVE Studio is TikTok's own desktop app for going LIVE. TikTok's [download page](https://www.tiktok.com/studio/download) lists Download for Windows with 64-bit Windows 10 and newer, and also offers macOS. TikTok's [LIVE Studio FAQ](https://www.tiktok.com/live/studio/help/article/FAQ/FAQ) says it and OBS have similar functions, but LIVE Studio is developed by TikTok, you log in with your TikTok account, and it offers better information and content safety for creators.
 
 | | TikTok LIVE Studio | OBS with a stream key |
 |---|---|---|
 | Made by | TikTok | A separate streaming app |
 | How it connects | You log in with your TikTok account | You paste the stream key and server URL TikTok gives you |
-| Computers | Windows and macOS | Whatever your OBS install supports |
+| Computers | 64-bit Windows 10+ and macOS | Whatever your OBS install supports |
 | Access | Its own LIVE access check inside LIVE Studio | Depends on whether your account offers desktop LIVE with a key |
 | New key each LIVE | No key to paste | Yes, every new LIVE needs a new key |
 

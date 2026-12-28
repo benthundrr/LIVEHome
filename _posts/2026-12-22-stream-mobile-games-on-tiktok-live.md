@@ -1,8 +1,8 @@
 ---
 title: "How to stream mobile games on TikTok LIVE from your phone"
 accent: "from your phone"
-seo_title: "How to Stream Mobile Games on TikTok LIVE | THUNDRR"
-description: "Step-by-step: go LIVE with a mobile game on TikTok from an Android phone or iPhone, keep private screens hidden, or cast your phone to LIVE Studio."
+seo_title: "Stream Mobile Games on TikTok LIVE from Phone | THUNDRR"
+description: "Stream mobile games on TikTok LIVE from iPhone or Android using Mobile gaming, or cast your phone to LIVE Studio once you have LIVE access."
 summary: "Mobile gaming LIVE steps for Android and iPhone, privacy checks, and when to cast to LIVE Studio."
 date: 2026-12-22
 last_modified_at: 2026-12-28
@@ -18,13 +18,13 @@ takeaways:
   - "LIVE Studio can cast your phone screen to a computer over a USB cable or Wi-Fi when you want a fuller layout."
 faq:
   - q: "Can you stream mobile games on TikTok LIVE without a computer?"
-    a: "Yes. TikTok's LIVE Studio Help Center says you can go LIVE with your games directly on your phone in the TikTok app. Choose Mobile gaming on the LIVE screen, pick your game, and tap Go LIVE."
+    a: "Yes. TikTok's LIVE Studio Help Center says you can go LIVE with your games directly on your phone in the TikTok app. Choose Mobile gaming on the LIVE screen, pick your game, and tap Go LIVE. On Android you allow screen recording, and on iPhone you select TikTok in the Screen Broadcast window."
   - q: "Why don't I see Mobile gaming on TikTok LIVE?"
-    a: "TikTok's guide describes Mobile gaming as an option for accounts that already have access to mobile gaming LIVE. If the LIVE button itself is missing, start with LIVE access. If LIVE works but Mobile gaming doesn't show or is greyed out, check your inbox for a feature restriction notice. Otherwise your account doesn't have that option yet, and you can try casting your phone to LIVE Studio on a computer instead."
+    a: "TikTok's Help Center lists 1,000 followers and age 18+ to go LIVE, and the follower number may vary by region. Mobile gaming is a separate option that only shows on accounts with access to it. If LIVE works but Mobile gaming is missing or greyed out, check your inbox for a restriction notice, or cast your phone to LIVE Studio."
+  - q: "How do I stream a mobile game on TikTok LIVE from iPhone?"
+    a: "Open the LIVE screen, choose Mobile gaming, pick your game or Other, then tap Go LIVE. In the Screen Broadcast window, select TikTok and start broadcasting. TikTok says the LIVE starts in 3 seconds. Then open your game."
   - q: "Do viewers see my notifications during a mobile gaming LIVE?"
     a: "They can. TikTok's casting guide warns that viewers can see your entire phone screen, and it suggests turning on Do Not Disturb. If you need to type a password or reply to a message, pause the LIVE first."
-  - q: "How do I end a mobile gaming LIVE on TikTok?"
-    a: "Switch back to TikTok from your game, then tap the switch-off button in the upper right corner of the screen."
   - q: "Can THUNDRR give my account the Mobile gaming option?"
     a: "No. TikTok decides which accounts get each LIVE option. THUNDRR creators get a dedicated creator manager who can help with setup, scheduling, and LIVE habits."
 ---

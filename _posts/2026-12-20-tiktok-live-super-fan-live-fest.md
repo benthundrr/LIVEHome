@@ -91,7 +91,7 @@ When you are ready to move your LIVE earnings out of TikTok, walk through our gu
 
 The [LIVE Fest 2026](https://www.tiktok.com/livefest) Global Finals run **December 17 to 21, 2026**. For a full look at the Global Finals schedule and what comes next, see our [LIVE Fest 2026 Global Finals and Tokyo guide](/blog/live-fest-2026-global-finals-tokyo/).
 
-Earlier in LIVE Fest 2026, TikTok's Talent League Gaming video specifically counted **1 Super Fan = 500 points**, alongside Gifts, FEST Gifts, Votes, and **1 gifter = 100 points** — always check your campaign page to see whether those point values apply to your active round. Votes are counted at **1 Vote = 1 point** and must be sent manually, so check your campaign page for how Votes and Gifts combine in your current league.
+Earlier in LIVE Fest 2026, TikTok's Talent League Gaming video specifically counted **1 Super Fan = 500 points**, alongside Gifts, FEST Gifts, Votes, and **1 gifter = 100 points**. Always check your campaign page to see whether those point values apply to your active round. Votes are counted at **1 Vote = 1 point** and must be sent manually, so check your campaign page for how Votes and Gifts combine in your current league.
 
 > **Heads up** For the Global Finals (December 17 to 21) and any active round, TikTok can update scoring rules at any time. Always check your campaign page inside TikTok before asking fans to subscribe or send Gifts for points.
 {: .callout .warn}
