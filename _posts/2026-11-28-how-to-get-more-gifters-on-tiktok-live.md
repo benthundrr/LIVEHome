@@ -5,7 +5,7 @@ seo_title: "How to Get More Gifters on TikTok LIVE | THUNDRR"
 description: "How to get more gifters on TikTok LIVE: turn viewers into first-time gifters, recognize top supporters, grow your Fan Club and keep regulars coming back."
 summary: "Turn viewers into first-time gifters, recognize regulars, grow your Fan Club and keep supporters coming back."
 date: 2026-11-28
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-28
 icon: gift
 image: "/assets/img/og/how-to-get-more-gifters-on-tiktok-live.jpg"
 cover_title: "Get more gifters on TikTok LIVE"
@@ -39,7 +39,7 @@ Getting more gifters comes down to three things: more viewers sending a first Gi
 - **Top gifters** The people at the top of your viewer ranking and Fan Club.
 {: .cards}
 
-> **Tip** Looking for Gift tools like LIVE goals, Gift votes and Battles? Read the companion guide, [how to get more gifts on TikTok LIVE](/blog/how-to-get-more-gifts-on-tiktok-live/).
+> **Tip** Looking for Gift tools like LIVE goals, Gift votes and Battles? Read the companion guide, [how to get more gifts on TikTok LIVE](/blog/how-to-get-more-gifts-on-tiktok-live/). Viewers can also show which content option they prefer by sending a matching Gift. That setup is in [how to set up Viewer Wishes on TikTok LIVE](/blog/tiktok-live-viewer-wishes/).
 {: .callout .tip}
 
 ## Turn viewers into first-time gifters
