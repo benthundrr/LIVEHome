@@ -1,11 +1,11 @@
 ---
 title: "TikTok LIVE Super Fan: Perks, Pricing, and LIVE Fest"
 accent: "and LIVE Fest"
-seo_title: "TikTok LIVE Super Fan & LIVE Fest Guide | THUNDRR"
-description: "Learn how TikTok LIVE Super Fan works, what perks and pricing come with it, how creators earn from subscribers, and how it fits into LIVE Fest 2026."
+seo_title: "TikTok LIVE Super Fan: Cost, Perks & How It Works (2026) | THUNDRR"
+description: "How much TikTok LIVE Super Fan costs, what perks subscribers get, how to become a Super Fan or cancel, and how it fits into LIVE Fest 2026."
 summary: "How TikTok LIVE Super Fan works, perks, pricing, creator revenue share, and LIVE Fest 2026 scoring rules."
 date: 2026-12-20
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-28
 icon: gift
 image: "/assets/img/og/tiktok-live-super-fan-live-fest.jpg"
 cover_title: "TikTok LIVE Super Fan"
@@ -16,6 +16,8 @@ takeaways:
   - "After Apple App Store or Google Play fees (15 to 30%), TikTok shares up to 50% of net Super Fan revenue with eligible creators."
   - "TikTok's earlier LIVE Fest 2026 Talent League Gaming video counted 1 Super Fan = 500 points, but rules can change for the December 17 to 21 Global Finals, so always check your campaign page."
 faq:
+  - q: "How do you become a Super Fan on TikTok LIVE?"
+    a: "Joining happens inside a creator's LIVE stream. Open the creator's LIVE stream, tap the Super Fan or subscription option shown in the LIVE interface, and complete the monthly payment through your device's platform checkout."
   - q: "How much does TikTok LIVE Super Fan cost and how do I cancel?"
     a: "TikTok LIVE Super Fan is priced at $9.99 USD per month, though prices can vary by region and currency. Because billing runs through your phone's app store, you can cancel anytime in iOS Settings > Apple ID > Subscriptions or Google Play > Subscriptions."
   - q: "What is the difference between Super Fan and a TikTok LIVE Fan Club?"

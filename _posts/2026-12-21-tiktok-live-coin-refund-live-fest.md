@@ -1,11 +1,11 @@
 ---
 title: "TikTok LIVE Coin refunds during LIVE Fest 2026"
 accent: "LIVE Fest 2026"
-seo_title: "TikTok LIVE Coin & Gift Refunds for LIVE Fest | THUNDRR"
-description: "Learn whether you can refund TikTok Coins or LIVE Gifts during LIVE Fest 2026, why Coins are deducted on refunds, and how reversals affect accounts."
+seo_title: "Can You Refund TikTok Coins or Gifts? (2026 Guide) | THUNDRR"
+description: "Can you get a refund on TikTok Coins or LIVE Gifts? What TikTok's terms say about unused Coins, Gifts already sent, and why Coins get deducted after a refund."
 summary: "TikTok Coin and LIVE Gift refund rules, why Coins get deducted after refunds, and LIVE Fest 2026 checks."
 date: 2026-12-21
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-28
 icon: gift
 image: "/assets/img/og/tiktok-live-coin-refund-live-fest.jpg"
 cover_title: "TikTok LIVE Coin Refunds"
@@ -17,6 +17,8 @@ takeaways:
   - "Failed, returned, or disputed payments can lead to account suspension, loss of access to Virtual Items, or a monetary transaction ban."
   - "TikTok reviews LIVE Fest 2026 points accuracy and integrity after each campaign ends, and campaign-specific rules apply on your campaign page."
 faq:
+  - q: "Can you get a refund on TikTok Coins?"
+    a: "Unused TikTok Coins can be refunded depending on where you bought them and your region's consumer laws. Google Play in-app purchases go through TikTok via Report a problem, Apple App Store and other app store purchases go through that store, Coins bought on the TikTok website are non-refundable in the US once delivered unless defective or required by law, and EEA users have a 14-day withdrawal window for unused web-purchased Coins. Refunds are only available when your balance has enough Coins to cover the amount that will be deducted."
   - q: "Can you refund a TikTok LIVE Gift sent during LIVE Fest 2026?"
     a: "No. TikTok's Virtual Items Policy states that Gifts are accessed with immediate effect and consumed immediately upon activation, so they are not returnable or refundable in any circumstances."
   - q: "Why were my TikTok Coins deducted due to a refund?"
