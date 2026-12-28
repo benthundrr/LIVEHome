@@ -5,7 +5,7 @@ seo_title: "How to Get More Gifts on TikTok LIVE (Without Gift Baiting) | THUNDR
 description: "Get more Gifts on TikTok LIVE with LIVE goals and small Gift prompts. Learn what TikTok counts as gift baiting and how to stay within the rules."
 summary: "LIVE goals, small Gift prompts, real thank-yous, and the gift baiting that gets LIVEs restricted."
 date: 2026-11-14
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 icon: gift
 image: "/assets/img/og/how-to-get-more-gifts-on-tiktok-live.jpg"
 takeaways:
@@ -83,6 +83,8 @@ TikTok also notes what doesn't count as Gift thanking: thanks for a follow or a 
 [Poll and Gift vote](https://www.tiktok.com/live/studio/help/article/Monetize-your-creativity/Let-each-viewer-shape-what-happens-next) in LIVE Studio lets viewers pick what happens next, like the next game or topic. With Vote with Gifts, viewers vote by sending one of the displayed Gifts.
 
 Find it under Tools, Engage, Poll and Gift vote. Only one poll or Gift vote can run at a time.
+
+If you want viewers to show which dance, song or other option they prefer by sending a matching Gift, see [how to set up Viewer Wishes on TikTok LIVE](/blog/tiktok-live-viewer-wishes/).
 
 ### LIVE Battles
 

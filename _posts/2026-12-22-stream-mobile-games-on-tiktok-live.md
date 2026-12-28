@@ -5,7 +5,7 @@ seo_title: "How to Stream Mobile Games on TikTok LIVE | THUNDRR"
 description: "Step-by-step: go LIVE with a mobile game on TikTok from an Android phone or iPhone, keep private screens hidden, or cast your phone to LIVE Studio."
 summary: "Mobile gaming LIVE steps for Android and iPhone, privacy checks, and when to cast to LIVE Studio."
 date: 2026-12-22
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 icon: growth
 image: "/assets/img/og/stream-mobile-games-on-tiktok-live.jpg"
 cover_title: "Stream mobile games on LIVE"
@@ -114,7 +114,7 @@ In LIVE Studio, select a scene, click Add source, then Cast, and choose iOS or A
 
 TikTok's tips for casting are to use wired casting or a stable Wi-Fi connection to avoid lag, lock your screen orientation, and keep the phone plugged in. To rotate a game to landscape, rotate your phone and the cast source rotates with it.
 
-New to LIVE Studio? Our guide on [how to use TikTok LIVE Studio](/blog/tiktok-live-studio-live-fest/) covers download and PC specs, and [TikTok LIVE lagging or no sound?](/blog/tiktok-live-lagging/) helps when the stream stutters.
+New to LIVE Studio? Our guide on [how to use TikTok LIVE Studio](/blog/tiktok-live-studio-live-fest/) covers download and PC specs, and [TikTok LIVE lagging or no sound?](/blog/tiktok-live-lagging/) helps when the stream stutters. If you cast a gaming LIVE to LIVE Studio, you can also connect Gifts to in-game actions with Viewer Wishes. See [how to set up Viewer Wishes on TikTok LIVE](/blog/tiktok-live-viewer-wishes/).
 
 ## Where THUNDRR fits
 

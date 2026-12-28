@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Studio for LIVE Fest: Setup & Specs | THUNDRR"
 description: "Download and set up TikTok LIVE Studio for LIVE Fest 2026 with Windows 10 system specs, access checks, and a clear LIVE Studio vs. OBS comparison."
 summary: "Set up TikTok LIVE Studio on Windows 10+ for LIVE Fest: specs, access checks, and LIVE Studio vs. OBS."
 date: 2026-12-20
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 icon: growth
 image: "/assets/img/og/tiktok-live-studio-live-fest.jpg"
 cover_title: "TikTok LIVE Studio"
@@ -99,6 +99,8 @@ The [LIVE Fest 2026](/blog/tiktok-live-fest-2026/) global finals run **December 
 Keep expectations clear on scoring: LIVE Studio is simply a desktop way to broadcast on your TikTok account. It does not add special bonus points on its own. Always check your in-app campaign page for how points are counted, current standings, and Bonus Hour local times in your region.
 
 If viewers on phones see black bars around your LIVE, screen adaptation in LIVE Studio is covered in [why your TikTok LIVE has black bars](/blog/tiktok-live-black-bars/).
+
+LIVE Studio also has Viewer Wishes, which you set up from Tools before you go LIVE. The steps are in [how to set up Viewer Wishes on TikTok LIVE](/blog/tiktok-live-viewer-wishes/).
 
 Before you go LIVE for the final stretch, walk through our [LIVE Fest global finals checklist](/blog/live-fest-global-finals-checklist/) and review the event timeline in our [LIVE Fest 2026 global finals and Tokyo gala guide](/blog/live-fest-2026-global-finals-tokyo/).
 
