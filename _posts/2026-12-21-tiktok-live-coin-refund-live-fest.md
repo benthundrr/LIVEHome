@@ -9,7 +9,7 @@ last_modified_at: 2026-12-28
 icon: gift
 image: "/assets/img/og/tiktok-live-coin-refund-live-fest.jpg"
 cover_title: "TikTok LIVE Coin Refunds"
-quick_answer: "TikTok LIVE Gifts sent during LIVE Fest 2026 are consumed immediately upon activation and are not returnable or refundable under any circumstances. Unused TikTok Coins follow the refund rules of where you bought them: Google Play purchases go through TikTok's Report a problem form, Apple App Store and other app store purchases go directly through that store, and web purchases are non-refundable in the US while EEA users have a 14-day withdrawal window for unused Coins. When a refund is requested or approved, TikTok may freeze and deduct the matching Coins from your balance or future Coin purchases, and TikTok verifies LIVE Fest 2026 points accuracy after the December 17 to 21 Global Finals end — always check your campaign page for every points rule."
+quick_answer: "TikTok LIVE Gifts sent during LIVE Fest 2026 are consumed immediately upon activation and are not returnable or refundable under any circumstances. Unused TikTok Coins follow the refund rules of where you bought them: Google Play purchases go through TikTok's Report a problem form, Apple App Store and other app store purchases go directly through that store, and web purchases are non-refundable in the US while EEA users have a 14-day withdrawal window for unused Coins. When a refund is requested or approved, TikTok may freeze and deduct the matching Coins from your balance or future Coin purchases, and TikTok verifies LIVE Fest 2026 points accuracy after the December 17 to 21 Global Finals end. Always check your campaign page for every points rule."
 takeaways:
   - "Virtual Gifts sent during a TikTok LIVE are consumed immediately upon activation and cannot be returned or refunded in any circumstances."
   - "Refund paths for unused TikTok Coins depend on where you bought them: Google Play goes to TikTok via Report a problem, Apple App Store goes to Apple, and US web purchases are non-refundable (EEA web purchases have a 14-day window for unused Coins)."
@@ -26,7 +26,7 @@ faq:
   - q: "How do I request a refund for unused TikTok Coins?"
     a: "For Google Play in-app purchases, submit a feedback ticket in TikTok under Profile settings > Report a problem. For Apple App Store or other app store purchases, contact that app store directly. Coins bought on the TikTok website are non-refundable in the US once delivered, while EEA users have 14 days from the day after purchase to request a refund for unused web-purchased Coins."
   - q: "Can a chargeback or returned payment affect my TikTok account or LIVE Fest eligibility?"
-    a: "Yes. TikTok's US Virtual Items Policy states that if a payment fails, is returned, or remains unpaid, TikTok may suspend your TikTok account or your access to Virtual Items. TikTok's Campaign Terms also allow TikTok to verify points integrity after a campaign ends and to suspend or disqualify accounts for policy violations — always check your campaign page for every points rule."
+    a: "Yes. TikTok's US Virtual Items Policy states that if a payment fails, is returned, or remains unpaid, TikTok may suspend your TikTok account or your access to Virtual Items. TikTok's Campaign Terms also allow TikTok to verify points integrity after a campaign ends and to suspend or disqualify accounts for policy violations. Always check your campaign page for every points rule."
   - q: "Where do I check my TikTok Coin refund history?"
     a: "Open the TikTok app and go to Profile > Menu > Balance > Transactions, then tap the Refund filter to view your refund history."
 ---
@@ -85,7 +85,7 @@ You can also check **Balance > Coins > History icon > All types > Gifts sent** t
 
 ## Risks of chargebacks, returned payments, and transaction bans
 
-Disputing a valid Coin purchase through your bank or card issuer carries serious account consequences under TikTok's policies. Under Section 2.3 of TikTok's [US Virtual Items Policy](https://www.tiktok.com/legal/page/us/virtual-items/en), you are responsible for any payment issues — including refunds, chargebacks, and related fees — whether or not you directly authorized the payment.
+Disputing a valid Coin purchase through your bank or card issuer carries serious account consequences under TikTok's policies. Under Section 2.3 of TikTok's [US Virtual Items Policy](https://www.tiktok.com/legal/page/us/virtual-items/en), you are responsible for any payment issues, including refunds, chargebacks, and related fees, whether or not you directly authorized the payment.
 
 > **Heads up** If a payment fails, is returned, or remains unpaid, TikTok states it may suspend your TikTok account or your access to Virtual Items.
 {: .callout .warn}
