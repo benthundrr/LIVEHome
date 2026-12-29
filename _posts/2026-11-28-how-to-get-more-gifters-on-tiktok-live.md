@@ -5,7 +5,7 @@ seo_title: "How to Get More Gifters on TikTok LIVE | THUNDRR"
 description: "How to get more gifters on TikTok LIVE: turn viewers into first-time gifters, recognize top supporters, grow your Fan Club and keep regulars coming back."
 summary: "Turn viewers into first-time gifters, recognize regulars, grow your Fan Club and keep supporters coming back."
 date: 2026-11-28
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 icon: gift
 image: "/assets/img/og/how-to-get-more-gifters-on-tiktok-live.jpg"
 cover_title: "Get more gifters on TikTok LIVE"
@@ -75,6 +75,8 @@ TikTok also gives you tools to recognize the people who support you most. Most a
 | Top fans and Contributors | Fan cards that can show join date, Gifts sent, LIVE count and watch duration |
 
 Use those fan cards between LIVEs. TikTok's [Fan Club page](https://www.tiktok.com/live/studio/help/article/Monetize-your-creativity/Build-stronger-fan-relationships-with-Fan-Club) says they help you spot fans who stay engaged, so you can recognize them and build those relationships over time.
+
+After a LIVE, the gifters count in LIVE analytics shows how many viewers sent Gifts. See [how to see your TikTok LIVE analytics](/blog/how-to-see-tiktok-live-analytics/).
 
 > **Heads up** Some supporters would rather stay out of the spotlight. TikTok's Help Center explains how viewers can opt out of the viewer ranking in a creator's Gift Gallery, so respect it when someone does.
 {: .callout .warn}

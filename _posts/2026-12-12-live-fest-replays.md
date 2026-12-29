@@ -5,7 +5,7 @@ seo_title: "Can You Rewatch a TikTok LIVE? LIVE Fest Replays | THUNDRR"
 description: "Can you rewatch a TikTok LIVE Fest stream? Where creators find LIVE replays, the 30-day window, how to clip highlights, and what fans can watch later."
 summary: "Where LIVE replays live, how long TikTok keeps them, and what fans can rewatch after a LIVE Fest stream."
 date: 2026-12-12
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 icon: growth
 image: "/assets/img/og/live-fest-replays.jpg"
 cover_title: "LIVE Fest replays"
@@ -52,6 +52,8 @@ TikTok's Help Center gives one path to your replays in the app. It also says you
 {: .steps}
 
 Once a LIVE ends, TikTok says you can download a replay, clip it or delete it. Each one starts from LIVE recordings: find the replay, then tap Download, Clip or Delete.
+
+To match a replay with views, watch time and gifters, see [how to see your TikTok LIVE analytics](/blog/how-to-see-tiktok-live-analytics/).
 
 > **Heads up** The 30 days run from each LIVE. If a global finals LIVE matters to you, download it soon after it ends.
 {: .callout .warn}

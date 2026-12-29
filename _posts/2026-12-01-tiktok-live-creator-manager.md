@@ -5,7 +5,7 @@ seo_title: "What Does a TikTok LIVE Creator Manager Do? | THUNDRR"
 description: "What a TikTok LIVE creator manager helps with, what no manager can promise, and how a dedicated creator manager works at THUNDRR, free to join."
 summary: "What a creator manager helps with, what they can't promise, and the questions to ask before you join."
 date: 2026-12-01
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-29
 icon: manager
 image: "/assets/img/og/tiktok-live-creator-manager.jpg"
 cover_title: "TikTok LIVE creator manager"
@@ -87,7 +87,7 @@ The THUNDRR app keeps the rest of your LIVE work in one place:
 - **Community** Leaderboards, daily rankings and community chat with other THUNDRR creators.
 {: .cards}
 
-Your manager looks at those LIVE numbers with you, and what the agency can see is covered in [what is TikTok LIVE Backstage?](/blog/what-is-tiktok-live-backstage/).
+Your manager looks at those LIVE numbers with you, and what the agency can see is covered in [what is TikTok LIVE Backstage?](/blog/what-is-tiktok-live-backstage/). You can open the same numbers yourself first; see [how to see your TikTok LIVE analytics](/blog/how-to-see-tiktok-live-analytics/).
 
 ## Questions to ask before you join
 
