@@ -31,9 +31,9 @@ defaults:
 
 guides:
   author: THUNDRR
-  logo: https://www.thundrr.co/assets/brand/icon-breakout-512.png
-  logo_footer: https://www.thundrr.co/assets/brand/thundrr-horizontal-white.svg
-  default_image: https://www.thundrr.co/assets/brand/og-breakout.png
+  logo: https://www.thundrr.co/assets/brand/icon-breakout2-512.png
+  logo_footer: https://www.thundrr.co/assets/brand/thundrr-horizontal-dark-breakout2.svg
+  default_image: https://www.thundrr.co/assets/brand/og-breakout2.png
   default_image_alt: THUNDRR, a TikTok LIVE agency and creator network
   join_url: https://www.thundrr.co/join/
   ga_id: G-0YGVG14X39
