@@ -1,11 +1,11 @@
 ---
 title: "What is TikTok LIVE Backstage? What creators should know"
 accent: "creators should know"
-seo_title: "TikTok LIVE Backstage: Login & Access Guide (2026) | THUNDRR"
-description: "Looking for TikTok LIVE Backstage login? Only registered Creator Networks can sign in. See how creators use Agency Center and what agencies see in Backstage."
+seo_title: "LIVE Backstage TikTok Login: Portal Link & Who Can Sign In | THUNDRR"
+description: "LIVE Backstage login is at live-backstage.tiktok.com. Only registered TikTok Creator Networks can sign in. See who has access and what creators use instead."
 summary: "Who can use TikTok's Creator Network platform, what your agency sees, and where you fit in as a creator."
 date: 2026-12-06
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-30
 icon: agency
 image: "/assets/img/og/what-is-tiktok-live-backstage.jpg"
 cover_title: "TikTok LIVE Backstage"
@@ -17,6 +17,8 @@ takeaways:
   - "Flares and Promote coupons are promotion tools a network can allocate to creators, subject to eligibility and platform requirements."
   - "Your side of the link is Agency Center in the TikTok app, where you read and accept a network's invitation."
 faq:
+  - q: "What is the LIVE Backstage login link?"
+    a: "LIVE Backstage is at [https://live-backstage.tiktok.com/](https://live-backstage.tiktok.com/). Only accounts registered to a TikTok Creator Network (agency) can sign in there. Creators don't log in to Backstage; they manage agency invites in the TikTok app."
   - q: "How do I log in to TikTok LIVE Backstage?"
     a: "Only registered TikTok LIVE Creator Networks and their authorized team members can sign in to LIVE Backstage after TikTok LIVE approves their onboarding. Individual creators can't log in to Backstage—to view or manage your agency link, open Agency Center inside the TikTok app."
   - q: "What is TikTok LIVE Backstage?"

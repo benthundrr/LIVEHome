@@ -34,7 +34,7 @@ faq:
 
 To get more viewers on TikTok LIVE, the stream has to be shown to more people, and new viewers have to stay. Viewers arrive when TikTok recommends the LIVE on the For You feed, when followers know your schedule, or when you send them with a post or a LIVE Event. The count stays small if the LIVE is not eligible to be recommended, if nobody knew you were starting, or if new viewers leave in the first moments.
 
-This guide assumes you can already go LIVE. TikTok's Community Guidelines require you to be 18 or older to go LIVE, and the account has to stay within those rules. If the LIVE button is missing, start with access.
+This guide assumes you can already go LIVE. TikTok's Community Guidelines require you to be 18 or older to go LIVE, and the account has to stay within those rules. If the LIVE button is missing, start with access. If you were banned from TikTok LIVE, see [TikTok LIVE ban or restriction](/blog/tiktok-live-ban-restriction/).
 
 - **Not recommended** The LIVE falls short of For You feed standards, so TikTok shows it to fewer people.
 - **Unattended or unoriginal** A recording, a blank screen, or a host who has stepped away gives viewers nothing live to watch.
