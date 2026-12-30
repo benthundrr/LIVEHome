@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Multi-Guest: Guests in LIVE Fest | THUNDRR"
 description: "How TikTok LIVE multi-guest works in LIVE Fest: inviting and removing guests, layouts, how fans request to join, and the guest rules creators follow."
 summary: "How to add, manage and remove guests in a TikTok LIVE, and what TikTok's rules say about guests in LIVE Fest."
 date: 2026-12-13
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-30
 icon: growth
 image: "/assets/img/og/tiktok-live-multi-guest.jpg"
 cover_title: "Multi-guest LIVE"
@@ -107,7 +107,7 @@ TikTok's [LIVE Feature Guidelines](https://www.tiktok.com/live/creators/en-US/li
 > Pick guests you trust, because their content counts as part of your LIVE.
 {: .pull}
 
-What a restriction means and how to appeal is in [TikTok LIVE bans and restrictions](/blog/tiktok-live-ban-restriction/).
+What a restriction means and how to appeal is in [TikTok LIVE bans and restrictions](/blog/tiktok-live-ban-restriction/). If a guest swears or insults someone on your LIVE, see [can you swear on TikTok LIVE](/blog/can-you-swear-on-tiktok-live/).
 
 ## Multi-guest and LIVE Fest points
 

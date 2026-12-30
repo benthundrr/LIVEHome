@@ -5,7 +5,7 @@ seo_title: "How to Win TikTok LIVE Battles | THUNDRR"
 description: "How TikTok LIVE Battles work and how to win them: match points, how to pick opponents, Power-ups, the final 30 seconds, and getting gifters ready."
 summary: "Match points, opponents, Power-ups and timing, based on how TikTok says LIVE matches work."
 date: 2026-11-14
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-30
 icon: battle
 image: "/assets/img/og/how-to-win-tiktok-live-battles.jpg"
 takeaways:
@@ -108,7 +108,7 @@ Your supporters can only help if they know a match is coming. TikTok's [schedule
 
 ## Mistakes to avoid
 
-Battles are competitive, and TikTok's rules still apply in full. Its [LIVE Monetization Guidelines](https://www.tiktok.com/live/creators/en-US/rules_and_guidance/live_monetization_guidelines) restrict content that pressures viewers through emotions, sympathy or a sense of obligation to send Gifts.
+Battles are competitive, and TikTok's rules still apply in full. Its [LIVE Monetization Guidelines](https://www.tiktok.com/live/creators/en-US/rules_and_guidance/live_monetization_guidelines) restrict content that pressures viewers through emotions, sympathy or a sense of obligation to send Gifts. Keep language in check too; see [can you swear on TikTok LIVE](/blog/can-you-swear-on-tiktok-live/).
 
 - **Emotional pressure** Asking viewers to gift because you'll be upset if you lose.
 - **Leaving mid-match** Ending early hands the win to your opponent.
