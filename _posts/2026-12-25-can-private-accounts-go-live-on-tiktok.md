@@ -95,7 +95,7 @@ A few checks from TikTok's own pages:
 - **Follow the rules** TikTok asks LIVE creators to follow its Community Guidelines and Terms of Service.
 {: .cards}
 
-If you want more people to find your LIVEs, see [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/).
+If a Community Guidelines issue has already cost you LIVE access, start with [banned from TikTok LIVE](/blog/tiktok-live-ban-restriction/). If you want more people to find your LIVEs, see [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/).
 
 ## Where THUNDRR fits
 

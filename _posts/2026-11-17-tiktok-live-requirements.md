@@ -100,7 +100,7 @@ If the LIVE option is missing or won't start, check these first. Each one comes 
 | LIVE isn't available where you are | LIVE and Gift features aren't currently available everywhere. |
 | A rule violation | If a LIVE breaks TikTok's policies, the session may be stopped and you could face temporary restrictions from going LIVE. |
 
-The Community Guidelines also say repeated or serious violations, including attempts to bypass restrictions, may result in an account ban. If you've had a LIVE cut short, read the notice TikTok sent you before you try again.
+The Community Guidelines also say repeated or serious violations, including attempts to bypass restrictions, may result in an account ban. If you've had a LIVE cut short, read the notice TikTok sent you before you try again. If you were banned from TikTok LIVE, see [TikTok LIVE ban or restriction](/blog/tiktok-live-ban-restriction/).
 
 ### Where to check your status
 
