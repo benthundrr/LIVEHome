@@ -129,7 +129,7 @@ Moderators are your first line in the chat, so agree on a few house rules before
 
 - **Scam messages** If someone in chat offers to sell Votes, points or a LIVE Fest rank, mute or block them and report it. Warning signs are in [is TikTok LIVE Fest legit](/blog/is-tiktok-live-fest-legit/). The steps to report a LIVE or an account are in [how to report cheating in TikTok LIVE Fest](/blog/report-cheating-live-fest/).
 - **Guidelines** Filter or report comments that break TikTok's [Community Guidelines](https://www.tiktok.com/community-guidelines/en). What happens when a LIVE breaks the rules is in [TikTok LIVE bans and restrictions](/blog/tiktok-live-ban-restriction/).
-- **Younger viewers** TikTok's LIVE Safety Guide says Gifts are for viewers 18 and older, or 19 in South Korea. The Help Center says creators can use Audience controls to limit a LIVE to viewers who are at least 18.
+- **Younger viewers** TikTok's LIVE Safety Guide says Gifts are for viewers 18 and older, or 19 in South Korea. The Help Center says creators can use Audience controls to limit a LIVE to viewers who are at least 18. If TikTok age-restricts a LIVE, see [why a TikTok LIVE is age restricted](/blog/tiktok-live-age-restricted/).
 - **Replays** After a LIVE, TikTok's LIVE Safety Guide says you can review LIVE Replay for up to 30 days. Where creators find replays and how to clip them is in [LIVE Fest replays](/blog/live-fest-replays/).
 {: .cards}
 
