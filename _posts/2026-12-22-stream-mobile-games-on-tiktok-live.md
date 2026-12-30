@@ -5,7 +5,7 @@ seo_title: "Stream Mobile Games on TikTok LIVE from Phone | THUNDRR"
 description: "Stream mobile games on TikTok LIVE from iPhone or Android using Mobile gaming, or cast your phone to LIVE Studio once you have LIVE access."
 summary: "Mobile gaming LIVE steps for Android and iPhone, privacy checks, and when to cast to LIVE Studio."
 date: 2026-12-22
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 icon: growth
 image: "/assets/img/og/stream-mobile-games-on-tiktok-live.jpg"
 cover_title: "Stream mobile games on LIVE"
@@ -58,7 +58,7 @@ TikTok's guide lists a few settings to choose before you tap Go LIVE. They are t
 - **Portrait or landscape** Pick the orientation that suits your game.
 {: .cards}
 
-TikTok's guide also suggests sharing your LIVE details with friends before you start, since it may bring more viewers. Our guides on [how to share a TikTok LIVE](/blog/how-to-share-a-tiktok-live/) and [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/) cover that part.
+TikTok's guide also suggests sharing your LIVE details with friends before you start, since it may bring more viewers. Our guides on [how to share a TikTok LIVE](/blog/how-to-share-a-tiktok-live/) and [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/) cover that part. Competitive games can get heated, so check [can you swear on TikTok LIVE](/blog/can-you-swear-on-tiktok-live/) before you start.
 
 Portrait and landscape LIVEs can look different on a phone held upright. If viewers see black bars, see [why your TikTok LIVE has black bars](/blog/tiktok-live-black-bars/).
 
