@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Lagging or No Sound? LIVE Fest Fixes | THUNDRR"
 description: "Why a TikTok LIVE lags, freezes or has no sound while you watch LIVE Fest, the fixes TikTok's Help Center lists, and how to report a problem that stays."
 summary: "What TikTok says to try when a LIVE lags, freezes or plays with no sound, for viewers and for creators."
 date: 2026-12-13
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 icon: growth
 image: "/assets/img/og/tiktok-live-lagging.jpg"
 cover_title: "LIVE lagging?"
@@ -99,7 +99,7 @@ Sometimes everyone in the room sees the same lag. TikTok's [LIVE Studio troubles
 
 TikTok also says shared networks can slow down at peak hours, so going LIVE outside peak hours can help. If LIVE Studio shows no frame drops but viewers still see lag, TikTok says it might be a problem with the viewers' internet service provider, and creators can suggest viewers report it.
 
-More on desktop setups, including what TikTok says about bitrate, is in [TikTok LIVE stream key](/blog/tiktok-live-stream-key/). If the picture is steady and has black bars on phones, see [why your TikTok LIVE has black bars](/blog/tiktok-live-black-bars/).
+More on desktop setups, including what TikTok says about bitrate, is in [TikTok LIVE stream key](/blog/tiktok-live-stream-key/). If the picture is steady and has black bars on phones, see [why your TikTok LIVE has black bars](/blog/tiktok-live-black-bars/). If you stream a console through LIVE Studio, capture setup is in [how to stream console games on TikTok LIVE](/blog/stream-console-games-on-tiktok-live/).
 
 ## Lag and LIVE Fest points
 
