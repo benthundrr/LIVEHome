@@ -1,11 +1,11 @@
 ---
 title: "Can private accounts go LIVE on TikTok?"
 accent: "go LIVE on TikTok?"
-seo_title: "Can Private Accounts Go LIVE on TikTok? | THUNDRR"
-description: "What TikTok says about private accounts and LIVE: who can watch a private account's LIVE videos, how to switch private or public, and what stays visible."
+seo_title: "Can You Go LIVE on TikTok With a Private Account? | THUNDRR"
+description: "TikTok says private accounts approve who can watch their LIVE videos. What that means for going LIVE on a private account, who can see it, and how to switch."
 summary: "Who can watch a private account's LIVE, how to switch between private and public, and what stays visible."
 date: 2026-12-25
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 icon: safety
 image: "/assets/img/og/can-private-accounts-go-live-on-tiktok.jpg"
 cover_title: "Private accounts on TikTok LIVE"
@@ -17,7 +17,7 @@ takeaways:
   - "Your name, username and profile photo stay visible to anyone, even on a private account."
   - "You can switch between private and public at any time in Settings and privacy."
 faq:
-  - q: "Can private accounts go LIVE on TikTok?"
+  - q: "Can you go LIVE on TikTok with a private account?"
     a: "TikTok's Help Center describes private accounts by who can watch their LIVE videos. It says that if you choose a private account, you approve the people you allow to follow you and to watch your videos, LIVE videos, bios and likes. TikTok's LIVE Safety Guide also lists public versus private as something to consider before going LIVE."
   - q: "Who can watch a private account's TikTok LIVE?"
     a: "Only the people you approve. TikTok says that on a private account, you approve the people you allow to follow you and to watch your videos, LIVE videos, bios and likes."

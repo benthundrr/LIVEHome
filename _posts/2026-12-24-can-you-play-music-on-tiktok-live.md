@@ -1,11 +1,11 @@
 ---
 title: "Can you play music on TikTok LIVE?"
 accent: "on TikTok LIVE?"
-seo_title: "Can You Play Music on TikTok LIVE? Copyright Rules | THUNDRR"
-description: "What TikTok's Music Terms say about music on LIVE, why Sounds and Commercial Sounds can't be used in a live stream, and what copyright issues can lead to."
+seo_title: "Can You Play Music on TikTok LIVE Without Getting Banned? | THUNDRR"
+description: "TikTok's Music Terms say Sounds and Commercial Sounds can't be used on LIVE, and copyright issues can restrict LIVE access. What you can play and what to avoid."
 summary: "What TikTok's Music Terms allow on LIVE, which sounds are off limits, and what copyright issues can mean."
 date: 2026-12-24
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-31
 icon: safety
 image: "/assets/img/og/can-you-play-music-on-tiktok-live.jpg"
 cover_title: "Music on TikTok LIVE"
@@ -19,10 +19,10 @@ takeaways:
 faq:
   - q: "Can you play music on TikTok LIVE?"
     a: "Only music you own or have permission to use. TikTok's Music Terms say there are limitations on how music can be included in live streams: you cannot use Sounds or Commercial Sounds in a live stream, and to use recorded music or perform music you do not own, you must have all rights and permissions you need."
-  - q: "Can I use TikTok sounds on LIVE?"
-    a: "No. TikTok's Music Terms say you cannot use Sounds or Commercial Sounds in a live stream. Sounds are the licensed music TikTok offers for videos, and Commercial Sounds are its commercial music library."
   - q: "Can you get banned for playing music on TikTok LIVE?"
     a: "It can put your LIVE access at risk. TikTok's Intellectual Property Policy says content that infringes copyright may be removed, and that if a user infringes copyright by using the LIVE feature, TikTok may also temporarily restrict their access to LIVE. It adds that accounts that repeatedly commit copyright infringement may be banned."
+  - q: "Can I use TikTok sounds on LIVE?"
+    a: "No. TikTok's Music Terms say you cannot use Sounds or Commercial Sounds in a live stream. Sounds are the licensed music TikTok offers for videos, and Commercial Sounds are its commercial music library."
   - q: "Can I sing a cover song on TikTok LIVE?"
     a: "TikTok's Music Terms cover performing music as well as recorded music. They say that to perform music in your live stream that you do not own, you must have all rights and permissions you need to perform it."
   - q: "Can THUNDRR clear music rights for my LIVE?"
