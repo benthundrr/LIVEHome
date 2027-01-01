@@ -35,7 +35,7 @@ Here is what TikTok's download page specifies for hardware, access checks, setup
 
 ## What TikTok LIVE Studio is and who can run it
 
-TikTok LIVE Studio is TikTok's desktop tool for LIVE content creation, developed by TikTok itself. Instead of relying on a phone camera and battery, you broadcast straight from a Windows computer into your TikTok account.
+TikTok LIVE Studio is TikTok's desktop tool for LIVE content creation, developed by TikTok itself. Instead of relying on a phone camera and battery, you broadcast straight from a Windows computer into your TikTok account. You can still film on a phone and send that camera into LIVE Studio. See [how to use your phone as a TikTok LIVE camera](/blog/use-phone-as-tiktok-live-camera/).
 
 Platform support is strict: TikTok LIVE Studio only supports **64-bit Windows 10 and newer**. It does not run on macOS or Linux. If you stream from a Mac or Linux machine, you need third-party software such as OBS paired with a [TikTok LIVE stream key](/blog/tiktok-live-stream-key/).
 

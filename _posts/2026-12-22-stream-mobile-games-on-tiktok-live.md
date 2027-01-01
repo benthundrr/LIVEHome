@@ -110,7 +110,7 @@ TikTok's [Add a cast source to share your phone screen](https://www.tiktok.com/l
 - **Real-time metrics** Watch your LIVE performance and adjust as you go.
 {: .cards}
 
-In LIVE Studio, select a scene, click Add source, then Cast, and choose iOS or Android. You can connect with a USB cable that supports data transfer or over the same Wi-Fi network. On Android, open TikTok, tap the plus button, select LIVE Studio, and open the cast page. On iPhone, wireless casting uses Screen Mirroring in Control Center.
+In LIVE Studio, select a scene, click Add source, then Cast, and choose iOS or Android. You can connect with a USB cable that supports data transfer or over the same Wi-Fi network. On Android, open TikTok, tap the plus button, select LIVE Studio, and open the cast page. On iPhone, wireless casting uses Screen Mirroring in Control Center. If you want your phone camera in the scene instead of the screen, see [how to use your phone as a TikTok LIVE camera](/blog/use-phone-as-tiktok-live-camera/).
 
 TikTok's tips for casting are to use wired casting or a stable Wi-Fi connection to avoid lag, lock your screen orientation, and keep the phone plugged in. To rotate a game to landscape, rotate your phone and the cast source rotates with it.
 

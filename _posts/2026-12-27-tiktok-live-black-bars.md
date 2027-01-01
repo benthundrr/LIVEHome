@@ -5,7 +5,7 @@ seo_title: "Why Does My TikTok LIVE Have Black Bars? | THUNDRR"
 description: "Why a TikTok LIVE shows black bars on phones, and how screen adaptation in LIVE Studio or on the stream key page changes what portrait viewers see."
 summary: "Why black bars show up on a TikTok LIVE, and how screen adaptation changes what phone viewers see."
 date: 2026-12-27
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 icon: growth
 image: "/assets/img/og/tiktok-live-black-bars.jpg"
 cover_title: "Black bars on TikTok LIVE"
@@ -94,7 +94,7 @@ The same guide points to dual layout, which sets up a portrait layout and a land
 > Screen adaptation decides how your LIVE fits a phone screen, so you choose between keeping the whole picture and filling more of the view.
 {: .pull}
 
-Mobile gaming creators pick portrait or landscape before they start. Those steps are in [how to stream mobile games on TikTok LIVE](/blog/stream-mobile-games-on-tiktok-live/). Console games usually go LIVE from LIVE Studio in landscape. Capture setup is in [how to stream console games on TikTok LIVE](/blog/stream-console-games-on-tiktok-live/). If the picture is choppy or silent, that is a different problem, covered in [TikTok LIVE lagging or no sound](/blog/tiktok-live-lagging/).
+Mobile gaming creators pick portrait or landscape before they start. Those steps are in [how to stream mobile games on TikTok LIVE](/blog/stream-mobile-games-on-tiktok-live/). Console games usually go LIVE from LIVE Studio in landscape. Capture setup is in [how to stream console games on TikTok LIVE](/blog/stream-console-games-on-tiktok-live/). If you film with a phone in LIVE Studio, see [how to use your phone as a TikTok LIVE camera](/blog/use-phone-as-tiktok-live-camera/). If the picture is choppy or silent, that is a different problem, covered in [TikTok LIVE lagging or no sound](/blog/tiktok-live-lagging/).
 
 ## Where THUNDRR fits
 
