@@ -5,7 +5,7 @@ seo_title: "How to Stream Console Games on TikTok LIVE | THUNDRR"
 description: "Stream console games on TikTok LIVE with a capture card and LIVE Studio, from connecting HDMI cables to setting up audio and testing your stream."
 summary: "Connect your console to LIVE Studio with a capture card, then set up video and audio."
 date: 2026-12-31
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 icon: growth
 image: "/assets/img/og/stream-console-games-on-tiktok-live.jpg"
 cover_title: "Console games on TikTok LIVE"
@@ -113,7 +113,7 @@ To check timing, record a distinct in-game sound. If the audio and video don't m
 
 A capture card and a webcam can both need a lot of USB bandwidth. If your capture becomes unstable, disconnect other USB devices and test again, then try the webcam in another port. For broader stream problems, see [TikTok LIVE lagging or no sound](/blog/tiktok-live-lagging/).
 
-Once the basic setup is reliable, add higher resolutions, a camera, and overlays one at a time. Connecting a capture card doesn't start a LIVE on its own. If you also play on your phone, see [how to stream mobile games on TikTok LIVE](/blog/stream-mobile-games-on-tiktok-live/).
+Once the basic setup is reliable, add higher resolutions, a camera, and overlays one at a time. You can use a webcam, or [your phone as a TikTok LIVE camera](/blog/use-phone-as-tiktok-live-camera/). Connecting a capture card doesn't start a LIVE on its own. If you also play on your phone, see [how to stream mobile games on TikTok LIVE](/blog/stream-mobile-games-on-tiktok-live/).
 
 ## Where THUNDRR fits
 
