@@ -1,11 +1,11 @@
 ---
 title: "TikTok LIVE Coin refunds during LIVE Fest 2026"
 accent: "LIVE Fest 2026"
-seo_title: "Can You Refund TikTok Coins or Gifts? (2026 Guide) | THUNDRR"
+seo_title: "Can You Refund TikTok Coins or Gifts? (2027 Guide) | THUNDRR"
 description: "Can you get a refund on TikTok Coins or LIVE Gifts? What TikTok's terms say about unused Coins, Gifts already sent, and why Coins get deducted after a refund."
 summary: "TikTok Coin and LIVE Gift refund rules, why Coins get deducted after refunds, and LIVE Fest 2026 checks."
 date: 2026-12-21
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 icon: gift
 image: "/assets/img/og/tiktok-live-coin-refund-live-fest.jpg"
 cover_title: "TikTok LIVE Coin Refunds"

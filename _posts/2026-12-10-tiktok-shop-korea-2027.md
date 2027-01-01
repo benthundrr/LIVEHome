@@ -69,7 +69,7 @@ TikTok says anyone who wants to list or promote products on TikTok Shop must mee
 
 1. **Build a steady LIVE schedule** A regular audience is what makes LIVE shopping work once it opens.
 2. **Practise showing products on LIVE** Demos, try-ons and answering questions in real time are the core of LIVE shopping.
-3. **Check you meet the LIVE basics** See [TikTok LIVE requirements 2026](/blog/tiktok-live-requirements/).
+3. **Check you meet the LIVE basics** See [TikTok LIVE requirements](/blog/tiktok-live-requirements/).
 4. **Keep your account clean** TikTok says sellers and creators must pass verification, and policy breaks lead to penalties.
 5. **Watch TikTok Korea's official channels** Sign-up and eligibility details haven't been published yet.
 {: .steps}

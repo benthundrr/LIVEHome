@@ -66,7 +66,7 @@ TikTok calls this "Discovery E-commerce": people find products while scrolling o
 
 1. **Build a steady LIVE schedule** A regular audience is what makes LIVE Shopping work once it opens.
 2. **Practise showing products on LIVE** Demos, try-ons and answering questions in real time are the core of LIVE Shopping.
-3. **Check you meet the LIVE basics** See [TikTok LIVE requirements 2026](/blog/tiktok-live-requirements/).
+3. **Check you meet the LIVE basics** See [TikTok LIVE requirements](/blog/tiktok-live-requirements/).
 4. **Watch TikTok's official channels** Sign-up and eligibility details haven't been published yet.
 {: .steps}
 

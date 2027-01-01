@@ -1,11 +1,11 @@
 ---
 title: "TikTok LIVE Super Fan: Perks, Pricing, and LIVE Fest"
 accent: "and LIVE Fest"
-seo_title: "TikTok LIVE Super Fan: Cost, Perks & How It Works (2026) | THUNDRR"
+seo_title: "TikTok LIVE Super Fan: Cost, Perks & How It Works (2027) | THUNDRR"
 description: "How much TikTok LIVE Super Fan costs, what perks subscribers get, how to become a Super Fan or cancel, and how it fits into LIVE Fest 2026."
 summary: "How TikTok LIVE Super Fan works, perks, pricing, creator revenue share, and LIVE Fest 2026 scoring rules."
 date: 2026-12-20
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 icon: gift
 image: "/assets/img/og/tiktok-live-super-fan-live-fest.jpg"
 cover_title: "TikTok LIVE Super Fan"

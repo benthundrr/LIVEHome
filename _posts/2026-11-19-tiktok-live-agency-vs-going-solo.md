@@ -1,11 +1,11 @@
 ---
 title: "TikTok LIVE agency vs going solo: an honest comparison"
 accent: "an honest comparison"
-seo_title: "Are TikTok LIVE Agencies Worth It? Agency vs Solo (2026) | THUNDRR"
+seo_title: "Are TikTok LIVE Agencies Worth It? Agency vs Solo (2027) | THUNDRR"
 description: "Are TikTok LIVE agencies worth it? A free creator network adds a manager; solo keeps TikTok's LIVE tools. Check fees, any cut of Diamonds, and contracts."
 summary: "What you get on your own, what a creator network adds, the trade-offs, and a checklist to decide."
 date: 2026-11-19
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 icon: agency
 image: "/assets/img/og/tiktok-live-agency-vs-going-solo.jpg"
 quick_answer: "Joining a TikTok LIVE agency is worth it if you want a dedicated creator manager to help plan streams, read your LIVE analytics, and understand TikTok's rules without paying a fee. Going solo still gives you all of TikTok's built-in LIVE tools, so only accept an in-app invite after checking the network's terms in writing."

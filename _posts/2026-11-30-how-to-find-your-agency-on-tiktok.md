@@ -1,11 +1,11 @@
 ---
 title: "How to find your agency on TikTok and check if you're in one"
 accent: "check if you're in one"
-seo_title: "How to Find Your Agency on TikTok (2026) | THUNDRR"
+seo_title: "How to Find Your Agency on TikTok (2027) | THUNDRR"
 description: "How to find which TikTok LIVE agency you're in: where Agency Center is, what else to check, and what to do if you don't recognize your network."
 summary: "Where to look in the TikTok app, what else shows your agency, and what to do if something looks wrong."
 date: 2026-11-30
-last_modified_at: 2026-12-06
+last_modified_at: 2027-01-01
 icon: agency
 image: "/assets/img/og/how-to-find-your-agency-on-tiktok.jpg"
 cover_title: "Find your agency on TikTok"
