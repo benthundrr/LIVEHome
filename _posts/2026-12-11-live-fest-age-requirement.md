@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Fest Age Requirement: Who Can Join | THUNDRR"
 description: "How old you have to be for TikTok LIVE Fest 2026: the age rules for creators, for going LIVE, for sending Gifts, and what teen viewers can do."
 summary: "The age rules for LIVE Fest creators, gifters and viewers, from TikTok's own pages."
 date: 2026-12-11
-last_modified_at: 2026-12-11
+last_modified_at: 2027-01-01
 icon: safety
 image: "/assets/img/og/live-fest-age-requirement.jpg"
 cover_title: "LIVE Fest age requirement"
@@ -52,7 +52,7 @@ TikTok's in-app Event Rules list age as one of the eligibility lines for LIVE Fe
 | Receive Gifts during a LIVE | 18 or older, or 19 in South Korea | Help Center, What is TikTok LIVE? |
 | Withdraw Diamonds | 18 or older, or the age of majority where you live | Virtual Items Policy |
 
-Age alone doesn't get you in. TikTok's [Help Center](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/what-is-tiktok-live) also lists 1,000 followers to go LIVE, a number it says may vary across regions. The other eligibility lines are in [why can't I join LIVE Fest?](/blog/why-cant-i-join-live-fest/), and the LIVE basics are in [TikTok LIVE requirements](/blog/tiktok-live-requirements/).
+Age alone doesn't get you in. TikTok's [Help Center](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/what-is-tiktok-live) also says you must meet follower thresholds for going LIVE, which may vary across regions. The other eligibility lines are in [why can't I join LIVE Fest?](/blog/why-cant-i-join-live-fest/), and the LIVE basics are in [TikTok LIVE requirements](/blog/tiktok-live-requirements/).
 
 > **Heads up** The age you entered when you made your account isn't always the end of it. TikTok may ask you to verify your age before you go LIVE.
 {: .callout .warn}
