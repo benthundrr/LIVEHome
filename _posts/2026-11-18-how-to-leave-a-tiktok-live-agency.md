@@ -1,11 +1,11 @@
 ---
 title: "How to leave a TikTok LIVE agency or switch networks"
 accent: "or switch networks"
-seo_title: "How to Leave an Agency on TikTok: 2026 Steps | THUNDRR"
+seo_title: "How to Leave an Agency on TikTok: 2027 Steps | THUNDRR"
 description: "Steps to leave an agency on TikTok: check your agreement, request to leave in Agency Center in LIVE Center, and what the cooling-down period means before you switch."
 summary: "What to check before you request to leave, how switching works, and the mistakes that can cost you."
 date: 2026-11-18
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 icon: agency
 cover_frame: f09
 image: "/assets/img/og/how-to-leave-a-tiktok-live-agency.jpg"

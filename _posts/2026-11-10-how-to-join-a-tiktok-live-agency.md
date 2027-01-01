@@ -1,11 +1,11 @@
 ---
 title: "How to join a TikTok LIVE agency"
 accent: "TikTok LIVE agency"
-seo_title: "How to Join a TikTok Agency: Invite Code & Accept Steps (2026) | THUNDRR"
+seo_title: "How to Join a TikTok Agency: Invite Code & Accept Steps (2027) | THUNDRR"
 description: "How to join a TikTok agency for LIVE: find your invitation code in Agency Center, accept the invite in the app, and what you need (18+, LIVE access)."
 summary: "Eligibility, your invitation code, and accepting an agency invitation in the TikTok app."
 date: 2026-11-10
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-01
 icon: manager
 cover_frame: f04
 image: "/assets/img/og/how-to-join-a-tiktok-live-agency.jpg"
@@ -94,6 +94,6 @@ THUNDRR is a [TikTok LIVE agency](https://www.thundrr.co/) and creator network b
 - **2022** Creator Network since
 {: .stats}
 
-Our results include "LIVE FEST 2024: 2nd place, US Diamond Track" and "Community FEST 2024: 3rd place, US Diamond Track" (see all six on [THUNDRR's awards and recognition page](/awards/)). Still comparing options? Read [how to choose a TikTok LIVE agency in 2026](/blog/how-to-choose-a-tiktok-live-agency/) or [What is a TikTok LIVE agency?](/blog/what-is-a-tiktok-live-agency/).
+Our results include "LIVE FEST 2024: 2nd place, US Diamond Track" and "Community FEST 2024: 3rd place, US Diamond Track" (see all six on [THUNDRR's awards and recognition page](/awards/)). Still comparing options? Read [how to choose a TikTok LIVE agency in 2027](/blog/how-to-choose-a-tiktok-live-agency/) or [What is a TikTok LIVE agency?](/blog/what-is-a-tiktok-live-agency/).
 
 [Apply to join THUNDRR](https://www.thundrr.co/join/){: .button}

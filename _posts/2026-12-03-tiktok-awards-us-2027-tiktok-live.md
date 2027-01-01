@@ -94,7 +94,7 @@ None of the eight categories is specific to LIVE creators. The awards still matt
 4. **Watch @TikTokCreators** TikTok says updates and red carpet coverage come from there, so details like show features will show up there first.
 {: .steps}
 
-The after-show recap is often the easiest slot. The show is over, viewers want to talk about the winners, and you aren't competing with the broadcast. For more ways to grow a room, see [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/). If you aren't able to go LIVE yet, start with [TikTok LIVE requirements 2026](/blog/tiktok-live-requirements/).
+The after-show recap is often the easiest slot. The show is over, viewers want to talk about the winners, and you aren't competing with the broadcast. For more ways to grow a room, see [how to get more viewers on TikTok LIVE](/blog/how-to-get-more-viewers-on-tiktok-live/). If you aren't able to go LIVE yet, start with [TikTok LIVE requirements](/blog/tiktok-live-requirements/).
 
 > **Heads up** TikTok hasn't announced any LIVE gifts, co-streaming or creator programs tied to the awards. A post that claims otherwise is guessing.
 {: .callout .warn}

@@ -68,7 +68,7 @@ That's all either source says. Neither page publishes eligibility, follower requ
 > **Heads up** A post that lists exact TikTok co-streaming requirements for The Game Awards is guessing. Go by the official form.
 {: .callout .warn}
 
-You also need to be able to go LIVE in the first place. TikTok's minimums are in [TikTok LIVE requirements 2026](/blog/tiktok-live-requirements/). If you stream from a PC, see [TikTok LIVE stream key: who gets one and where to find it](/blog/tiktok-live-stream-key/).
+You also need to be able to go LIVE in the first place. TikTok's minimums are in [TikTok LIVE requirements](/blog/tiktok-live-requirements/). If you stream from a PC, see [TikTok LIVE stream key: who gets one and where to find it](/blog/tiktok-live-stream-key/).
 
 {% include cta.html title="Planning a gaming LIVE for December 10?" text="THUNDRR is a TikTok creator network of 1,500+ creators. Free to join, with no fee, no cut of your Diamonds and no contract." %}
 
