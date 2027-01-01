@@ -32,7 +32,7 @@ faq:
 
 ## What you get going solo
 
-You don't need an agency to go LIVE on TikTok. TikTok's Help Center page [What is TikTok LIVE?](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/what-is-tiktok-live) lists the requirements: you must be at least 18, and you need 1,000 followers to go LIVE, which may vary across regions.
+You don't need an agency to go LIVE on TikTok. TikTok's Help Center page [What is TikTok LIVE?](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/what-is-tiktok-live) lists the requirements: you must be at least 18, and you must meet follower thresholds for going LIVE, which may vary across regions.
 
 To collect Diamonds, TikTok's [LIVE Gifts page](https://support.tiktok.com/en/live-gifts-wallet/tiktok-live/live-gifts-on-tiktok) says you must live where LIVE Gifts is available, be 18 or older (19 in South Korea), be eligible to go LIVE and have an account in good standing. An agency isn't on either list.
 

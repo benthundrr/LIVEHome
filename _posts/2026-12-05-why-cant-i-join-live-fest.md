@@ -5,7 +5,7 @@ seo_title: "Why Can't I Join TikTok LIVE Fest 2026? | THUNDRR"
 description: "Can't join TikTok LIVE Fest 2026? The eligibility rules that block creators, from age and region to account type, VPNs and second accounts."
 summary: "The rules that keep creators out of LIVE Fest 2026, and what to check before you try again."
 date: 2026-12-05
-last_modified_at: 2026-12-11
+last_modified_at: 2027-01-01
 icon: safety
 image: "/assets/img/og/why-cant-i-join-live-fest.jpg"
 cover_title: "Can't join LIVE Fest?"
@@ -62,7 +62,7 @@ TikTok's rules add that meeting every line doesn't guarantee a place. TikTok can
 
 ### LIVE access
 
-TikTok says you must be at least 18 to go LIVE, and its Help Center lists 1,000 followers, a number it says may vary across regions. If you can't go LIVE yet, start with [TikTok LIVE requirements](/blog/tiktok-live-requirements/). If TikTok restricted your LIVE access, [TikTok LIVE bans and restrictions](/blog/tiktok-live-ban-restriction/) explains how appeals work.
+TikTok says you must be at least 18 to go LIVE, and its Help Center says you must meet follower thresholds for going LIVE, which may vary across regions. If you can't go LIVE yet, start with [TikTok LIVE requirements](/blog/tiktok-live-requirements/). If TikTok restricted your LIVE access, [TikTok LIVE bans and restrictions](/blog/tiktok-live-ban-restriction/) explains how appeals work.
 
 ### Region
 

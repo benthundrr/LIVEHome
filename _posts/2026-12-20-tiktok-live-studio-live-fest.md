@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Studio for LIVE Fest: Setup & Specs | THUNDRR"
 description: "Download and set up TikTok LIVE Studio for LIVE Fest 2026 with Windows 10 system specs, access checks, and a clear LIVE Studio vs. OBS comparison."
 summary: "Set up TikTok LIVE Studio on Windows 10+ for LIVE Fest: specs, access checks, and LIVE Studio vs. OBS."
 date: 2026-12-20
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 icon: growth
 image: "/assets/img/og/tiktok-live-studio-live-fest.jpg"
 cover_title: "TikTok LIVE Studio"
@@ -20,7 +20,7 @@ faq:
   - q: "Can I use TikTok LIVE Studio on a Mac or Linux computer?"
     a: "No. TikTok's download page states that TikTok LIVE Studio only supports 64-bit Windows 10 and newer. Creators on macOS or Linux who want to stream from a computer need third-party software like OBS with a TikTok stream key."
   - q: "What are the follower and access requirements for TikTok LIVE Studio?"
-    a: "You need TikTok LIVE access first, which requires being at least 18 and having 1,000 followers in most regions, though TikTok notes follower requirements may vary by region. TikTok states that all LIVE creators who meet the access requirements can go LIVE on LIVE Studio, does not publish a separate universal follower threshold on the download page, and notes that some accounts may not be able to apply for security reasons."
+    a: "You need TikTok LIVE access first. TikTok's Help Center says you must be at least 18 and meet follower thresholds for going LIVE, which may vary across regions. TikTok states that all LIVE creators who meet the access requirements can go LIVE on LIVE Studio, does not publish a separate universal follower threshold on the download page, and notes that some accounts may not be able to apply for security reasons."
   - q: "How is TikTok LIVE Studio different from OBS for LIVE Fest?"
     a: "Both tools offer similar streaming functions, but TikTok LIVE Studio is developed by TikTok, lets you log in directly with your TikTok account without a stream key, and is described by TikTok as offering better information and content safety. OBS runs on Windows, macOS, and Linux and requires a TikTok stream key and RTMP URL."
   - q: "Does streaming from TikTok LIVE Studio give extra LIVE Fest points?"
@@ -62,7 +62,7 @@ If your machine sits right on the Minimum line and you start seeing dropped fram
 
 ## Access requirements and how to download LIVE Studio
 
-Before you can broadcast from desktop, your account needs standard TikTok LIVE access. In most regions that means being at least **18 years old** with **1,000 followers**, though TikTok notes that follower requirements may vary by region. See [TikTok LIVE requirements](/blog/tiktok-live-requirements/) for the baseline rules.
+Before you can broadcast from desktop, your account needs standard TikTok LIVE access. TikTok's Help Center says you must be at least **18 years old** and meet follower thresholds for going LIVE, which may vary across regions. See [TikTok LIVE requirements](/blog/tiktok-live-requirements/) for the baseline rules.
 
 TikTok states on its download page that all LIVE creators can go LIVE on LIVE Studio if they meet the access requirements, and does not publish a separate universal follower threshold there. Access is checked on your account inside TikTok. TikTok also notes that due to security reasons, some accounts may not be able to apply for access, and directs creators with questions to its [feedback form](https://www.tiktok.com/legal/report/feedback).
 

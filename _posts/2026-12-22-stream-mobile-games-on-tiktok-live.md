@@ -5,7 +5,7 @@ seo_title: "Stream Mobile Games on TikTok LIVE from Phone | THUNDRR"
 description: "Stream mobile games on TikTok LIVE from iPhone or Android using Mobile gaming, or cast your phone to LIVE Studio once you have LIVE access."
 summary: "Mobile gaming LIVE steps for Android and iPhone, privacy checks, and when to cast to LIVE Studio."
 date: 2026-12-22
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 icon: growth
 image: "/assets/img/og/stream-mobile-games-on-tiktok-live.jpg"
 cover_title: "Stream mobile games on LIVE"
@@ -20,7 +20,7 @@ faq:
   - q: "Can you stream mobile games on TikTok LIVE without a computer?"
     a: "Yes. TikTok's LIVE Studio Help Center says you can go LIVE with your games directly on your phone in the TikTok app. Choose Mobile gaming on the LIVE screen, pick your game, and tap Go LIVE. On Android you allow screen recording, and on iPhone you select TikTok in the Screen Broadcast window."
   - q: "Why don't I see Mobile gaming on TikTok LIVE?"
-    a: "TikTok's Help Center lists 1,000 followers and age 18+ to go LIVE, and the follower number may vary by region. Mobile gaming is a separate option that only shows on accounts with access to it. If LIVE works but Mobile gaming is missing or greyed out, check your inbox for a restriction notice, or cast your phone to LIVE Studio."
+    a: "TikTok's Help Center says you must be at least 18 and meet follower thresholds for going LIVE, which may vary across regions. Mobile gaming is a separate option that only shows on accounts with access to it. If LIVE works but Mobile gaming is missing or greyed out, check your inbox for a restriction notice, or cast your phone to LIVE Studio."
   - q: "How do I stream a mobile game on TikTok LIVE from iPhone?"
     a: "Open the LIVE screen, choose Mobile gaming, pick your game or Other, then tap Go LIVE. In the Screen Broadcast window, select TikTok and start broadcasting. TikTok says the LIVE starts in 3 seconds. Then open your game."
   - q: "Do viewers see my notifications during a mobile gaming LIVE?"

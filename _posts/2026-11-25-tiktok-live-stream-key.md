@@ -2,16 +2,16 @@
 title: "TikTok LIVE stream key: how to get it and fix common errors"
 accent: "fix common errors"
 seo_title: "TikTok Stream Key: How to Get It and Fix Errors | THUNDRR"
-description: "How to get a TikTok LIVE stream key and RTMP URL in 2026, LIVE Studio vs OBS, and fixes for a key that won't show or connect, from TikTok's own pages."
+description: "How to get a TikTok LIVE stream key and RTMP URL in 2027, LIVE Studio vs OBS, and fixes for a key that won't show or connect, from TikTok's own pages."
 summary: "Who gets a stream key, where TikTok shows it, LIVE Studio vs OBS, and what to do when the key won't work."
 date: 2026-11-25
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 icon: growth
 image: "/assets/img/og/tiktok-live-stream-key.jpg"
 cover_title: "TikTok LIVE stream key"
 takeaways:
   - "A TikTok stream key and server URL (TikTok also calls it the RTMP URL) let streaming software such as OBS send your video to TikTok LIVE from a computer."
-  - "You need LIVE access first. TikTok's Help Center says you must be 18 or older and have 1,000 followers to go LIVE, and the follower number may vary across regions."
+  - "You need LIVE access first. TikTok's Help Center says you must be 18 or older and meet follower thresholds for going LIVE, which may vary across regions."
   - "TikTok doesn't publish a separate threshold for stream keys. It says desktop LIVE options may vary by account and region."
   - "Every new LIVE needs a new server URL and stream key. TikTok says keys expire after a period of inactivity, so generate them no more than one hour before you start."
   - "LIVE Studio is TikTok's own desktop app. The download page lists 64-bit Windows 10 and newer, and also offers macOS. You log in with your TikTok account instead of pasting a key, and it has its own LIVE access check."
@@ -19,7 +19,7 @@ faq:
   - q: "How do I get a TikTok stream key?"
     a: "Open TikTok in a desktop browser, log in and choose the Go LIVE or LIVE option. Add a title, select the option that stops the LIVE from ending automatically and start. TikTok then shows a stream key and an RTMP URL to copy into your streaming software."
   - q: "Why is my TikTok stream key not showing?"
-    a: "TikTok says desktop LIVE options may vary by account and region, so some accounts don't get a key. You also need LIVE access first: 18 or older and 1,000 followers, which may vary across regions. If you meet TikTok's requirements and still have a problem, report it in the app under Settings and privacy, then Report a problem."
+    a: "TikTok says desktop LIVE options may vary by account and region, so some accounts don't get a key. You also need LIVE access first: 18 or older, and follower thresholds that may vary across regions. If you meet TikTok's requirements and still have a problem, report it in the app under Settings and privacy, then Report a problem."
   - q: "Does my TikTok stream key change every time?"
     a: "Yes. TikTok's in-app guide to connecting a computer says every new LIVE broadcast needs a new server URL and stream key. TikTok's Creator Academy adds that keys expire after a period of inactivity, so generate them no more than one hour before you go LIVE."
   - q: "What is the TikTok RTMP URL?"
@@ -48,7 +48,7 @@ A stream key is only useful once you can go LIVE. TikTok's Help Center article [
 |---|---|
 | Age to go LIVE | At least 18 |
 | Age to send or receive Gifts | At least 18, or 19 in South Korea |
-| Followers to go LIVE | 1,000, which may vary across regions |
+| Followers to go LIVE | Meet follower thresholds, which may vary across regions |
 | Where LIVE works | LIVE and Gift features aren't currently available everywhere |
 | Desktop LIVE options | TikTok's [guide to going LIVE](https://www.tiktok.com/live/creator-networks/en/blog/how-to-go-live-on-tiktok) says availability may vary by account and region |
 
