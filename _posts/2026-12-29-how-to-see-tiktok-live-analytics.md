@@ -1,11 +1,11 @@
 ---
 title: "How to see your TikTok LIVE analytics"
 accent: "TikTok LIVE analytics"
-seo_title: "How to See Your TikTok LIVE Analytics | THUNDRR"
-description: "Where to find your TikTok LIVE analytics in the TikTok app and in LIVE Studio, and what TikTok says each viewership and engagement metric means."
+seo_title: "How to See TikTok LIVE Analytics & Viewer Count | THUNDRR"
+description: "See how many people are watching your TikTok LIVE in real time, then find LIVE analytics in TikTok Studio or LIVE Studio and what each metric means."
 summary: "Where TikTok shows your LIVE analytics on your phone and computer, and what each metric means."
 date: 2026-12-29
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 icon: growth
 image: "/assets/img/og/how-to-see-tiktok-live-analytics.jpg"
 cover_title: "Your TikTok LIVE analytics"
@@ -17,6 +17,8 @@ takeaways:
   - "Views count how many times your LIVE videos were viewed, while unique viewers count individual people."
   - "TikTok Studio's LIVE features are only available to creators with access to LIVE."
 faq:
+  - q: "How do you see how many people are watching a TikTok LIVE?"
+    a: "While you're LIVE, TikTok shows real-time metrics; tap the data section to see more. Gaming creators using the in-game overlay also see the number of viewers. After the LIVE, LIVE Analytics shows unique viewers plus peak and average concurrent viewers."
   - q: "Where can I see my TikTok LIVE stats on my phone?"
     a: "Tap Profile at the bottom of the TikTok app, tap the Menu button at the top, and select TikTok Studio. Under LIVE, TikTok lists LIVE analytics, which shows total views, new followers, Diamonds balance and gifters."
   - q: "How far back can I see TikTok LIVE analytics?"
