@@ -5,7 +5,7 @@ seo_title: "Use Your Phone as a TikTok LIVE Camera | THUNDRR"
 description: "Use your phone as a TikTok LIVE camera by connecting it to LIVE Studio over Wi-Fi or USB, then adjust your framing, background and audio."
 summary: "Connect your phone camera to LIVE Studio over Wi-Fi or USB and set up your video."
 date: 2027-01-01
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 icon: growth
 image: "/assets/img/og/use-phone-as-tiktok-live-camera.jpg"
 cover_title: "Your phone as a TikTok LIVE camera"
@@ -92,7 +92,7 @@ If your video stutters once you start, work through [TikTok LIVE lagging fixes](
 
 ### If you want to show your phone screen instead
 
-Use a [Cast source](https://www.tiktok.com/live/studio/help/article/Get-started-with-your-first-LIVE/Add-a-cast-source-to-share-your-phone-screen) to share what's on your phone screen. In LIVE Studio, select a scene and click Add source > Cast, then select your phone's operating system. Our guide to [streaming mobile games on TikTok LIVE](/blog/stream-mobile-games-on-tiktok-live/) covers that setup, and there's a separate guide to [streaming console games on TikTok LIVE](/blog/stream-console-games-on-tiktok-live/) with a capture card.
+Use a [Cast source](https://www.tiktok.com/live/studio/help/article/Get-started-with-your-first-LIVE/Add-a-cast-source-to-share-your-phone-screen) to share what's on your phone screen. In LIVE Studio, select a scene and click Add source > Cast, then select your phone's operating system. Our guide to [streaming mobile games on TikTok LIVE](/blog/stream-mobile-games-on-tiktok-live/) covers that setup, and there's a separate guide to [streaming console games on TikTok LIVE](/blog/stream-console-games-on-tiktok-live/) with a capture card. If the screen you want to show is on your computer, see [how to share your computer screen on TikTok LIVE](/blog/share-computer-screen-tiktok-live/).
 
 ## Where THUNDRR fits
 
