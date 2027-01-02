@@ -5,7 +5,7 @@ seo_title: "How to Stream Console Games on TikTok LIVE | THUNDRR"
 description: "Stream console games on TikTok LIVE with a capture card and LIVE Studio, from connecting HDMI cables to setting up audio and testing your stream."
 summary: "Connect your console to LIVE Studio with a capture card, then set up video and audio."
 date: 2026-12-31
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 icon: growth
 image: "/assets/img/og/stream-console-games-on-tiktok-live.jpg"
 cover_title: "Console games on TikTok LIVE"
@@ -70,7 +70,7 @@ Start with a simple scene containing only the game. TikTok recommends this becau
 4. **Fit the image** Fit the game to the scene so the whole picture is visible without stretching.
 {: .steps}
 
-These settings come from TikTok's [capture card source guide](https://www.tiktok.com/live/studio/help/article/Get-started-with-your-first-LIVE/Add-a-capture-card-source). If viewers see black bars around your game on their phones, see [why your TikTok LIVE has black bars](/blog/tiktok-live-black-bars/).
+These settings come from TikTok's [capture card source guide](https://www.tiktok.com/live/studio/help/article/Get-started-with-your-first-LIVE/Add-a-capture-card-source). If viewers see black bars around your game on their phones, see [why your TikTok LIVE has black bars](/blog/tiktok-live-black-bars/). If the game is already on your PC, see [how to share your computer screen on TikTok LIVE](/blog/share-computer-screen-tiktok-live/).
 
 For a first test, TikTok suggests 1080p at 60 Hz with SDR output, if every device in the chain supports it. If you're unsure about compatibility, temporarily turn off HDR, VRR, and 120 Hz output. A mismatch between HDR and SDR can make colors look washed out or make bright areas too bright.
 

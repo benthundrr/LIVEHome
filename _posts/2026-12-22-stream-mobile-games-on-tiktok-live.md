@@ -5,7 +5,7 @@ seo_title: "Stream Mobile Games on TikTok LIVE from Phone | THUNDRR"
 description: "Stream mobile games on TikTok LIVE from iPhone or Android using Mobile gaming, or cast your phone to LIVE Studio once you have LIVE access."
 summary: "Mobile gaming LIVE steps for Android and iPhone, privacy checks, and when to cast to LIVE Studio."
 date: 2026-12-22
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 icon: growth
 image: "/assets/img/og/stream-mobile-games-on-tiktok-live.jpg"
 cover_title: "Stream mobile games on LIVE"
@@ -41,7 +41,7 @@ Mobile gaming LIVE works differently. According to TikTok's [How to go LIVE in T
 | Phone cast to LIVE Studio | Your phone screen plus camera, text, and widgets | A computer with TikTok LIVE Studio |
 | Capture card in LIVE Studio | Your console screen | A capture card and LIVE Studio |
 
-TikTok's guide frames Mobile gaming as an option for accounts that already have access to mobile gaming LIVE. If the LIVE button doesn't show at all, start with [TikTok LIVE requirements](/blog/tiktok-live-requirements/). If you play on a console, see [how to stream console games on TikTok LIVE](/blog/stream-console-games-on-tiktok-live/).
+TikTok's guide frames Mobile gaming as an option for accounts that already have access to mobile gaming LIVE. If the LIVE button doesn't show at all, start with [TikTok LIVE requirements](/blog/tiktok-live-requirements/). If you play on a console, see [how to stream console games on TikTok LIVE](/blog/stream-console-games-on-tiktok-live/). If you play on a PC, see [how to share your computer screen on TikTok LIVE](/blog/share-computer-screen-tiktok-live/).
 
 TikTok's [LIVE feature guidelines](https://www.tiktok.com/live/creators/en-US/live-feature-guidelines) list mobile gaming as a LIVE feature. Creators who don't follow those standards may have feature access restricted, and TikTok says a restricted feature may be greyed out or unavailable, with a notice in your inbox explaining why and for how long.
 

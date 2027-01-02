@@ -5,7 +5,7 @@ seo_title: "TikTok LIVE Studio for LIVE Fest: Setup & Specs | THUNDRR"
 description: "Download and set up TikTok LIVE Studio for LIVE Fest 2026 with Windows 10 system specs, access checks, and a clear LIVE Studio vs. OBS comparison."
 summary: "Set up TikTok LIVE Studio on Windows 10+ for LIVE Fest: specs, access checks, and LIVE Studio vs. OBS."
 date: 2026-12-20
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 icon: growth
 image: "/assets/img/og/tiktok-live-studio-live-fest.jpg"
 cover_title: "TikTok LIVE Studio"
@@ -35,7 +35,7 @@ Here is what TikTok's download page specifies for hardware, access checks, setup
 
 ## What TikTok LIVE Studio is and who can run it
 
-TikTok LIVE Studio is TikTok's desktop tool for LIVE content creation, developed by TikTok itself. Instead of relying on a phone camera and battery, you broadcast straight from a Windows computer into your TikTok account. You can still film on a phone and send that camera into LIVE Studio. See [how to use your phone as a TikTok LIVE camera](/blog/use-phone-as-tiktok-live-camera/).
+TikTok LIVE Studio is TikTok's desktop tool for LIVE content creation, developed by TikTok itself. Instead of relying on a phone camera and battery, you broadcast straight from a Windows computer into your TikTok account. You can still film on a phone and send that camera into LIVE Studio. See [how to use your phone as a TikTok LIVE camera](/blog/use-phone-as-tiktok-live-camera/). To show a PC game, your desktop or one app window, see [how to share your computer screen on TikTok LIVE](/blog/share-computer-screen-tiktok-live/).
 
 Platform support is strict: TikTok LIVE Studio only supports **64-bit Windows 10 and newer**. It does not run on macOS or Linux. If you stream from a Mac or Linux machine, you need third-party software such as OBS paired with a [TikTok LIVE stream key](/blog/tiktok-live-stream-key/).
 
